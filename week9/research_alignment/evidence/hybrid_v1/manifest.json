@@ -1,0 +1,37 @@
+{
+ "configVersion": "W9-HYBRID-MINMAX-v1",
+ "createdUtc": "2026-12-01T11:44:53+00:00",
+ "primaryAlpha": 0.5,
+ "alphas": [
+  0.0,
+  0.3,
+  0.5,
+  0.7,
+  1.0
+ ],
+ "representatives": 145,
+ "evalQueries": 50,
+ "controls": {
+  "alpha0_vs_metadata_mismatch": 0,
+  "alpha1_vs_visual_mismatch": 0,
+  "alpha0_vs_week8_all145_mismatch": 0,
+  "alpha1_vs_week8_all145_mismatch": 0
+ },
+ "inputsSha256": {
+  "week7/outputs/hm/embeddings/emb_9827845c81568f05.npy": "b287678392163e44a619aaf2f51a55a4478121e37099f37018f993aa02c20ebe",
+  "week7/outputs/hm/embeddings_manifest.json": "8f7529c1769467b8656c7ea002878b1099bc8280fada6ca4599da8ca1ea0830d",
+  "week7/outputs/hm/product_universe.csv": "838d2b211391a1551bb6912b2e515b896b43abb990309466d887f3ef948cd2fe",
+  "week7/outputs/hm/visual_top5.csv": "f5ed930de191e199b37c0b51ce283c48aed407880e59d07433e0ae7966383b73",
+  "week7/outputs/hm/metadata_top5.csv": "9a34a6e1022fcdc9b0c0218f44097449fb5b4ac2476adc5cf62508b72d878ac6",
+  "week7/outputs/hm/query_manifest.csv": "b9b17d9e7e2390d990e41e63c1b8098603f8f2ce72c7ea0bbf2a1aac21c36add",
+  "week7/outputs/hm/protocol_manifest.json": "e8eb30a3f8350dc6b73fa76693dc7a316b5a8881c14c0c332e322fd466987bb3"
+ },
+ "scriptSha256": "dd12a78c940ebed110cb03b40b7635b3ddae9ab685b6f052480ba2cc7d64615f",
+ "outputsSha256": {
+  "hybrid_components_v1.json": "2f7257dafb96a7cef573113a1858e610077ccf76febe62ae1a1c29c67eb7b7e5",
+  "hybrid_rankings_v1.json": "ace5520f67a196393d564db8fbe343c6be4213bb2f95549cd329abe4f0ee36f8",
+  "hybrid_top5.csv": "cdabdc3d8787c1a92a2db28be093d3ea1cd17b3ee5a6198ed126d6fbc1748998"
+ },
+ "python": "3.11.9",
+ "numpy": "2.2.1"
+}
