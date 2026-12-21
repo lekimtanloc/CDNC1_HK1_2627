@@ -1,0 +1,23 @@
+{
+  "source_commit": "c9dbfa525d905fd680fc317e1986bac7273271b9",
+  "local_snapshot": "md/submission_originals",
+  "original_symlinks": {
+    "configs/hm_evaluation.json": "../week7/config/evaluation.json",
+    "configs/hm_experiment.json": "../week7/config/experiment.json",
+    "data/annotations/hm": "../../week8/final_evaluation/labels",
+    "data/annotations/hybrid/annotation_key.csv": "../../../week9/research_alignment/evidence/annotation_pending_hybrid_v1/key_private.csv",
+    "data/annotations/hybrid/tasks_blinded.csv": "../../../week9/research_alignment/evidence/annotation_pending_hybrid_v1/tasks_blinded.csv",
+    "data/protocols/deepfashion": "../../results/week2/FashionRecommender/data_protocol",
+    "data/protocols/hm": "../../week7/outputs/hm",
+    "results/deepfashion": "week5/FashionRecommender",
+    "results/hybrid/initial_pool_evaluation.json": "../../week9/research_alignment/evidence/hybrid_evaluation_v1.json",
+    "results/hybrid/rankings.json": "../../week9/research_alignment/evidence/hybrid_v1/hybrid_rankings_v1.json",
+    "results/hybrid/score_components.json": "../../week9/research_alignment/evidence/hybrid_v1/hybrid_components_v1.json",
+    "results/hybrid/top5.csv": "../../week9/research_alignment/evidence/hybrid_v1/hybrid_top5.csv",
+    "results/metadata/top5.csv": "../../week7/outputs/hm/metadata_top5.csv",
+    "results/popularity": "week6/FashionRecommender",
+    "results/visual/top5.csv": "../../week7/outputs/hm/visual_top5.csv",
+    "src/feature_extraction/extract_embeddings.py": "../../week7/src/extract_embeddings.py"
+  },
+  "historical_replay_requires_original_inputs": true
+}

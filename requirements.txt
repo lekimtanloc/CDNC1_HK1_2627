@@ -1,0 +1,14 @@
+# Active DeepFashion / H&M retrieval and annotation evaluation pipeline.
+# Legacy NGNN and OutfitTransformer retain their separate environments.
+numpy
+Pillow
+torch
+torchvision
+matplotlib
+openpyxl
+pandas
+tqdm
+
+# Static verification and algorithm tests (not executed during packaging).
+pytest
+scikit-learn

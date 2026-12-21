@@ -1,0 +1,1511 @@
+{
+  "source_commit": "c9dbfa525d905fd680fc317e1986bac7273271b9",
+  "role": "Submission location map; not a new preregistration or replacement for historical freeze checks.",
+  "artifacts": [
+    {
+      "original_path": "week7/src/evaluate_recommendations.py",
+      "submission_path": "week7/src/evaluate_recommendations.py",
+      "original_sha256": "7a99be55897a56c6c512de435f982484a7d579c023a7b6ea64dcc3cfce291313",
+      "submission_sha256": "7a99be55897a56c6c512de435f982484a7d579c023a7b6ea64dcc3cfce291313",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/src/evaluate_recommendations_v2.py",
+      "submission_path": "week7/src/evaluate_recommendations_v2.py",
+      "original_sha256": "bd17100acabc17d1ce679f1d2e125aa9d20fd853fc1324d446824b2a31efcbcc",
+      "submission_sha256": "bd17100acabc17d1ce679f1d2e125aa9d20fd853fc1324d446824b2a31efcbcc",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/src/validate_annotations.py",
+      "submission_path": "week7/src/validate_annotations.py",
+      "original_sha256": "b5bfbd32e9498beccbc1673e2efb0b2dc8ce8dd6d18918359b31b696974a8c6f",
+      "submission_sha256": "b5bfbd32e9498beccbc1673e2efb0b2dc8ce8dd6d18918359b31b696974a8c6f",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/scripts/protocol_lib.py",
+      "submission_path": "week7/scripts/protocol_lib.py",
+      "original_sha256": "9d1ea9b54d7e656a6c912c622e62cec68cae13fe52465caa99bddce4c68d84ad",
+      "submission_sha256": "9d1ea9b54d7e656a6c912c622e62cec68cae13fe52465caa99bddce4c68d84ad",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/scripts/build_hm_protocol.py",
+      "submission_path": "week7/scripts/build_hm_protocol.py",
+      "original_sha256": "e71ed2d6a016ce6cc80eca6b37b642aaef5f8a8a35d2e32f5cbc699903878360",
+      "submission_sha256": "e71ed2d6a016ce6cc80eca6b37b642aaef5f8a8a35d2e32f5cbc699903878360",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/scripts/mutation_check_evaluator.py",
+      "submission_path": "week7/scripts/mutation_check_evaluator.py",
+      "original_sha256": "e3506bd4e99f49bd62fc156fa591079db00f41097e20e781ba04903949f3c911",
+      "submission_sha256": "e3506bd4e99f49bd62fc156fa591079db00f41097e20e781ba04903949f3c911",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/scripts/mutation_check_evaluator_v2.py",
+      "submission_path": "week7/scripts/mutation_check_evaluator_v2.py",
+      "original_sha256": "f53b9dc6ae9c45db5e17cfd428728e4c346b1349b7b3c68a5502a40c14c05e30",
+      "submission_sha256": "f53b9dc6ae9c45db5e17cfd428728e4c346b1349b7b3c68a5502a40c14c05e30",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/tests/test_protocol.py",
+      "submission_path": "week7/tests/test_protocol.py",
+      "original_sha256": "19581503f12f08519ebe4a59ae33bbda1a1d2c88336adff9b24372191936cf12",
+      "submission_sha256": "19581503f12f08519ebe4a59ae33bbda1a1d2c88336adff9b24372191936cf12",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/tests/test_evaluation.py",
+      "submission_path": "week7/tests/test_evaluation.py",
+      "original_sha256": "2b94fcba2b5ebb704d3de29c5ad3daa7bb005de47b492d1c9ffe744e91bf795b",
+      "submission_sha256": "2b94fcba2b5ebb704d3de29c5ad3daa7bb005de47b492d1c9ffe744e91bf795b",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/tests/test_evaluation_v2.py",
+      "submission_path": "week7/tests/test_evaluation_v2.py",
+      "original_sha256": "791fdaa65ebebb84cc835fff8349834e76e1ce08a6630cfe1f2ba2392872a501",
+      "submission_sha256": "791fdaa65ebebb84cc835fff8349834e76e1ce08a6630cfe1f2ba2392872a501",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/config/experiment.json",
+      "submission_path": "week7/config/experiment.json",
+      "original_sha256": "76518e9d23871795cc136197d03022fddf5a2d1da67694939faaf0cb737d95f2",
+      "submission_sha256": "76518e9d23871795cc136197d03022fddf5a2d1da67694939faaf0cb737d95f2",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/config/evaluation.json",
+      "submission_path": "week7/config/evaluation.json",
+      "original_sha256": "3d123fc3b139fe243370b051198fabef18ac8298d7c2d0968dbc0225e724667c",
+      "submission_sha256": "3d123fc3b139fe243370b051198fabef18ac8298d7c2d0968dbc0225e724667c",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/hm/visual_top5.csv",
+      "submission_path": "week7/outputs/hm/visual_top5.csv",
+      "original_sha256": "f5ed930de191e199b37c0b51ce283c48aed407880e59d07433e0ae7966383b73",
+      "submission_sha256": "f5ed930de191e199b37c0b51ce283c48aed407880e59d07433e0ae7966383b73",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/hm/embeddings_manifest.json",
+      "submission_path": "week7/outputs/hm/embeddings_manifest.json",
+      "original_sha256": "8f7529c1769467b8656c7ea002878b1099bc8280fada6ca4599da8ca1ea0830d",
+      "submission_sha256": "8f7529c1769467b8656c7ea002878b1099bc8280fada6ca4599da8ca1ea0830d",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/hm/near_duplicate_check.csv",
+      "submission_path": "week7/outputs/hm/near_duplicate_check.csv",
+      "original_sha256": "2a046c6dc682f730e2dc7407d92b67983e136362923fe9527a58eecd95d2938e",
+      "submission_sha256": "2a046c6dc682f730e2dc7407d92b67983e136362923fe9527a58eecd95d2938e",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/hm/protocol_manifest.json",
+      "submission_path": "week7/outputs/hm/protocol_manifest.json",
+      "original_sha256": "e8eb30a3f8350dc6b73fa76693dc7a316b5a8881c14c0c332e322fd466987bb3",
+      "submission_sha256": "e8eb30a3f8350dc6b73fa76693dc7a316b5a8881c14c0c332e322fd466987bb3",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/hm/metadata_run_log.json",
+      "submission_path": "week7/outputs/hm/metadata_run_log.json",
+      "original_sha256": "03add46d6994fbccaaebc78237920eb64df0875748296069e2dccec5142ffb88",
+      "submission_sha256": "03add46d6994fbccaaebc78237920eb64df0875748296069e2dccec5142ffb88",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/hm/product_universe.csv",
+      "submission_path": "week7/outputs/hm/product_universe.csv",
+      "original_sha256": "838d2b211391a1551bb6912b2e515b896b43abb990309466d887f3ef948cd2fe",
+      "submission_sha256": "838d2b211391a1551bb6912b2e515b896b43abb990309466d887f3ef948cd2fe",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/hm/query_manifest.csv",
+      "submission_path": "week7/outputs/hm/query_manifest.csv",
+      "original_sha256": "b9b17d9e7e2390d990e41e63c1b8098603f8f2ce72c7ea0bbf2a1aac21c36add",
+      "submission_sha256": "b9b17d9e7e2390d990e41e63c1b8098603f8f2ce72c7ea0bbf2a1aac21c36add",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/hm/metadata_top5.csv",
+      "submission_path": "week7/outputs/hm/metadata_top5.csv",
+      "original_sha256": "9a34a6e1022fcdc9b0c0218f44097449fb5b4ac2476adc5cf62508b72d878ac6",
+      "submission_sha256": "9a34a6e1022fcdc9b0c0218f44097449fb5b4ac2476adc5cf62508b72d878ac6",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/hm/pilot_manifest.csv",
+      "submission_path": "week7/outputs/hm/pilot_manifest.csv",
+      "original_sha256": "431e3641f5874824af212b108350a92959dd72333c37c63949f0ef9453d5ac09",
+      "submission_sha256": "431e3641f5874824af212b108350a92959dd72333c37c63949f0ef9453d5ac09",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/hm/near_duplicate_summary.json",
+      "submission_path": "week7/outputs/hm/near_duplicate_summary.json",
+      "original_sha256": "b76d3650d8a78fd3c0407838cd2e9f847de6c21a6319443b47d17e01d012bca3",
+      "submission_sha256": "b76d3650d8a78fd3c0407838cd2e9f847de6c21a6319443b47d17e01d012bca3",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/hm/visual_run_log.json",
+      "submission_path": "week7/outputs/hm/visual_run_log.json",
+      "original_sha256": "d03ef316c5f746f807ef454f9b7ac6ffad4af8db91226d123c0e76e36212b0a6",
+      "submission_sha256": "d03ef316c5f746f807ef454f9b7ac6ffad4af8db91226d123c0e76e36212b0a6",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/hm/dataset_audit.json",
+      "submission_path": "week7/outputs/hm/dataset_audit.json",
+      "original_sha256": "3b275db4cb896f1069fd0caa9950195e8cfd875d6500e3a01b3f8bc5dde5bdeb",
+      "submission_sha256": "3b275db4cb896f1069fd0caa9950195e8cfd875d6500e3a01b3f8bc5dde5bdeb",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/hm/method_comparison.csv",
+      "submission_path": "week7/outputs/hm/method_comparison.csv",
+      "original_sha256": "b6f6271f62cb6b02ca44a77ee5c7acb30d2230644fe8e7e2b76874b9cab7de5c",
+      "submission_sha256": "b6f6271f62cb6b02ca44a77ee5c7acb30d2230644fe8e7e2b76874b9cab7de5c",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/hm/visual_top5.json",
+      "submission_path": "week7/outputs/hm/visual_top5.json",
+      "original_sha256": "8c75cae1bdf197cfadc6c28de03385caadda8528ae0ef96d1cbbdeecbee237be",
+      "submission_sha256": "8c75cae1bdf197cfadc6c28de03385caadda8528ae0ef96d1cbbdeecbee237be",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/evaluation_private/pool_manifest.json",
+      "submission_path": "week7/outputs/evaluation_private/pool_manifest.json",
+      "original_sha256": "f3f23a813ddb31eeef987cca7ca5b47c9cbdef8317debfbcae967ec4eaa48dad",
+      "submission_sha256": "f3f23a813ddb31eeef987cca7ca5b47c9cbdef8317debfbcae967ec4eaa48dad",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/evaluation_private/annotation_key.csv",
+      "submission_path": "week7/outputs/evaluation_private/annotation_key.csv",
+      "original_sha256": "b2c36425bc095ac988e3656d934a9d6f09555c474b066aa91c2ca905cbc11147",
+      "submission_sha256": "b2c36425bc095ac988e3656d934a9d6f09555c474b066aa91c2ca905cbc11147",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/evaluation/evaluator_manifest.json",
+      "submission_path": "week7/outputs/evaluation/evaluator_manifest.json",
+      "original_sha256": "9fa966566c12a151b90b3ac18975cfdde39618657d50b7391c23f2efc4cc2dc3",
+      "submission_sha256": "9fa966566c12a151b90b3ac18975cfdde39618657d50b7391c23f2efc4cc2dc3",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/evaluation/annotation_manifest.json",
+      "submission_path": "week7/outputs/evaluation/annotation_manifest.json",
+      "original_sha256": "f0a003382c29545bd499b334f2224333728df83e94a0fa497b762fd04439bbf3",
+      "submission_sha256": "f0a003382c29545bd499b334f2224333728df83e94a0fa497b762fd04439bbf3",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/evaluation/annotation_tasks.csv",
+      "submission_path": "week7/outputs/evaluation/annotation_tasks.csv",
+      "original_sha256": "c80b66c95ce014731d719515da7659acaf965eb758d24ffab3d96b9b1bd800fe",
+      "submission_sha256": "c80b66c95ce014731d719515da7659acaf965eb758d24ffab3d96b9b1bd800fe",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/methodology/evaluator_v2_manifest.json",
+      "submission_path": "week7/outputs/methodology/evaluator_v2_manifest.json",
+      "original_sha256": "3f3bf1f900ea741c559ef869eb83dce238093b283d3b4488d1c7e2bce5b11c0e",
+      "submission_sha256": "3f3bf1f900ea741c559ef869eb83dce238093b283d3b4488d1c7e2bce5b11c0e",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/methodology/research_decisions.json",
+      "submission_path": "week7/outputs/methodology/research_decisions.json",
+      "original_sha256": "53164973e6365b241c89d541a6b04dfc0eefcf4f6ff3691fbaa68bd0a8a6fd7f",
+      "submission_sha256": "53164973e6365b241c89d541a6b04dfc0eefcf4f6ff3691fbaa68bd0a8a6fd7f",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week9/research_alignment/scripts/build_hybrid.py",
+      "submission_path": "week9/research_alignment/scripts/build_hybrid.py",
+      "original_sha256": "dd12a78c940ebed110cb03b40b7635b3ddae9ab685b6f052480ba2cc7d64615f",
+      "submission_sha256": "dd12a78c940ebed110cb03b40b7635b3ddae9ab685b6f052480ba2cc7d64615f",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week9/research_alignment/evidence/hybrid_v1/hybrid_rankings_v1.json",
+      "submission_path": "week9/research_alignment/evidence/hybrid_v1/hybrid_rankings_v1.json",
+      "original_sha256": "ace5520f67a196393d564db8fbe343c6be4213bb2f95549cd329abe4f0ee36f8",
+      "submission_sha256": "ace5520f67a196393d564db8fbe343c6be4213bb2f95549cd329abe4f0ee36f8",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week9/research_alignment/evidence/hybrid_v1/hybrid_top5.csv",
+      "submission_path": "week9/research_alignment/evidence/hybrid_v1/hybrid_top5.csv",
+      "original_sha256": "cdabdc3d8787c1a92a2db28be093d3ea1cd17b3ee5a6198ed126d6fbc1748998",
+      "submission_sha256": "cdabdc3d8787c1a92a2db28be093d3ea1cd17b3ee5a6198ed126d6fbc1748998",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week9/research_alignment/evidence/hybrid_v1/manifest.json",
+      "submission_path": "week9/research_alignment/evidence/hybrid_v1/manifest.json",
+      "original_sha256": "c988855e319f410b21cec109732f231ecf3914a46b4074a09fbc3e30121f6a34",
+      "submission_sha256": "c988855e319f410b21cec109732f231ecf3914a46b4074a09fbc3e30121f6a34",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week2/FashionRecommender/data_protocol/valid.csv",
+      "submission_path": "data/protocols/deepfashion/valid.csv",
+      "original_sha256": "b76bd330cf9dcd32079e8ffb135c3cfe1155e88f78fad1fd02ed910a2c430842",
+      "submission_sha256": "b76bd330cf9dcd32079e8ffb135c3cfe1155e88f78fad1fd02ed910a2c430842",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week2/FashionRecommender/data_protocol/ground_truth_train.csv",
+      "submission_path": "data/protocols/deepfashion/ground_truth_train.csv",
+      "original_sha256": "e594c5ae41542333f42154861edb146999a9d2a0fb5d00378d62926194c00b96",
+      "submission_sha256": "e594c5ae41542333f42154861edb146999a9d2a0fb5d00378d62926194c00b96",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week2/FashionRecommender/data_protocol/test.csv",
+      "submission_path": "data/protocols/deepfashion/test.csv",
+      "original_sha256": "99ed276b17a17fac3082558851b0df10d821dd24c75f250a5316523aad744427",
+      "submission_sha256": "99ed276b17a17fac3082558851b0df10d821dd24c75f250a5316523aad744427",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week2/FashionRecommender/data_protocol/ground_truth_valid.csv",
+      "submission_path": "data/protocols/deepfashion/ground_truth_valid.csv",
+      "original_sha256": "d920987cb09fa5a46ddf62e2dba9ddef5d374fee365c616a6adab324d084647f",
+      "submission_sha256": "d920987cb09fa5a46ddf62e2dba9ddef5d374fee365c616a6adab324d084647f",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week2/FashionRecommender/data_protocol/validation_report.json",
+      "submission_path": "data/protocols/deepfashion/validation_report.json",
+      "original_sha256": "369b5c312fabff2428fe82c5de4915c76f8ddff16aafa4a59e8230abe52f95f5",
+      "submission_sha256": "369b5c312fabff2428fe82c5de4915c76f8ddff16aafa4a59e8230abe52f95f5",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week2/FashionRecommender/data_protocol/train.csv",
+      "submission_path": "data/protocols/deepfashion/train.csv",
+      "original_sha256": "aac88012e9a6e5200edfb1c3363755f7e7198c1046dcc60f374f4701ed23a116",
+      "submission_sha256": "aac88012e9a6e5200edfb1c3363755f7e7198c1046dcc60f374f4701ed23a116",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week2/FashionRecommender/data_protocol/inventory.csv",
+      "submission_path": "data/protocols/deepfashion/inventory.csv",
+      "original_sha256": "9122450d7cbb8fb556d52235257b05eaa580eaa2d8de314fe663db3912a35f19",
+      "submission_sha256": "9122450d7cbb8fb556d52235257b05eaa580eaa2d8de314fe663db3912a35f19",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week2/FashionRecommender/data_protocol/ground_truth_test.csv",
+      "submission_path": "data/protocols/deepfashion/ground_truth_test.csv",
+      "original_sha256": "a0d6e328cf8ebad14d6b6046e3b3bd19d352fbe6d94a83eee8e1d2dc3b7b3b65",
+      "submission_sha256": "a0d6e328cf8ebad14d6b6046e3b3bd19d352fbe6d94a83eee8e1d2dc3b7b3b65",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week2/FashionRecommender/data_protocol/tracking.sqlite3",
+      "submission_path": "data/protocols/deepfashion/tracking.sqlite3",
+      "original_sha256": "4fbf317b0c4eaf262c4427073587233f5f0d2a566ad9e75c3a40a12413bb9e28",
+      "submission_sha256": "4fbf317b0c4eaf262c4427073587233f5f0d2a566ad9e75c3a40a12413bb9e28",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week8/final_evaluation/labels/annotator_01.csv",
+      "submission_path": "data/annotations/hm/annotator_01.csv",
+      "original_sha256": "fe2e331e535c6b1aae74d56ed91a7494b11d4b1e58759e03053caebadc52a662",
+      "submission_sha256": "fe2e331e535c6b1aae74d56ed91a7494b11d4b1e58759e03053caebadc52a662",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week8/final_evaluation/labels/annotator_02.csv",
+      "submission_path": "data/annotations/hm/annotator_02.csv",
+      "original_sha256": "016ae4ca2049787832e9f2a457df5b6cfc82f795c4288e076bb37842ae6c9b89",
+      "submission_sha256": "016ae4ca2049787832e9f2a457df5b6cfc82f795c4288e076bb37842ae6c9b89",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week8/final_evaluation/labels/export_report.json",
+      "submission_path": "data/annotations/hm/export_report.json",
+      "original_sha256": "9a0a5e900d792d244fc67bda12fd939b9724a676a4083446c57e0e947dd83163",
+      "submission_sha256": "9a0a5e900d792d244fc67bda12fd939b9724a676a4083446c57e0e947dd83163",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week9/research_alignment/evidence/annotation_pending_hybrid_v1/tasks_blinded.csv",
+      "submission_path": "data/annotations/hybrid/tasks_blinded.csv",
+      "original_sha256": "e4c1756486366dcd037eeac27a507b418e77b300aa52293869b879425d511a88",
+      "submission_sha256": "e4c1756486366dcd037eeac27a507b418e77b300aa52293869b879425d511a88",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week9/research_alignment/evidence/annotation_pending_hybrid_v1/key_private.csv",
+      "submission_path": "data/annotations/hybrid/key_private.csv",
+      "original_sha256": "ac27404d740bbc8e246ede4607cf42767667489ffa7871c06916366691e4910b",
+      "submission_sha256": "ac27404d740bbc8e246ede4607cf42767667489ffa7871c06916366691e4910b",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "data/annotations/hybrid/supplemental_labels.csv",
+      "submission_path": "data/annotations/hybrid/supplemental_labels.csv",
+      "original_sha256": "888f285f770a4181c35e1d6158441eb73c9cb3672f1f7beb5caadf15cd45e731",
+      "submission_sha256": "888f285f770a4181c35e1d6158441eb73c9cb3672f1f7beb5caadf15cd45e731",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "data/annotations/hybrid/label_source.json",
+      "submission_path": "data/annotations/hybrid/label_source.json",
+      "original_sha256": "d84765e92e257408f3988c953a38fab7aed2ac770f91df0823b53c668792c6d3",
+      "submission_sha256": "d84765e92e257408f3988c953a38fab7aed2ac770f91df0823b53c668792c6d3",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week8/evaluation_human_calibrated_complete/work/a01_main_AI_PREDICTED.csv",
+      "submission_path": "data/annotations/provenance/a01_draft.csv",
+      "original_sha256": "b681abff8df1bebf41438a12e7386c83d1b89f113b43c80a5eeee9dd8f0de13f",
+      "submission_sha256": "b681abff8df1bebf41438a12e7386c83d1b89f113b43c80a5eeee9dd8f0de13f",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week8/evaluation_human_calibrated_complete/work/a01_main_lock.json",
+      "submission_path": "data/annotations/provenance/a01_draft_lock.json",
+      "original_sha256": "3a64946bd05181d19088dcb59a82c29be0459b0f87218046b7f4315032b2dda2",
+      "submission_sha256": "3a64946bd05181d19088dcb59a82c29be0459b0f87218046b7f4315032b2dda2",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week8/evaluation_human_calibrated_complete/label_provenance.csv",
+      "submission_path": "data/annotations/provenance/draft_label_provenance.csv",
+      "original_sha256": "2127b3e18ebe2a781bd1591893a9e7fa4b819d9e9343d071fd043abfedfe72b9",
+      "submission_sha256": "2127b3e18ebe2a781bd1591893a9e7fa4b819d9e9343d071fd043abfedfe72b9",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week8/evaluation_human_calibrated_complete/work/a01_human/annotator_01_pilot.csv",
+      "submission_path": "data/annotations/provenance/a01_human_pilot.csv",
+      "original_sha256": "147bb6c6301f398bab9811022aa74781a6a3ccd9210a98c2509100de27426c06",
+      "submission_sha256": "147bb6c6301f398bab9811022aa74781a6a3ccd9210a98c2509100de27426c06",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/agreement/annotator_agreement.csv",
+      "submission_path": "results/agreement/annotator_agreement.csv",
+      "original_sha256": "4608893e525edc32d14e6ea1aac0168cbdd2b69b0fdff0a39600e689ac7bf945",
+      "submission_sha256": "4608893e525edc32d14e6ea1aac0168cbdd2b69b0fdff0a39600e689ac7bf945",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/application/local_performance.json",
+      "submission_path": "results/application/local_performance.json",
+      "original_sha256": "46035e4fc9c9914f73a2239258c163f35dea328d6922d28925e95a1945959250",
+      "submission_sha256": "46035e4fc9c9914f73a2239258c163f35dea328d6922d28925e95a1945959250",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/application/recommendation_parity.json",
+      "submission_path": "results/application/recommendation_parity.json",
+      "original_sha256": "a74b172b41aa728499113ce548de01a49ed9201ececac81d9f097328e2765fa4",
+      "submission_sha256": "a74b172b41aa728499113ce548de01a49ed9201ececac81d9f097328e2765fa4",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/application/recommendations_three_methods.json",
+      "submission_path": "results/application/recommendations_three_methods.json",
+      "original_sha256": "55d26e9379120bbade224bdadf1f9befe1bbeb54acfb47a60b3ec27bbe915382",
+      "submission_sha256": "55d26e9379120bbade224bdadf1f9befe1bbeb54acfb47a60b3ec27bbe915382",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/visual/human_evaluation/disagreement_summary.json",
+      "submission_path": "results/visual/human_evaluation/disagreement_summary.json",
+      "original_sha256": "da2b829268e77d841ca04e1e3eb8f3fb5aecaff74998c00b576decec3ae7a97c",
+      "submission_sha256": "da2b829268e77d841ca04e1e3eb8f3fb5aecaff74998c00b576decec3ae7a97c",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/visual/human_evaluation/disagreements.csv",
+      "submission_path": "results/visual/human_evaluation/disagreements.csv",
+      "original_sha256": "4c2ef4e25af48b963a00c9ea40418b8fcf5f2fe1ebffea5731b09d516aaa9b22",
+      "submission_sha256": "4c2ef4e25af48b963a00c9ea40418b8fcf5f2fe1ebffea5731b09d516aaa9b22",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/visual/human_evaluation/evaluation.json",
+      "submission_path": "results/visual/human_evaluation/evaluation.json",
+      "original_sha256": "7c06900d605460fbd345d476fa79cd5f447d50cfcb8ac4de82965c843b68dd6f",
+      "submission_sha256": "7c06900d605460fbd345d476fa79cd5f447d50cfcb8ac4de82965c843b68dd6f",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/visual/human_evaluation/gate/reporting_gate.json",
+      "submission_path": "results/visual/human_evaluation/gate/reporting_gate.json",
+      "original_sha256": "95ede3802b19c7882d47b318932da4baf1e68e91ebef7b6076cf08c89444649a",
+      "submission_sha256": "95ede3802b19c7882d47b318932da4baf1e68e91ebef7b6076cf08c89444649a",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/visual/human_evaluation/labels_lock.json",
+      "submission_path": "results/visual/human_evaluation/labels_lock.json",
+      "original_sha256": "e307170cbb6f0c3349057af9131c36faa8028253cc11e4a302e59080df33e207",
+      "submission_sha256": "e307170cbb6f0c3349057af9131c36faa8028253cc11e4a302e59080df33e207",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/visual/human_evaluation/per_query_metrics.csv",
+      "submission_path": "results/visual/human_evaluation/per_query_metrics.csv",
+      "original_sha256": "76859921071d551582727fac974df361fd4ca15ad86c46c234682f495aa7e798",
+      "submission_sha256": "76859921071d551582727fac974df361fd4ca15ad86c46c234682f495aa7e798",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/visual/human_evaluation/tables/agreement_by_group.csv",
+      "submission_path": "results/visual/human_evaluation/tables/agreement_by_group.csv",
+      "original_sha256": "4caa42bda0986747e4399731c29e8dddfe9cc769798e28a6ac320e396ee3c18e",
+      "submission_sha256": "4caa42bda0986747e4399731c29e8dddfe9cc769798e28a6ac320e396ee3c18e",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/visual/human_evaluation/tables/disagreement_by_source.csv",
+      "submission_path": "results/visual/human_evaluation/tables/disagreement_by_source.csv",
+      "original_sha256": "f23df1ca9c613015dc2f3dacac311b181dd1e3695bc3808ffa566ece4a74c712",
+      "submission_sha256": "f23df1ca9c613015dc2f3dacac311b181dd1e3695bc3808ffa566ece4a74c712",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/visual/human_evaluation/tables/label_distribution.csv",
+      "submission_path": "results/visual/human_evaluation/tables/label_distribution.csv",
+      "original_sha256": "d0b5d3739cd1e2b39e5c89da938ce51376522493232aadcfa8f67639d2fe93d6",
+      "submission_sha256": "d0b5d3739cd1e2b39e5c89da938ce51376522493232aadcfa8f67639d2fe93d6",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/visual/human_evaluation/tables/per_group_metrics.csv",
+      "submission_path": "results/visual/human_evaluation/tables/per_group_metrics.csv",
+      "original_sha256": "9463687155afd9452cd33cbe09b5ed4c8ecdff40941200f8924e4079f0f96454",
+      "submission_sha256": "9463687155afd9452cd33cbe09b5ed4c8ecdff40941200f8924e4079f0f96454",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/visual/human_evaluation/tables/proxy_vs_annotation.csv",
+      "submission_path": "results/visual/human_evaluation/tables/proxy_vs_annotation.csv",
+      "original_sha256": "b47dc67fa04a27eaf9870a84e8332d36959d6fcc5849ea2a5c8f4a1a0aa1a207",
+      "submission_sha256": "b47dc67fa04a27eaf9870a84e8332d36959d6fcc5849ea2a5c8f4a1a0aa1a207",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/visual/human_evaluation/tables/visual_examples_labels.csv",
+      "submission_path": "results/visual/human_evaluation/tables/visual_examples_labels.csv",
+      "original_sha256": "4bb888c57aeeb46e2f5e634a47d2939b3942921d680831cfa8d40af9dd96114b",
+      "submission_sha256": "4bb888c57aeeb46e2f5e634a47d2939b3942921d680831cfa8d40af9dd96114b",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/visual/visual_vs_metadata.csv",
+      "submission_path": "results/visual/visual_vs_metadata.csv",
+      "original_sha256": "fbaf4b3504b7e74c32640ea7c66fe588501b9692f3e78903fb9f17ba5502d912",
+      "submission_sha256": "fbaf4b3504b7e74c32640ea7c66fe588501b9692f3e78903fb9f17ba5502d912",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/visual/visual_vs_random.csv",
+      "submission_path": "results/visual/visual_vs_random.csv",
+      "original_sha256": "7fe35ea9e5c496d259c5f33637852161b71e33c067d500ea1b72bfe2a1bac54e",
+      "submission_sha256": "7fe35ea9e5c496d259c5f33637852161b71e33c067d500ea1b72bfe2a1bac54e",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/hybrid/hybrid_evaluation.json",
+      "submission_path": "results/hybrid/hybrid_evaluation.json",
+      "original_sha256": "97207a27a4a86c6b0795d337738b9ca1ce1e6a0bab732ff1a2fa619d12e1f756",
+      "submission_sha256": "97207a27a4a86c6b0795d337738b9ca1ce1e6a0bab732ff1a2fa619d12e1f756",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week9/research_alignment/evidence/hybrid_evaluation_v1.json",
+      "submission_path": "provenance/published_inputs/hybrid_initial_pool.json",
+      "original_sha256": "1444382e41dc6586b444f1fe8aae662a1791d3f465bf3644a253b734bfd27519",
+      "submission_sha256": "1444382e41dc6586b444f1fe8aae662a1791d3f465bf3644a253b734bfd27519",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/automated_quality/quality_comparison.csv",
+      "submission_path": "results/proxy/quality_comparison.csv",
+      "original_sha256": "c5e8f96a67c3f897709c1005691a861d8f5e3046741263fd08e8b05d6b225ad9",
+      "submission_sha256": "c5e8f96a67c3f897709c1005691a861d8f5e3046741263fd08e8b05d6b225ad9",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/automated_quality/quality_by_category.csv",
+      "submission_path": "results/proxy/quality_by_category.csv",
+      "original_sha256": "277fc344c560af7c2e479a7692a990ccd90645c463ebbff0e96b488adb4b4274",
+      "submission_sha256": "277fc344c560af7c2e479a7692a990ccd90645c463ebbff0e96b488adb4b4274",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/automated_quality/quality_details.json",
+      "submission_path": "results/proxy/quality_details.json",
+      "original_sha256": "f3a29064823a22effb5d85b72c542f512cdf17c6829e88b69a1103b8cf45dfb9",
+      "submission_sha256": "f3a29064823a22effb5d85b72c542f512cdf17c6829e88b69a1103b8cf45dfb9",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/automated_quality/quality_manifest.json",
+      "submission_path": "results/proxy/quality_manifest.json",
+      "original_sha256": "4a3ce3ead671ae1c8e783b3ba64a34a3fbf17c9091472387726a4ca413276223",
+      "submission_sha256": "4a3ce3ead671ae1c8e783b3ba64a34a3fbf17c9091472387726a4ca413276223",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week7/outputs/automated_quality/quality_metrics_per_query.csv",
+      "submission_path": "results/proxy/quality_metrics_per_query.csv",
+      "original_sha256": "6fcb3da3ccfe29e320aaf95c001e3ff01121c584c98d0f4607f80ef1e33348c9",
+      "submission_sha256": "6fcb3da3ccfe29e320aaf95c001e3ff01121c584c98d0f4607f80ef1e33348c9",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week9/evidence/parity_report_final.json",
+      "submission_path": "results/application/embedding_parity.json",
+      "original_sha256": "de336911604645611ea47d8fbf52093ee1b9caacd249144aca96aac4d3834523",
+      "submission_sha256": "de336911604645611ea47d8fbf52093ee1b9caacd249144aca96aac4d3834523",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "week9/independent_final_review/evidence/offline_check.json",
+      "submission_path": "results/application/preprocessing_check.json",
+      "original_sha256": "e3dd6082b6f4c6bf4728f02d493e7ad0a5f69ae924aff3af03c0fe2240cee89e",
+      "submission_sha256": "e3dd6082b6f4c6bf4728f02d493e7ad0a5f69ae924aff3af03c0fe2240cee89e",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "FashionRecommender/LICENSE",
+      "submission_path": "licenses/fashion_recommender.txt",
+      "original_sha256": "d0a24fd3c4d888e0b221ece874bc5a86019d0c07ab8b96e0e77b7684a12eaad8",
+      "submission_sha256": "d0a24fd3c4d888e0b221ece874bc5a86019d0c07ab8b96e0e77b7684a12eaad8",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/audit_verification/source_evidence.json",
+      "submission_path": "provenance/published_inputs/source_evidence.json",
+      "original_sha256": "dec37c0610f5ae66c9363b3ca7ac2f44860d51d9c20b157dc326c3245a760088",
+      "submission_sha256": "dec37c0610f5ae66c9363b3ca7ac2f44860d51d9c20b157dc326c3245a760088",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/audit_verification/rgb_to_id.csv",
+      "submission_path": "data/mappings/rgb_to_id.csv",
+      "original_sha256": "01526cbe4f2ff20e88028a8b5ddaaee5ce0f53be4f1298c4d806c3ff821a9eb6",
+      "submission_sha256": "01526cbe4f2ff20e88028a8b5ddaaee5ce0f53be4f1298c4d806c3ff821a9eb6",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/v2/mapping/decision.json",
+      "submission_path": "configs/mask_mapping.json",
+      "original_sha256": "aa57df98669d18481b07c6c2df2a687c8870e4bb749a819c0cb358ac3ef7b1f6",
+      "submission_sha256": "aa57df98669d18481b07c6c2df2a687c8870e4bb749a819c0cb358ac3ef7b1f6",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/v2/mapping/mapping_de_xuat.csv",
+      "submission_path": "data/mappings/mask_mapping.csv",
+      "original_sha256": "f25bc101e8e6f6171ba6391b2be995a0f6b55e5573ab138698e6bbe788764d3b",
+      "submission_sha256": "f25bc101e8e6f6171ba6391b2be995a0f6b55e5573ab138698e6bbe788764d3b",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/artifacts_completed/fixed_all_index.csv",
+      "submission_path": "results/deepfashion/extraction/bbox_v1/fixed_all_index.csv",
+      "original_sha256": "967132884af9fa9100663cab6afb720e7dff31680b9fa0670c93b19d8a235bb0",
+      "submission_sha256": "967132884af9fa9100663cab6afb720e7dff31680b9fa0670c93b19d8a235bb0",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/artifacts_completed/popularity.csv",
+      "submission_path": "results/deepfashion/extraction/bbox_v1/popularity.csv",
+      "original_sha256": "53c61020e63d47374ecf3d527412b4bbda32176babfbb1c149d7fe8695dd5441",
+      "submission_sha256": "53c61020e63d47374ecf3d527412b4bbda32176babfbb1c149d7fe8695dd5441",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/artifacts_completed/popularity_lineage.json",
+      "submission_path": "results/deepfashion/extraction/bbox_v1/popularity_lineage.json",
+      "original_sha256": "0c8352c07de107229a0d8b8cd87fa435af52ac3be256cf3138a43cf65cc168fd",
+      "submission_sha256": "0c8352c07de107229a0d8b8cd87fa435af52ac3be256cf3138a43cf65cc168fd",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/artifacts_completed/crop_checks.json",
+      "submission_path": "results/deepfashion/extraction/bbox_v1/crop_checks.json",
+      "original_sha256": "fcee15f49e2647ec2e02cd4b9afdd2a58c5145dac961f805aa55a63918e3bf78",
+      "submission_sha256": "fcee15f49e2647ec2e02cd4b9afdd2a58c5145dac961f805aa55a63918e3bf78",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/artifacts_completed/sanity_checks.json",
+      "submission_path": "results/deepfashion/extraction/bbox_v1/sanity_checks.json",
+      "original_sha256": "840c4770df468bfb048015fcbca5dd1f057b30a58d2d099ef4fb95723c64bc15",
+      "submission_sha256": "840c4770df468bfb048015fcbca5dd1f057b30a58d2d099ef4fb95723c64bc15",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/artifacts_completed/manifest.json",
+      "submission_path": "results/deepfashion/extraction/bbox_v1/manifest.json",
+      "original_sha256": "3717a1999b617a7c1b20b0e60371a35278236ebcfe7a95f677f888549842498f",
+      "submission_sha256": "3717a1999b617a7c1b20b0e60371a35278236ebcfe7a95f677f888549842498f",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/v2/artifacts_v2/fixed_all_v2_index.csv",
+      "submission_path": "results/deepfashion/extraction/bbox_v1/fixed_all_index.csv",
+      "original_sha256": "967132884af9fa9100663cab6afb720e7dff31680b9fa0670c93b19d8a235bb0",
+      "submission_sha256": "967132884af9fa9100663cab6afb720e7dff31680b9fa0670c93b19d8a235bb0",
+      "kind": "deduplicated_identical_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/v2/artifacts_v2/crop_checks_v2.json",
+      "submission_path": "results/deepfashion/extraction/bbox_v2/crop_checks_v2.json",
+      "original_sha256": "4eef465acb3363b42f4a4350b3a5dcd1ae0ab453905081b81d81911ee2fa9e0a",
+      "submission_sha256": "4eef465acb3363b42f4a4350b3a5dcd1ae0ab453905081b81d81911ee2fa9e0a",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/v2/artifacts_v2/sanity_checks_v2.json",
+      "submission_path": "results/deepfashion/extraction/bbox_v2/sanity_checks_v2.json",
+      "original_sha256": "5c18091f638587f12ed8b4e0d6174911bf6cf786c627e208a03765921a65b84a",
+      "submission_sha256": "5c18091f638587f12ed8b4e0d6174911bf6cf786c627e208a03765921a65b84a",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/v2/artifacts_v2/manifest_v2.json",
+      "submission_path": "results/deepfashion/extraction/bbox_v2/manifest_v2.json",
+      "original_sha256": "33cf9f209c91b89987e899aaac26b9c8f6ccf24f73ddcf8df43b3536c5097c76",
+      "submission_sha256": "33cf9f209c91b89987e899aaac26b9c8f6ccf24f73ddcf8df43b3536c5097c76",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/metrics_valid.csv",
+      "submission_path": "results/deepfashion/metrics_valid.csv",
+      "original_sha256": "8b33ebe18c4771d90a2bfecf166b5c8529ada86f12e910ee2839198060b90a18",
+      "submission_sha256": "8b33ebe18c4771d90a2bfecf166b5c8529ada86f12e910ee2839198060b90a18",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/metrics_test_day_du.csv",
+      "submission_path": "results/deepfashion/metrics_test_day_du.csv",
+      "original_sha256": "25fc3047e793c5f04a27f3edf4479f13ffb3a176cd356229d16f052aa5a8bb4c",
+      "submission_sha256": "25fc3047e793c5f04a27f3edf4479f13ffb3a176cd356229d16f052aa5a8bb4c",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/paired_valid.json",
+      "submission_path": "results/deepfashion/paired_valid.json",
+      "original_sha256": "467cb1cc30b6605aab3b1aa3223c43b851b1329ce51fb04dd578cd97e0da04d9",
+      "submission_sha256": "467cb1cc30b6605aab3b1aa3223c43b851b1329ce51fb04dd578cd97e0da04d9",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/paired_day_du.json",
+      "submission_path": "results/deepfashion/paired_day_du.json",
+      "original_sha256": "dc36db2794922bb3add32e3e389ab7920d576760b78cd8471b6da2a1776a160c",
+      "submission_sha256": "dc36db2794922bb3add32e3e389ab7920d576760b78cd8471b6da2a1776a160c",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/baseline_chinh_day_du.json",
+      "submission_path": "results/deepfashion/baseline_chinh_day_du.json",
+      "original_sha256": "97c2f8c281e1195c3f9fe740b1e91d426c7d10af13ca06799a56f465d205a932",
+      "submission_sha256": "97c2f8c281e1195c3f9fe740b1e91d426c7d10af13ca06799a56f465d205a932",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/chronology_day_du.json",
+      "submission_path": "results/deepfashion/chronology_day_du.json",
+      "original_sha256": "1f4f49bbbc23836b5ff01ca729d1e5e282752a84bcaf53dad35b3223697e10e0",
+      "submission_sha256": "1f4f49bbbc23836b5ff01ca729d1e5e282752a84bcaf53dad35b3223697e10e0",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/t_q_valid.csv",
+      "submission_path": "results/deepfashion/t_q_valid.csv",
+      "original_sha256": "f10fbc026d4da818341ae05e69d083aa4564b56b46b722d9dbb2fd2f28fb8641",
+      "submission_sha256": "f10fbc026d4da818341ae05e69d083aa4564b56b46b722d9dbb2fd2f28fb8641",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/t_q_test.csv",
+      "submission_path": "results/deepfashion/t_q_test.csv",
+      "original_sha256": "79396608ac952be8aea5a1552e960090169b795ee0a8bfc0ab2395f7d20ab96c",
+      "submission_sha256": "79396608ac952be8aea5a1552e960090169b795ee0a8bfc0ab2395f7d20ab96c",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/reference_levels_day_du.csv",
+      "submission_path": "results/deepfashion/reference_levels_day_du.csv",
+      "original_sha256": "16745cf2df83ce75ff18b3a6a1a3cf97508b598c75a5990821c16d36510510e3",
+      "submission_sha256": "16745cf2df83ce75ff18b3a6a1a3cf97508b598c75a5990821c16d36510510e3",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/popularity_reference_test_day_du.csv",
+      "submission_path": "results/deepfashion/popularity_reference_test_day_du.csv",
+      "original_sha256": "c95c90b1d19f09a2517219136c87fcf8f454bfea41ee7fa843ed3ffbdfd762ef",
+      "submission_sha256": "c95c90b1d19f09a2517219136c87fcf8f454bfea41ee7fa843ed3ffbdfd762ef",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/popularity_reference_valid_day_du.csv",
+      "submission_path": "results/deepfashion/popularity_reference_valid_day_du.csv",
+      "original_sha256": "a612dcfa63ea25b93271102e79b4530d4de6c1e735b72994a720b02fa98759d1",
+      "submission_sha256": "a612dcfa63ea25b93271102e79b4530d4de6c1e735b72994a720b02fa98759d1",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/freeze.json",
+      "submission_path": "results/deepfashion/freeze.json",
+      "original_sha256": "7ad87a68e3c14337ca03267ce4257e50d887f530236314832b6efa67e5540e2e",
+      "submission_sha256": "7ad87a68e3c14337ca03267ce4257e50d887f530236314832b6efa67e5540e2e",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/group_rules_day_du.json",
+      "submission_path": "results/deepfashion/group_rules_day_du.json",
+      "original_sha256": "86e903bb4429cdba62c8dc1bb10d2afcf6707db89b0fc3d10ddf3a8696634855",
+      "submission_sha256": "86e903bb4429cdba62c8dc1bb10d2afcf6707db89b0fc3d10ddf3a8696634855",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/group_membership_day_du.csv",
+      "submission_path": "results/deepfashion/group_membership_day_du.csv",
+      "original_sha256": "815146e6452e16e98d059aad1b0eeee31bd15155c5c994a57a419e238c3cb48c",
+      "submission_sha256": "815146e6452e16e98d059aad1b0eeee31bd15155c5c994a57a419e238c3cb48c",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/group_metrics_day_du.csv",
+      "submission_path": "results/deepfashion/group_metrics_day_du.csv",
+      "original_sha256": "09a1d103d2b636ec4a73c81c2e07bba62a464a1b8e124c6507e41dff1467da6d",
+      "submission_sha256": "09a1d103d2b636ec4a73c81c2e07bba62a464a1b8e124c6507e41dff1467da6d",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/category_rule_v2.json",
+      "submission_path": "results/deepfashion/category_rule_v2.json",
+      "original_sha256": "518465d3fc020b7fd13e0ee4801b6bb4e76cf87324a8532443fb6efbeaa6e8ed",
+      "submission_sha256": "518465d3fc020b7fd13e0ee4801b6bb4e76cf87324a8532443fb6efbeaa6e8ed",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/category_rule_v2_hash.json",
+      "submission_path": "results/deepfashion/category_rule_v2_hash.json",
+      "original_sha256": "575cd422e176910eb177c1291c80457dbbb5858d388f8ebd5da8ba744847ba41",
+      "submission_sha256": "575cd422e176910eb177c1291c80457dbbb5858d388f8ebd5da8ba744847ba41",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/category_v2.csv",
+      "submission_path": "results/deepfashion/category_v2.csv",
+      "original_sha256": "96d1ad42310d4d3d6f4d471907fc47e5254a98eea049508986da57bbf59ec7f3",
+      "submission_sha256": "96d1ad42310d4d3d6f4d471907fc47e5254a98eea049508986da57bbf59ec7f3",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/category_check_result.json",
+      "submission_path": "results/deepfashion/category_check_result.json",
+      "original_sha256": "7c9166eb8dc7423984c4d4ed7117be4d668aeea8744d940667fa8721e5e82289",
+      "submission_sha256": "7c9166eb8dc7423984c4d4ed7117be4d668aeea8744d940667fa8721e5e82289",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/old_valid_index.csv",
+      "submission_path": "results/deepfashion/old_valid_index.csv",
+      "original_sha256": "aebb975c6b850b8edba8a13e06060a2dedfd4cab2e48da9f7532b9cc1f88bf8e",
+      "submission_sha256": "aebb975c6b850b8edba8a13e06060a2dedfd4cab2e48da9f7532b9cc1f88bf8e",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/split_source_checks.json",
+      "submission_path": "results/deepfashion/split_source_checks.json",
+      "original_sha256": "0157c29c14f2c30a899b0826f7ee77d9f8518987e4f37242b3d6b0eb6d5e41f1",
+      "submission_sha256": "0157c29c14f2c30a899b0826f7ee77d9f8518987e4f37242b3d6b0eb6d5e41f1",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/vectors_index_5b.csv",
+      "submission_path": "results/deepfashion/mask_ablation/vectors_index_5b.csv",
+      "original_sha256": "66dae9a8d351b8b773f28a336b76f74d0bbfa311058792970e9cb57355a67254",
+      "submission_sha256": "66dae9a8d351b8b773f28a336b76f74d0bbfa311058792970e9cb57355a67254",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/metrics_valid_5b.csv",
+      "submission_path": "results/deepfashion/mask_ablation/metrics_valid_5b.csv",
+      "original_sha256": "e465bed4b92654ad33f733f7b6e94abfd441820d50c0f3e097e46bf311b9c17d",
+      "submission_sha256": "e465bed4b92654ad33f733f7b6e94abfd441820d50c0f3e097e46bf311b9c17d",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/metrics_test_5b.csv",
+      "submission_path": "results/deepfashion/mask_ablation/metrics_test_5b.csv",
+      "original_sha256": "8471802af36132416d5cd2d881043b3588438f3e5587df0e3e68407ed9783dea",
+      "submission_sha256": "8471802af36132416d5cd2d881043b3588438f3e5587df0e3e68407ed9783dea",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/extraction_complete_5b.json",
+      "submission_path": "results/deepfashion/mask_ablation/extraction_complete_5b.json",
+      "original_sha256": "f4c32311cafb8c3214f14381abbe9076ac964651ff6a2a6ccf852596dc9d8a6e",
+      "submission_sha256": "f4c32311cafb8c3214f14381abbe9076ac964651ff6a2a6ccf852596dc9d8a6e",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/freeze_5b.json",
+      "submission_path": "results/deepfashion/mask_ablation/freeze_5b.json",
+      "original_sha256": "00c5dd45bc0b87e5a71aef33dd49ea0afc926d1fe880e4f6a8ef4fbd376245d8",
+      "submission_sha256": "00c5dd45bc0b87e5a71aef33dd49ea0afc926d1fe880e4f6a8ef4fbd376245d8",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/dev_split_5b.csv",
+      "submission_path": "data/protocols/deepfashion/train.csv",
+      "original_sha256": "aac88012e9a6e5200edfb1c3363755f7e7198c1046dcc60f374f4701ed23a116",
+      "submission_sha256": "aac88012e9a6e5200edfb1c3363755f7e7198c1046dcc60f374f4701ed23a116",
+      "kind": "deduplicated_identical_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/ground_truth_dev_5b.csv",
+      "submission_path": "data/protocols/deepfashion/ground_truth_train.csv",
+      "original_sha256": "e594c5ae41542333f42154861edb146999a9d2a0fb5d00378d62926194c00b96",
+      "submission_sha256": "e594c5ae41542333f42154861edb146999a9d2a0fb5d00378d62926194c00b96",
+      "kind": "deduplicated_identical_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/metrics_valid_5c.csv",
+      "submission_path": "results/deepfashion/frame_control/metrics_valid_5c.csv",
+      "original_sha256": "a221127b0ba8d0547cc082ee086960583805e979443ea14d827cb18a65144d60",
+      "submission_sha256": "a221127b0ba8d0547cc082ee086960583805e979443ea14d827cb18a65144d60",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/metrics_test_5c.csv",
+      "submission_path": "results/deepfashion/frame_control/metrics_test_5c.csv",
+      "original_sha256": "6193ea3523c0ab796674f07f06785c3e658ae278cd5da0231d1a3c65e62f058d",
+      "submission_sha256": "6193ea3523c0ab796674f07f06785c3e658ae278cd5da0231d1a3c65e62f058d",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/paired_valid_5c.json",
+      "submission_path": "results/deepfashion/frame_control/paired_valid_5c.json",
+      "original_sha256": "9e8d76304d4944a12e112a0d2000896738b47d72df7f2c90544c45544ced44bf",
+      "submission_sha256": "9e8d76304d4944a12e112a0d2000896738b47d72df7f2c90544c45544ced44bf",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/paired_test_5c.json",
+      "submission_path": "results/deepfashion/frame_control/paired_test_5c.json",
+      "original_sha256": "a346874b2c74469525bd8226699fb8da2d0e0487d8806cbb304ce16bcb65d692",
+      "submission_sha256": "a346874b2c74469525bd8226699fb8da2d0e0487d8806cbb304ce16bcb65d692",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/G0_byte_result_5c.json",
+      "submission_path": "results/deepfashion/frame_control/G0_byte_result_5c.json",
+      "original_sha256": "f6e79660e42ce86d218cfe103cf71a53e14304bfba7b775ce43a5f80164682e9",
+      "submission_sha256": "f6e79660e42ce86d218cfe103cf71a53e14304bfba7b775ce43a5f80164682e9",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/freeze_5c.json",
+      "submission_path": "results/deepfashion/frame_control/freeze_5c.json",
+      "original_sha256": "bda93547606a0143440f91ba9b9f7f8dcc830afefba5f77e406e75b784bc623b",
+      "submission_sha256": "bda93547606a0143440f91ba9b9f7f8dcc830afefba5f77e406e75b784bc623b",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/summary_valid_5c.json",
+      "submission_path": "results/deepfashion/frame_control/summary_valid_5c.json",
+      "original_sha256": "e5eb4a3d9c16873b9c717b50f6958f7d2bcbdcd22a5bf81a3e2d26fa062973f8",
+      "submission_sha256": "e5eb4a3d9c16873b9c717b50f6958f7d2bcbdcd22a5bf81a3e2d26fa062973f8",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/summary_test_5c.json",
+      "submission_path": "results/deepfashion/frame_control/summary_test_5c.json",
+      "original_sha256": "3209254c1fee559abd55eaec6481b7da68f4ad6142ce68fd2b159c1d2d4dfc0e",
+      "submission_sha256": "3209254c1fee559abd55eaec6481b7da68f4ad6142ce68fd2b159c1d2d4dfc0e",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/effects_valid_5c.json",
+      "submission_path": "results/deepfashion/frame_control/effects_valid_5c.json",
+      "original_sha256": "20d9f0a353b92d4087b0d193c32dfe2e6e3846de65edca19ade745d3bc505be2",
+      "submission_sha256": "20d9f0a353b92d4087b0d193c32dfe2e6e3846de65edca19ade745d3bc505be2",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/metrics_valid.csv",
+      "submission_path": "results/popularity/metrics_valid.csv",
+      "original_sha256": "e747d9b1d97d2dcd51d5c83260942bc0db9ffd736059bd597aa28fd680d7543a",
+      "submission_sha256": "e747d9b1d97d2dcd51d5c83260942bc0db9ffd736059bd597aa28fd680d7543a",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/metrics_test.csv",
+      "submission_path": "results/popularity/metrics_test.csv",
+      "original_sha256": "5d4decfb51e4d5d311ff0c04fbc75733f7e831586e1203832b548c8146a83f1d",
+      "submission_sha256": "5d4decfb51e4d5d311ff0c04fbc75733f7e831586e1203832b548c8146a83f1d",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/paired_valid.csv",
+      "submission_path": "results/popularity/paired_valid.csv",
+      "original_sha256": "f6f17c755ad4c7b10db6758970bfde4bcc66369921dcaeff35c7c4e8d28da65c",
+      "submission_sha256": "f6f17c755ad4c7b10db6758970bfde4bcc66369921dcaeff35c7c4e8d28da65c",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/paired_test.csv",
+      "submission_path": "results/popularity/paired_test.csv",
+      "original_sha256": "69add11642d05c55cc89f445db5f6b950a0af0b72a0ecf5b6018e85569da631a",
+      "submission_sha256": "69add11642d05c55cc89f445db5f6b950a0af0b72a0ecf5b6018e85569da631a",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/reference_valid.csv",
+      "submission_path": "results/popularity/reference_valid.csv",
+      "original_sha256": "cd7a64ebb3b9806305c489e681a2247638c148fcb2e931e1e09e238da9a0c8d2",
+      "submission_sha256": "cd7a64ebb3b9806305c489e681a2247638c148fcb2e931e1e09e238da9a0c8d2",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/reference_test.csv",
+      "submission_path": "results/popularity/reference_test.csv",
+      "original_sha256": "82d5bdee5814ffeea3c7262f9d7293fb328f01856eb947a8c2f2e2faa3086cc3",
+      "submission_sha256": "82d5bdee5814ffeea3c7262f9d7293fb328f01856eb947a8c2f2e2faa3086cc3",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/baseline_reproduction_valid.json",
+      "submission_path": "results/popularity/baseline_reproduction_valid.json",
+      "original_sha256": "cac2fa3066405feb7760a429d8e70a9ab9c174e03e7701b6502170ed42f292c7",
+      "submission_sha256": "cac2fa3066405feb7760a429d8e70a9ab9c174e03e7701b6502170ed42f292c7",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/baseline_reproduction_test.json",
+      "submission_path": "results/popularity/baseline_reproduction_test.json",
+      "original_sha256": "f18ef57a4a36225987d8356fcfa6c92d4e7c19a78aa7f434b204f9bc12e5aa75",
+      "submission_sha256": "f18ef57a4a36225987d8356fcfa6c92d4e7c19a78aa7f434b204f9bc12e5aa75",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/freeze_week6.json",
+      "submission_path": "results/popularity/freeze_week6.json",
+      "original_sha256": "5ea46412af1686c854b7b8be8ce3fe4b5e545c49fb19e88dab7bb78f3e668169",
+      "submission_sha256": "5ea46412af1686c854b7b8be8ce3fe4b5e545c49fb19e88dab7bb78f3e668169",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/environment_week6.json",
+      "submission_path": "results/popularity/environment_week6.json",
+      "original_sha256": "9444521f86bb12ee23bb1b4b316b9039ac43f47cb69bbf8b5321aa5172c049a4",
+      "submission_sha256": "9444521f86bb12ee23bb1b4b316b9039ac43f47cb69bbf8b5321aa5172c049a4",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/named_configurations.csv",
+      "submission_path": "results/popularity/named_configurations.csv",
+      "original_sha256": "603f6ced3ec5e4a6a0a5cdea099f2100114ec5c3efdd5c40d6878342f7a58886",
+      "submission_sha256": "603f6ced3ec5e4a6a0a5cdea099f2100114ec5c3efdd5c40d6878342f7a58886",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/operating_points.csv",
+      "submission_path": "results/popularity/operating_points.csv",
+      "original_sha256": "eda9b26293d69e863cb35a6d5754ed446b3e9f8795d9915354478fc6f60c9621",
+      "submission_sha256": "eda9b26293d69e863cb35a6d5754ed446b3e9f8795d9915354478fc6f60c9621",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/user_decision_week6.json",
+      "submission_path": "results/popularity/user_decision_week6.json",
+      "original_sha256": "67afc0bb6f1a5b6cee47309466f81f2b55fbcde044365d3a6fb978c091d8462c",
+      "submission_sha256": "67afc0bb6f1a5b6cee47309466f81f2b55fbcde044365d3a6fb978c091d8462c",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/timeline_week6.csv",
+      "submission_path": "results/popularity/timeline_week6.csv",
+      "original_sha256": "128df645a244bca4e80a402cf467a940c542d827399b44c0532fc591d92fe560",
+      "submission_sha256": "128df645a244bca4e80a402cf467a940c542d827399b44c0532fc591d92fe560",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/protocol_week6.sha256",
+      "submission_path": "results/popularity/protocol_week6.sha256",
+      "original_sha256": "4e3ec97ac003f0f3be09bada3c77bc210d96cf1d2c4ff500116d15c151c85bf8",
+      "submission_sha256": "4e3ec97ac003f0f3be09bada3c77bc210d96cf1d2c4ff500116d15c151c85bf8",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week3/FashionRecommender/ket_qua_kiem_thu.json",
+      "submission_path": "provenance/published_inputs/deepfashion_initial/ket_qua_kiem_thu.json",
+      "original_sha256": "4c56fc6e4ca20e3578fa28a126a417441c9b375da970838aa4c0e507417408c1",
+      "submission_sha256": "4c56fc6e4ca20e3578fa28a126a417441c9b375da970838aa4c0e507417408c1",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week3/FashionRecommender/ket_qua_test_nhieu_goc_nhin.json",
+      "submission_path": "provenance/published_inputs/deepfashion_initial/ket_qua_test_nhieu_goc_nhin.json",
+      "original_sha256": "3fb0196acec3acb394fa9b0bec286fd3a54540c1790ca89ce5cbeada5a1fe6c3",
+      "submission_sha256": "3fb0196acec3acb394fa9b0bec286fd3a54540c1790ca89ce5cbeada5a1fe6c3",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week3/FashionRecommender/xep_hang_test_top5.csv",
+      "submission_path": "provenance/published_inputs/deepfashion_initial/xep_hang_test_top5.csv",
+      "original_sha256": "add1e9b94ef26bdda9ab286576d0558293bdffc75dc49a238b245763a9d902a5",
+      "submission_sha256": "add1e9b94ef26bdda9ab286576d0558293bdffc75dc49a238b245763a9d902a5",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/artifacts_completed/visual_before_top10.csv",
+      "submission_path": "results/deepfashion/extraction/bbox_v1/visual_before_top10.csv",
+      "original_sha256": "f8741b3d4942fd2361acc35e8e96d5ece3daedbc7e10b7cca15917d7131e92ce",
+      "submission_sha256": "f8741b3d4942fd2361acc35e8e96d5ece3daedbc7e10b7cca15917d7131e92ce",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/artifacts_completed/visual_only_top10.csv",
+      "submission_path": "results/deepfashion/extraction/bbox_v1/visual_only_top10.csv",
+      "original_sha256": "fb78062370146aff6e7c4f0c1a4af1b90271d395261c733811525ee18bd88907",
+      "submission_sha256": "fb78062370146aff6e7c4f0c1a4af1b90271d395261c733811525ee18bd88907",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/artifacts_completed/popularity_only_top10.csv",
+      "submission_path": "results/deepfashion/extraction/bbox_v1/popularity_only_top10.csv",
+      "original_sha256": "215ed20ef3855a895220e8b4fc2c264b434db633f5579ac6bba15872af29e6f6",
+      "submission_sha256": "215ed20ef3855a895220e8b4fc2c264b434db633f5579ac6bba15872af29e6f6",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/v2/artifacts_v2/visual_only_v2_top10.csv",
+      "submission_path": "results/deepfashion/extraction/bbox_v2/visual_only_v2_top10.csv",
+      "original_sha256": "3739730e22177332bed838ae0876f6f09cd06048b1ad6df3307c92b63f3b43af",
+      "submission_sha256": "3739730e22177332bed838ae0876f6f09cd06048b1ad6df3307c92b63f3b43af",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/valid_B0_top10.csv",
+      "submission_path": "results/deepfashion/valid_B0_top10.csv",
+      "original_sha256": "d3c0f2e283bec2c6dd9b50c9acd773543d908374b48e5cdf9910df4c27a0bd6f",
+      "submission_sha256": "d3c0f2e283bec2c6dd9b50c9acd773543d908374b48e5cdf9910df4c27a0bd6f",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/valid_B2p_top10.csv",
+      "submission_path": "results/deepfashion/valid_B2p_top10.csv",
+      "original_sha256": "923a281665c850f312bd69ba3cf60dc29c3fa04b643354f8d999adee3666a08d",
+      "submission_sha256": "923a281665c850f312bd69ba3cf60dc29c3fa04b643354f8d999adee3666a08d",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/valid_B2-v1_top10.csv",
+      "submission_path": "results/deepfashion/valid_B2-v1_top10.csv",
+      "original_sha256": "dca10415aada701dcc06fccaa4c1fc6bdca2bf55234d80536062b8b6eb9088f5",
+      "submission_sha256": "dca10415aada701dcc06fccaa4c1fc6bdca2bf55234d80536062b8b6eb9088f5",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/valid_B2-v2_top10.csv",
+      "submission_path": "results/deepfashion/valid_B2-v2_top10.csv",
+      "original_sha256": "7639e8d4057e801e54e819fd49365a4c3ea485c532ba51ca4c3814acc4c481f5",
+      "submission_sha256": "7639e8d4057e801e54e819fd49365a4c3ea485c532ba51ca4c3814acc4c481f5",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/valid_G0_top10_5c.csv",
+      "submission_path": "results/deepfashion/frame_control/valid_G0_top10_5c.csv",
+      "original_sha256": "91469639ff60a81414ff7e12d043317cababac080ec7bd965d0e924dd43582ea",
+      "submission_sha256": "91469639ff60a81414ff7e12d043317cababac080ec7bd965d0e924dd43582ea",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/valid_G2_top10_5c.csv",
+      "submission_path": "results/deepfashion/frame_control/valid_G2_top10_5c.csv",
+      "original_sha256": "13981a2d655175b9414c9c1ac5d565c633753dc3f4ec1d623aa7dc3938ff54f5",
+      "submission_sha256": "13981a2d655175b9414c9c1ac5d565c633753dc3f4ec1d623aa7dc3938ff54f5",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/test_G0_top10_5c.csv",
+      "submission_path": "results/deepfashion/frame_control/test_G0_top10_5c.csv",
+      "original_sha256": "1dd283121b6d85366733be652bd426ead482aca628ce9a5e888a0174ddb7da5c",
+      "submission_sha256": "1dd283121b6d85366733be652bd426ead482aca628ce9a5e888a0174ddb7da5c",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/test_G2_top10_5c.csv",
+      "submission_path": "results/deepfashion/frame_control/test_G2_top10_5c.csv",
+      "original_sha256": "9915fc0e2f8abbadc2ffe2bb85993dfbe3c0432b4a1e8ccfd741a2da85383d27",
+      "submission_sha256": "9915fc0e2f8abbadc2ffe2bb85993dfbe3c0432b4a1e8ccfd741a2da85383d27",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/valid/official_A_p0_g2_top10.csv",
+      "submission_path": "results/deepfashion/valid_B2-v1_top10.csv",
+      "original_sha256": "dca10415aada701dcc06fccaa4c1fc6bdca2bf55234d80536062b8b6eb9088f5",
+      "submission_sha256": "dca10415aada701dcc06fccaa4c1fc6bdca2bf55234d80536062b8b6eb9088f5",
+      "kind": "deduplicated_identical_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/valid/official_A_p1_g2_top10.csv",
+      "submission_path": "results/popularity/valid/official_A_p1_g2_top10.csv",
+      "original_sha256": "189784313f10f33d8cc07bdcdab42a9d6f8c1ce2f7f033b4388c37e5b4aefa2d",
+      "submission_sha256": "189784313f10f33d8cc07bdcdab42a9d6f8c1ce2f7f033b4388c37e5b4aefa2d",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/valid/official_A_p1_g4_top10.csv",
+      "submission_path": "results/popularity/valid/official_A_p1_g4_top10.csv",
+      "original_sha256": "0f2d6671183036d165d6e08a672051e227a1ac6dbdbf85232560353279fc0b42",
+      "submission_sha256": "0f2d6671183036d165d6e08a672051e227a1ac6dbdbf85232560353279fc0b42",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/valid/official_A_p3_g2_top10.csv",
+      "submission_path": "results/popularity/valid/official_A_p3_g2_top10.csv",
+      "original_sha256": "09f8e7ebd118368820cafd6268187ab94b544abffcfca3aa672a9b7e312e6d0b",
+      "submission_sha256": "09f8e7ebd118368820cafd6268187ab94b544abffcfca3aa672a9b7e312e6d0b",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/valid/official_A_p5_g2_top10.csv",
+      "submission_path": "results/popularity/valid/official_A_p5_g2_top10.csv",
+      "original_sha256": "a4bbba698d69c16bd59c7e1a13405711aa0e1e38e45e1a8e5c559b47c06aad82",
+      "submission_sha256": "a4bbba698d69c16bd59c7e1a13405711aa0e1e38e45e1a8e5c559b47c06aad82",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/valid/official_A_p5_g4_top10.csv",
+      "submission_path": "results/popularity/valid/official_A_p5_g4_top10.csv",
+      "original_sha256": "821ac1b8c433af802dc9146804d3423f3c26d95f1331db9f4187923c7f475456",
+      "submission_sha256": "821ac1b8c433af802dc9146804d3423f3c26d95f1331db9f4187923c7f475456",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "FashionRecommender/prepare_week2_splits.py",
+      "submission_path": "src/preprocessing/prepare_deepfashion.py",
+      "original_sha256": "14f4ccf0aae3f13bb638058b866c3aa2d34c7808ed3b808e43996756511e9b22",
+      "submission_sha256": "b2b90e8ccf47457dc14cc519e26e7dd2050ab648d5e50193cc5f6b178696a415",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "FashionRecommender/experiment_tracking.py",
+      "submission_path": "src/preprocessing/experiment_tracking.py",
+      "original_sha256": "6ed75c008eae5a81d433282b87dea5bff860b47f2c3a91176b8be345981fe7b2",
+      "submission_sha256": "aab34a5a5ef594b23a7f18d731badec58280665b23171180bae511e6e66af95c",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "FashionRecommender/direction_a_repro.py",
+      "submission_path": "src/feature_extraction/prepare_center_crop.py",
+      "original_sha256": "eafd44e418be24d19b16f5b7bf2af4d52c3d5b364239dee8f363d778645e2648",
+      "submission_sha256": "0fa012e2db87ce95edac30109baab25d0fa8b4249a6d10d4a1544fcef746b641",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "FashionRecommender/week3_verify_and_smoke.py",
+      "submission_path": "src/feature_extraction/prepare_initial_baseline.py",
+      "original_sha256": "c384a12a6b3e32713ce9ddfbd4b4f23aecd92b9c8facb29e8b4dbf727f6c0d8c",
+      "submission_sha256": "ad6e78072c0059baa506b20b484d10edc7e4e36c18db213dab4b3a124fd26ef3",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "FashionRecommender/evaluate_week3_test.py",
+      "submission_path": "src/evaluation/evaluate_initial_baseline.py",
+      "original_sha256": "227a1f35807097942a0cb9501acf5d82ba0d0f39a803bd5e5aca12fb4096a532",
+      "submission_sha256": "a0a2a66f761a470937b21b31cd506c68ee45379fcffcaae4f43152718e8ed7a5",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "FashionRecommender/week3_retrieval_metrics.py",
+      "submission_path": "src/evaluation/initial_retrieval_metrics.py",
+      "original_sha256": "95a21ca69b93c451b65715f87324da0dc7d84b78d9406d4b1f1e4b78a56c4fa8",
+      "submission_sha256": "fce2d24636bc96e16de335476cc7f31c332bf5e7ef73679861af7001747a2172",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/run_week4.py",
+      "submission_path": "src/feature_extraction/extract_deepfashion.py",
+      "original_sha256": "65ae9ebdfa62e7eee082ad1d043cb16d9b2a08eacbfb2308414210fea7868b51",
+      "submission_sha256": "89ea79b399637c2193838a9635ad3b476c91e6a39e4297ff3d3793e956fae1e1",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/v2/common.py",
+      "submission_path": "src/preprocessing/bbox.py",
+      "original_sha256": "efcc2bae6975365eab63ca52bb0741f6b78f9a7ff7d9ed93cdc076365151b99c",
+      "submission_sha256": "835679113b88f28d818cd24490f682d7bcb22395b0915baec4e06df85ed046b4",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/v2/run_v2.py",
+      "submission_path": "src/feature_extraction/extract_bbox.py",
+      "original_sha256": "9ef13255558c25f3e2be27d0f773dca4915db461c2609f4f0b31423642b7dd6d",
+      "submission_sha256": "2711d9b08267d66c63cf1ff75e9a700234b87d752ac5e1c8df965fe65cd61f57",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/initialize.py",
+      "submission_path": "src/evaluation/deepfashion/experiment_context.py",
+      "original_sha256": "6be52d884afe50d2bfbc2bd58e2cf5a7e4a745d438213a794d09320235a80482",
+      "submission_sha256": "c70419174464c49f4a55a1cebf430e96bd63782ce000c82615509996329bda72",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/prepare.py",
+      "submission_path": "src/evaluation/deepfashion/prepare_baselines.py",
+      "original_sha256": "8120fdfacd76a4943fcd732e1cbf6c5c1a65f74ab8e0777c562bcac5332f89e3",
+      "submission_sha256": "839698950a2d32caaf880e95dba4acf5ae478a675da4a4b79d0bc34d3ce6c453",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/sanity.py",
+      "submission_path": "src/evaluation/deepfashion/verify_baselines.py",
+      "original_sha256": "e8b4b02f963f538e258589701075a30bf32837dfd805f153f83bfe82789dcc0d",
+      "submission_sha256": "79e492f11c49a7fff1533210b8c6c153cb7abf3e0932802ee6d1d6651f2b69ef",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/evaluate.py",
+      "submission_path": "src/evaluation/deepfashion/evaluate_validation.py",
+      "original_sha256": "168a6187b0e8a9e659bb4eed281048d9e9cd8c8cb8b3fa8ab0cf7f474b77bf41",
+      "submission_sha256": "92849022ada524d94113353105d46b926a51d0f397e403af9776c9dc4039300d",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/metrics.py",
+      "submission_path": "src/evaluation/deepfashion/retrieval_metrics.py",
+      "original_sha256": "773e38a27bf36e5b7f8093c5159a77cce8a47ce58c4366cbb5f667d73bbcf183",
+      "submission_sha256": "c2b7d74d7748c6221e21f0ec6b212230e5f39164b524c9b039716e2f5eac7944",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/run_test_day_du.py",
+      "submission_path": "src/evaluation/deepfashion/evaluate_test.py",
+      "original_sha256": "1d43dba5670331e1d240d6df496d369b25c6ca23b7bdb3eaaf565e8c56c596bd",
+      "submission_sha256": "cf89346a513590c5323bb90e5e09baa081c6bb349883fa36ea71d3c41386f7a1",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/common_5b.py",
+      "submission_path": "src/evaluation/mask_ablation/mask_context.py",
+      "original_sha256": "10747629f3560504172f7adc6aba9bbe2ededa2d616930425e2da267c6d5c46a",
+      "submission_sha256": "d5074a245be9fb512d4c8f25e21ade09a652590df1f870e097f97be2b2b14ac2",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/extract_5b.py",
+      "submission_path": "src/evaluation/mask_ablation/extract_mask_variants.py",
+      "original_sha256": "b031f6088b491904723911b6237e21567b31fc5ad805687859ad568ee98ec8f9",
+      "submission_sha256": "c13bcdd11616c95b3cf23c3bd16898ee1c7638ade613208ca82fed26c837e259",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/evaluate_5b.py",
+      "submission_path": "src/evaluation/mask_ablation/evaluate_mask_variants.py",
+      "original_sha256": "a4a68a4f1256d3f5d43b29d8bd5d7449d3692e7c434d61b9d7a70e57fadd8571",
+      "submission_sha256": "566a7085a0ad34cdef41b91bd69e210f457bf3a6a42f7eadaa8188641e7b4486",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/common_5c.py",
+      "submission_path": "src/evaluation/frame_control/frame_context.py",
+      "original_sha256": "02f69bda531aa3d9792923908fcf3c78b5ef53082f7a4f28a82179bbde7fe37e",
+      "submission_sha256": "0f1925d15579b8baca2146fcf817afbd12e48a16333b25582fa7c595b4bf94d1",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/extract_5c.py",
+      "submission_path": "src/evaluation/frame_control/extract_frame_variants.py",
+      "original_sha256": "99030b9cd478290642ff259db79ad1c1a5ff0ba8cdda25e0e77a1a2a83f98a87",
+      "submission_sha256": "de0b1f92127c4d998c927ad6413e0753e53a632c8d28a866988abc96ca1603ed",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/evaluate_5c.py",
+      "submission_path": "src/evaluation/frame_control/evaluate_frame_variants.py",
+      "original_sha256": "91f6a97667b8254f10edd79bae20d7bbc8db872d95f73cc73501a4f494e2b0e3",
+      "submission_sha256": "6c1366d0fec5870c9aabf0a5c41fd37eacd26d496cd390c52a8e2c56a0f1a0e8",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week6/FashionRecommender/run_week6.py",
+      "submission_path": "src/evaluation/evaluate_popularity.py",
+      "original_sha256": "944c6652aa22aa3f01dd65fbee51f7ef651e4f58cc89bbd98cce80917269672f",
+      "submission_sha256": "819f8171e6cf62adb2da3aa993a19fb39d184f27b3702541ba5a5e211a166001",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "week7/src/visual_retrieval.py",
+      "submission_path": "src/retrieval/visual_retrieval.py",
+      "original_sha256": "74469893b365c3a66e45fd2ba4e10b39392b5bad053db68d903380b4f5133721",
+      "submission_sha256": "ecaf07924b0930b15b0f28905358123ae7ff6c2477e9d75d2f39561be5e5822a",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "week7/src/automated_quality.py",
+      "submission_path": "src/evaluation/evaluate_proxy.py",
+      "original_sha256": "6a198ad37de762129abf4156d39c5f1853217cc89711edbde362deef05a31f39",
+      "submission_sha256": "9cdf5a02d7e735760eeb4326e2703851f00206bab039e7b0382be199e5fefde3",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "week7/src/near_duplicates.py",
+      "submission_path": "src/preprocessing/near_duplicates.py",
+      "original_sha256": "eb2727994691aa4908574b049a8f57f9a8357751b015be8563b013d63717e0f2",
+      "submission_sha256": "64d84c14d9aa32ee622f6b947c7fe67f605cc201cd93de4a91bac8ae6d8392cd",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "week7/src/reporting_gate.py",
+      "submission_path": "src/evaluation/reporting_gate.py",
+      "original_sha256": "a0e2e7dfd2524f900c7fde60f6b2853c6ef9218cce25ffde37129a3b68044daa",
+      "submission_sha256": "cf0a94fec575078b11d05f7f83ec7225ea7852b79139e5a7fd7adb79dbe7e38c",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "src/evaluation/evaluate_annotations.py",
+      "submission_path": "src/evaluation/evaluate_annotations.py",
+      "original_sha256": "60e8f4c66aae9b33ed0cdb3eb19779eb35d75bcee7f94fb6668408dd5c91b26e",
+      "submission_sha256": "f285c6c8c72997e02e57ac03bc48ae81c38a8c85edaabf5b44bb0937a2fe6286",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "src/evaluation/evaluate_hybrid.py",
+      "submission_path": "src/evaluation/evaluate_hybrid.py",
+      "original_sha256": "007b65bf8233e0a8c728a88ebe1fb002498092f21d1189e981bd906f79bc9cb9",
+      "submission_sha256": "78a2d71d48946d49934b38752f530884e493e29929b51bb7477dbbc7d033bb02",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "FashionRecommender/tracking_schema.sql",
+      "submission_path": "src/preprocessing/tracking_schema.sql",
+      "original_sha256": "2ea10f8ca8fc68531c03a72334b653f4aa32cfd6baa84009e602b61b0da1a074",
+      "submission_sha256": "2ea10f8ca8fc68531c03a72334b653f4aa32cfd6baa84009e602b61b0da1a074",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "FashionRecommender/test_prepare_week2_splits.py",
+      "submission_path": "tests/test_prepare_deepfashion.py",
+      "original_sha256": "04de305418cb066f2717542321977ca4affc7253570b616690aa62385548f7fb",
+      "submission_sha256": "15be5c07ee349c1cf76518e10329afa78dbc9c0b0e2a130ac84f98af3f0612ce",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "FashionRecommender/test_week3_retrieval_metrics.py",
+      "submission_path": "tests/test_initial_retrieval_metrics.py",
+      "original_sha256": "2c132b7a679a52c26f26c3048816a15a74272a536ac1416163bc6ca8b04069c3",
+      "submission_sha256": "354a696511fc810f133fbad756b784e71d08d3649376c229d330f39ab7f601c9",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/test_metrics.py",
+      "submission_path": "tests/test_deepfashion_metrics.py",
+      "original_sha256": "2d9dd9c0909b587bf3b245645e5c0f9ac4830680fdafb9fec2614ad000efa598",
+      "submission_sha256": "e665c384a622ecb2558b937ecc86c4dc2d3262fabd1e2f03a3ab486d6b6cc937",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "week7/tests/test_visual.py",
+      "submission_path": "tests/test_visual.py",
+      "original_sha256": "a5ec2b760a0f748468939c7dd568e99f8b570fdf4063919fe4e202d7fab889ea",
+      "submission_sha256": "3358da6ab94dd8727eb6421ace356db2982cbaebaeb3b6bb822bafdccee63202",
+      "kind": "source_path_refactor"
+    },
+    {
+      "original_path": "requirements.txt",
+      "submission_path": "requirements.txt",
+      "original_sha256": "3c0df8dd59fd237efc44e317ff9688e49b3a0688448ea03ffe35a92541f5b617",
+      "submission_sha256": "d1cac4c1df307e97a9b48f9d38f5ceb7660aaa0e7ed4c15d7d97845e32f06486",
+      "kind": "dependency_list_update"
+    },
+    {
+      "original_path": "week7/src/extract_embeddings.py",
+      "submission_path": "week7/src/extract_embeddings.py",
+      "original_sha256": "f0a7bc485bdc57aff650e0818708c21b698e01c4137feb03f6c1995dc39cc845",
+      "submission_sha256": "f0a7bc485bdc57aff650e0818708c21b698e01c4137feb03f6c1995dc39cc845",
+      "kind": "unchanged_frozen_builder_dependency"
+    },
+    {
+      "original_path": "week7/src/metadata_baseline.py",
+      "submission_path": "week7/src/metadata_baseline.py",
+      "original_sha256": "9e1c4d89f39757caf6ab3dc3c816cb44cbcff95bea9001ffd6f2f068ce0122f1",
+      "submission_sha256": "9e1c4d89f39757caf6ab3dc3c816cb44cbcff95bea9001ffd6f2f068ce0122f1",
+      "kind": "unchanged_frozen_builder_dependency"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/user_decision.json",
+      "submission_path": "results/deepfashion/user_decision.json",
+      "original_sha256": "7fa536381e9d72b40eadef0ff3cfb1806f914a10969192c8b29b732f8e738151",
+      "submission_sha256": "7fa536381e9d72b40eadef0ff3cfb1806f914a10969192c8b29b732f8e738151",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/frame_control_5c/design_5c.json",
+      "submission_path": "results/deepfashion/frame_control/design_5c.json",
+      "original_sha256": "d9cf0030929489ff2ab645c4aa4abca4145fd0e3907f443632444c9da17da1da",
+      "submission_sha256": "d9cf0030929489ff2ab645c4aa4abca4145fd0e3907f443632444c9da17da1da",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/v2/mapping/thong_ke_tung_anh.csv",
+      "submission_path": "data/mappings/image_mask_statistics.csv",
+      "original_sha256": "81c9c2df29e56938f36ebb990fd6247882cc3e6736bb36154f530233752dc108",
+      "submission_sha256": "81c9c2df29e56938f36ebb990fd6247882cc3e6736bb36154f530233752dc108",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/artifacts_completed/crop_audit.csv",
+      "submission_path": "results/deepfashion/extraction/bbox_v1/crop_audit.csv",
+      "original_sha256": "656fd2ff9d54b84b4729376a9dee37c0188aee959cfb28d18e5fe8c56925c825",
+      "submission_sha256": "656fd2ff9d54b84b4729376a9dee37c0188aee959cfb28d18e5fe8c56925c825",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week4/FashionRecommender/v2/top1_chuyen_trang_thai_v1_v2.csv",
+      "submission_path": "results/deepfashion/extraction/bbox_v2/top1_chuyen_trang_thai_v1_v2.csv",
+      "original_sha256": "b8dd093e0553742d157df2da2c1260b8a276dbd3a210b61bb865b76e509176e7",
+      "submission_sha256": "b8dd093e0553742d157df2da2c1260b8a276dbd3a210b61bb865b76e509176e7",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/A_byte_result_5b.json",
+      "submission_path": "results/deepfashion/mask_ablation/A_byte_result_5b.json",
+      "original_sha256": "1b062fdbe22c138a6957473d5ef7d95f534f3921546db40daaecfb68f0202bc8",
+      "submission_sha256": "1b062fdbe22c138a6957473d5ef7d95f534f3921546db40daaecfb68f0202bc8",
+      "kind": "unchanged_bytes"
+    },
+    {
+      "original_path": "results/week5/FashionRecommender/addendum_5b/split_reconstruction_5b.json",
+      "submission_path": "results/deepfashion/mask_ablation/split_reconstruction_5b.json",
+      "original_sha256": "d598385f1e5ea8050bca6c3638d3effb996bb26e50797dab53b7d46195e79bfe",
+      "submission_sha256": "d598385f1e5ea8050bca6c3638d3effb996bb26e50797dab53b7d46195e79bfe",
+      "kind": "unchanged_bytes"
+    }
+  ]
+}
