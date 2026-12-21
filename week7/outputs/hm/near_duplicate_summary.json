@@ -1,0 +1,24 @@
+{
+ "universe": 145,
+ "cross_code_pairs_checked": 10440,
+ "thresholds": {
+  "dhash_hamming_le": 20,
+  "mean_abs_diff_le": 6.0
+ },
+ "flagged_pairs": 16,
+ "byte_identical": 0,
+ "flagged_involving_query": 10,
+ "min_hamming_overall": 7,
+ "hamming_percentiles_1_5_50": [
+  43.0,
+  59.0,
+  94.0
+ ],
+ "manual_review": {
+  "reviewer": "single reviewer (the AI agent) viewing near_duplicate_pairs_sheet.jpg; not an independent human review",
+  "true_duplicates": 0,
+  "false_positives": 16,
+  "conclusion": "no cross-product_code byte-identical or near-identical image pair; candidate pool and protocol unchanged; NOT BLOCKED",
+  "limitation": "thresholds are crude (hash on 17x16 grayscale, plain gray backgrounds dominate); visually similar-but-distinct pairs (e.g. striped dresses) are expected and are valid recommendations"
+ }
+}

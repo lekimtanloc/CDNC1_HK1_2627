@@ -1,0 +1,39 @@
+{
+  "record": "research_decisions",
+  "version": 1,
+  "status": "APPROVED_BY_RESEARCH_OWNER",
+  "approved_on": "2026-11-17",
+  "approval_basis": "Written decisions N1-N4 issued by the research owner (principal investigator) in the Week 07 'final annotation workflow' instruction of 2026-11-17. Recorded here before any human label exists. No separate signature file exists.",
+  "resolves": {"from": "methodology_amendment_v1.md section 8 (REVIEW_REQUIRED)", "items": ["N1", "N2", "N3", "N4"]},
+  "does_not_change": ["week7/config/*.json", "week7/outputs/hm/evaluation_protocol.md", "evaluator v1 and v2 files and manifests", "the official annotation interface and annotator package"],
+  "decisions": {
+    "N1": {
+      "decision": "A third person may supply an independent second judgment, only when labelling blind and without having seen any existing label. A second judgment is distinct from an adjudication.",
+      "constraints": ["second judgment: blind interface, no label of anyone displayed", "adjudication: only for two different numeric labels; picks one of the two", "every row records its role (second_judgment | adjudication)", "one third person (annotator_03 or higher id) supplies both roles; evaluator v2 accepts one third file"],
+      "implemented_by": ["week7/src/prepare_subset_tasks.py", "week7/src/subset_interface_template.html", "week7/src/subset_labels.py"]
+    },
+    "N2": {
+      "decision": "Build a subset-annotation tool for missing labels and disagreements.",
+      "implemented_by": ["week7/src/prepare_subset_tasks.py (from the output of 'plan')", "second_judgment_interface.html", "adjudication_interface.html", "week7/src/subset_labels.py validate|merge"]
+    },
+    "N3": {
+      "decision": "Main-result reporting criterion: at least 40 of the 50 queries valid for each research question, and at least 4 valid queries in every product group. A pragmatic acceptance threshold, not statistical-power evidence.",
+      "min_valid_queries_per_rq": 40,
+      "queries_total": 50,
+      "min_queries_per_product_group": 4,
+      "statistical_power_evidence": false,
+      "implemented_by": ["week7/src/reporting_gate.py"]
+    },
+    "N4": {
+      "decision": "RQ1 and RQ2 use separate valid-query sets. Publish the size and distribution of each set; do not compare metrics across the two sets as if they were the same sample.",
+      "implemented_by": ["week7/src/reporting_gate.py (composition_N4)"]
+    }
+  },
+  "implementation_interpretations": {
+    "I1": "If a research question misses the N3 threshold, its results are reported as descriptive/exploratory only, with the query count and distribution; no 'main result' wording. (The owner's text fixes the threshold but not the consequence.)",
+    "I2": "The N3 group condition is evaluated on each RQ's own valid-query set, over all six product groups of the query manifest (a group with 0 valid queries fails).",
+    "I3": "RQ2 count = queries valid for the primary RQ2 endpoint (MeanRel@5; P@5 and Hit@5 share the set). Pooled NDCG@5 may use fewer queries (IDCG = 0) and is reported as information, not gated.",
+    "I4": "The adjudication interface shows the two existing labels unattributed and in ascending order.",
+    "I5": "The 'ambiguity_register' printed in results.json by evaluator v2 (frozen) still lists N1-N4 as REVIEW_REQUIRED; this record is authoritative and reporting_gate.json carries the approved status."
+  }
+}

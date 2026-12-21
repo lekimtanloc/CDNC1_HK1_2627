@@ -1,0 +1,251 @@
+query_id,candidate_id,rank,visual_score,model_version,preprocessing_version,query_product_code,candidate_product_code,query_group,candidate_group,candidate_type
+0179950002,0224606031,1,0.70380676,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0179950,0224606,Accessories,Accessories,Belt
+0179950002,0183815013,2,0.62718165,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0179950,0183815,Accessories,Accessories,Belt
+0179950002,0319906001,3,0.58535385,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0179950,0319906,Accessories,Shoes,Slippers
+0179950002,0278563001,4,0.53492898,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0179950,0278563,Accessories,Shoes,Sandals
+0179950002,0349301022,5,0.52374327,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0179950,0349301,Accessories,Shoes,Ballerinas
+0183815013,0224606031,1,0.71442729,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0183815,0224606,Accessories,Accessories,Belt
+0183815013,0179950002,2,0.62718165,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0183815,0179950,Accessories,Accessories,Belt
+0183815013,0887912002,3,0.47163850,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0183815,0887912,Accessories,Bags,Cross-body bag
+0183815013,0822568001,4,0.47039735,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0183815,0822568,Accessories,Bags,Cross-body bag
+0183815013,0233091020,5,0.43040252,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0183815,0233091,Accessories,Accessories,Gloves
+0204892029,0192960023,1,0.69326949,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0204892,0192960,Accessories,Accessories,Hat/beanie
+0204892029,0234187001,2,0.53364587,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0204892,0234187,Accessories,Accessories,Cap/peaked
+0204892029,0851124001,3,0.52519864,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0204892,0851124,Accessories,Bags,Backpack
+0204892029,0327310016,4,0.51489830,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0204892,0327310,Accessories,Garment Lower body,Skirt
+0204892029,0189654047,5,0.50985682,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0204892,0189654,Accessories,Garment Lower body,Skirt
+0215303001,0220365004,1,0.85951018,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0215303,0220365,Accessories,Accessories,Sunglasses
+0215303001,0224606031,2,0.27628234,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0215303,0224606,Accessories,Accessories,Belt
+0215303001,0915887001,3,0.23015627,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0215303,0915887,Accessories,Bags,Cross-body bag
+0215303001,0354307008,4,0.18979727,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0215303,0354307,Accessories,Shoes,Other shoe
+0215303001,0179950002,5,0.18927178,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0215303,0179950,Accessories,Accessories,Belt
+0224606031,0183815013,1,0.71442729,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0224606,0183815,Accessories,Accessories,Belt
+0224606031,0179950002,2,0.70380676,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0224606,0179950,Accessories,Accessories,Belt
+0224606031,0319906001,3,0.54249090,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0224606,0319906,Accessories,Shoes,Slippers
+0224606031,0470985009,4,0.54039824,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0224606,0470985,Accessories,Shoes,Sneakers
+0224606031,0349301022,5,0.53177595,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0224606,0349301,Accessories,Shoes,Ballerinas
+0233091020,0224337008,1,0.54148054,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0233091,0224337,Accessories,Accessories,Gloves
+0233091020,0218829002,2,0.54133612,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0233091,0218829,Accessories,Accessories,Gloves
+0233091020,0356289077,3,0.52620393,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0233091,0356289,Accessories,Garment Lower body,Skirt
+0233091020,0189654047,4,0.51548767,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0233091,0189654,Accessories,Garment Lower body,Skirt
+0233091020,0301656029,5,0.51146841,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0233091,0301656,Accessories,Garment Full body,Dress
+0234187001,0192960023,1,0.64346576,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0234187,0192960,Accessories,Accessories,Hat/beanie
+0234187001,0204892029,2,0.53364587,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0234187,0204892,Accessories,Accessories,Cap/peaked
+0234187001,0915887001,3,0.49353150,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0234187,0915887,Accessories,Bags,Cross-body bag
+0234187001,0753475025,4,0.49293235,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0234187,0753475,Accessories,Bags,Weekend/Gym bag
+0234187001,0721805001,5,0.49152502,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0234187,0721805,Accessories,Bags,Shoulder bag
+0650534002,0814520001,1,0.84614348,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0650534,0814520,Bags,Bags,Weekend/Gym bag
+0650534002,0845906001,2,0.81145036,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0650534,0845906,Bags,Bags,Cross-body bag
+0650534002,0845714001,3,0.75965095,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0650534,0845714,Bags,Bags,Weekend/Gym bag
+0650534002,0241436001,4,0.75698352,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0650534,0241436,Bags,Accessories,Bag
+0650534002,0721805001,5,0.74505556,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0650534,0721805,Bags,Bags,Shoulder bag
+0682238013,0822568001,1,0.64702630,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0682238,0822568,Bags,Bags,Cross-body bag
+0682238013,0845906001,2,0.60069770,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0682238,0845906,Bags,Bags,Cross-body bag
+0682238013,0892519001,3,0.59548986,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0682238,0892519,Bags,Bags,Cross-body bag
+0682238013,0814520001,4,0.58189702,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0682238,0814520,Bags,Bags,Weekend/Gym bag
+0682238013,0721805001,5,0.57438910,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0682238,0721805,Bags,Bags,Shoulder bag
+0765308002,0892519001,1,0.73001897,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0765308,0892519,Bags,Bags,Cross-body bag
+0765308002,0845714001,2,0.71173906,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0765308,0845714,Bags,Bags,Weekend/Gym bag
+0765308002,0721805001,3,0.71031749,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0765308,0721805,Bags,Bags,Shoulder bag
+0765308002,0753475025,4,0.65705436,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0765308,0753475,Bags,Bags,Weekend/Gym bag
+0765308002,0851124001,5,0.60206723,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0765308,0851124,Bags,Bags,Backpack
+0822568001,0887912002,1,0.65141225,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0822568,0887912,Bags,Bags,Cross-body bag
+0822568001,0682238013,2,0.64702630,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0822568,0682238,Bags,Bags,Backpack
+0822568001,0845906001,3,0.56891423,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0822568,0845906,Bags,Bags,Cross-body bag
+0822568001,0650534002,4,0.52011740,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0822568,0650534,Bags,Bags,Weekend/Gym bag
+0822568001,0814520001,5,0.51827049,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0822568,0814520,Bags,Bags,Weekend/Gym bag
+0845906001,0650534002,1,0.81145036,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0845906,0650534,Bags,Bags,Weekend/Gym bag
+0845906001,0845714001,2,0.75543147,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0845906,0845714,Bags,Bags,Weekend/Gym bag
+0845906001,0736631005,3,0.71950674,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0845906,0736631,Bags,Bags,Backpack
+0845906001,0241436001,4,0.71013653,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0845906,0241436,Bags,Accessories,Bag
+0845906001,0814520001,5,0.69690681,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0845906,0814520,Bags,Bags,Weekend/Gym bag
+0851124001,0721805001,1,0.66826594,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0851124,0721805,Bags,Bags,Shoulder bag
+0851124001,0633152012,2,0.64071387,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0851124,0633152,Bags,Bags,Tote bag
+0851124001,0650534002,3,0.63647228,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0851124,0650534,Bags,Bags,Weekend/Gym bag
+0851124001,0814520001,4,0.63007569,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0851124,0814520,Bags,Bags,Weekend/Gym bag
+0851124001,0736631005,5,0.62141109,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0851124,0736631,Bags,Bags,Backpack
+0887912002,0822568001,1,0.65141225,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0887912,0822568,Bags,Bags,Cross-body bag
+0887912002,0349301022,2,0.53634483,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0887912,0349301,Bags,Shoes,Ballerinas
+0887912002,0682238013,3,0.53569198,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0887912,0682238,Bags,Bags,Backpack
+0887912002,0845906001,4,0.52863866,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0887912,0845906,Bags,Bags,Cross-body bag
+0887912002,0633152012,5,0.51941955,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0887912,0633152,Bags,Bags,Tote bag
+0192460006,0216081011,1,0.72655046,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0192460,0216081,Garment Full body,Garment Upper body,Cardigan
+0192460006,0301901001,2,0.71926165,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0192460,0301901,Garment Full body,Garment Upper body,Cardigan
+0192460006,0312878001,3,0.71628767,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0192460,0312878,Garment Full body,Garment Upper body,Coat
+0192460006,0316441024,4,0.70836782,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0192460,0316441,Garment Full body,Garment Upper body,Top
+0192460006,0300908010,5,0.70005816,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0192460,0300908,Garment Full body,Garment Upper body,Jacket
+0202017055,0212629051,1,0.68203533,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0202017,0212629,Garment Full body,Garment Full body,Dress
+0202017055,0306307020,2,0.64512068,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0202017,0306307,Garment Full body,Garment Upper body,T-shirt
+0202017055,0108775051,3,0.64499295,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0202017,0108775,Garment Full body,Garment Upper body,Vest top
+0202017055,0374762001,4,0.64082223,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0202017,0374762,Garment Full body,Garment Full body,Dress
+0202017055,0261606022,5,0.63934720,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0202017,0261606,Garment Full body,Garment Upper body,Vest top
+0212629051,0220094016,1,0.87408906,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0212629,0220094,Garment Full body,Garment Full body,Dress
+0212629051,0202017055,2,0.68203533,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0212629,0202017,Garment Full body,Garment Full body,Dress
+0212629051,0272591026,3,0.64248389,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0212629,0272591,Garment Full body,Garment Full body,Dress
+0212629051,0331093001,4,0.58310157,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0212629,0331093,Garment Full body,Garment Full body,Dress
+0212629051,0108775051,5,0.57092512,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0212629,0108775,Garment Full body,Garment Upper body,Vest top
+0220094016,0212629051,1,0.87408906,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0220094,0212629,Garment Full body,Garment Full body,Dress
+0220094016,0202017055,2,0.62468362,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0220094,0202017,Garment Full body,Garment Full body,Dress
+0220094016,0272591026,3,0.53173715,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0220094,0272591,Garment Full body,Garment Full body,Dress
+0220094016,0331093001,4,0.51193964,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0220094,0331093,Garment Full body,Garment Full body,Dress
+0220094016,0356289077,5,0.49345672,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0220094,0356289,Garment Full body,Garment Lower body,Skirt
+0316553030,0272591026,1,0.66515166,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0316553,0272591,Garment Full body,Garment Full body,Dress
+0316553030,0299733001,2,0.65272123,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0316553,0299733,Garment Full body,Garment Full body,Dress
+0316553030,0331093001,3,0.63933480,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0316553,0331093,Garment Full body,Garment Full body,Dress
+0316553030,0108775051,4,0.59424806,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0316553,0108775,Garment Full body,Garment Upper body,Vest top
+0316553030,0255396033,5,0.58341020,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0316553,0255396,Garment Full body,Garment Upper body,Cardigan
+0331093001,0272591026,1,0.71825081,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0331093,0272591,Garment Full body,Garment Full body,Dress
+0331093001,0374762001,2,0.66605717,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0331093,0374762,Garment Full body,Garment Full body,Dress
+0331093001,0150959013,3,0.66604674,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0331093,0150959,Garment Full body,Garment Lower body,Trousers
+0331093001,0299733001,4,0.65989411,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0331093,0299733,Garment Full body,Garment Full body,Dress
+0331093001,0316553030,5,0.63933480,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0331093,0316553,Garment Full body,Garment Full body,Dress
+0406987003,0299733001,1,0.64241827,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0406987,0299733,Garment Full body,Garment Full body,Dress
+0406987003,0424254005,2,0.60363233,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0406987,0424254,Garment Full body,Garment Full body,Dress
+0406987003,0269342025,3,0.58746761,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0406987,0269342,Garment Full body,Garment Upper body,Top
+0406987003,0316553030,4,0.57026589,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0406987,0316553,Garment Full body,Garment Full body,Dress
+0406987003,0355421003,5,0.56991166,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0406987,0355421,Garment Full body,Garment Full body,Dress
+0426019008,0249136023,1,0.85611755,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0426019,0249136,Garment Full body,Garment Lower body,Trousers
+0426019008,0294076018,2,0.83951056,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0426019,0294076,Garment Full body,Garment Lower body,Trousers
+0426019008,0300024013,3,0.82973230,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0426019,0300024,Garment Full body,Garment Lower body,Trousers
+0426019008,0309864013,4,0.77139264,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0426019,0309864,Garment Full body,Garment Lower body,Trousers
+0426019008,0256151014,5,0.73678482,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0426019,0256151,Garment Full body,Garment Lower body,Trousers
+0219075023,0212766041,1,0.86768419,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0219075,0212766,Garment Lower body,Garment Lower body,Trousers
+0219075023,0356174004,2,0.86327958,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0219075,0356174,Garment Lower body,Garment Lower body,Trousers
+0219075023,0262277009,3,0.85437334,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0219075,0262277,Garment Lower body,Garment Lower body,Trousers
+0219075023,0336881001,4,0.84925032,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0219075,0336881,Garment Lower body,Garment Lower body,Trousers
+0219075023,0254940026,5,0.84241599,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0219075,0254940,Garment Lower body,Garment Lower body,Trousers
+0242354009,0368300014,1,0.88310230,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0242354,0368300,Garment Lower body,Garment Lower body,Shorts
+0242354009,0366859034,2,0.87537026,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0242354,0366859,Garment Lower body,Garment Lower body,Shorts
+0242354009,0297796002,3,0.83458227,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0242354,0297796,Garment Lower body,Garment Lower body,Shorts
+0242354009,0307656029,4,0.83010727,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0242354,0307656,Garment Lower body,Garment Lower body,Shorts
+0242354009,0275362021,5,0.79879135,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0242354,0275362,Garment Lower body,Garment Lower body,Shorts
+0275362021,0366859034,1,0.84261572,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0275362,0366859,Garment Lower body,Garment Lower body,Shorts
+0275362021,0219075023,2,0.83476114,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0275362,0219075,Garment Lower body,Garment Lower body,Trousers
+0275362021,0212766041,3,0.81855321,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0275362,0212766,Garment Lower body,Garment Lower body,Trousers
+0275362021,0297796002,4,0.80111527,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0275362,0297796,Garment Lower body,Garment Lower body,Shorts
+0275362021,0242354009,5,0.79879135,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0275362,0242354,Garment Lower body,Garment Lower body,Shorts
+0294076018,0300024013,1,0.96285534,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0294076,0300024,Garment Lower body,Garment Lower body,Trousers
+0294076018,0249136023,2,0.94952118,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0294076,0249136,Garment Lower body,Garment Lower body,Trousers
+0294076018,0256151014,3,0.86636746,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0294076,0256151,Garment Lower body,Garment Lower body,Trousers
+0294076018,0426019008,4,0.83951056,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0294076,0426019,Garment Lower body,Garment Full body,Dungarees
+0294076018,0309864013,5,0.82077348,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0294076,0309864,Garment Lower body,Garment Lower body,Trousers
+0301364029,0305304010,1,0.77770317,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0301364,0305304,Garment Lower body,Garment Lower body,Shorts
+0301364029,0365058001,2,0.74386549,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0301364,0365058,Garment Lower body,Garment Lower body,Shorts
+0301364029,0307656029,3,0.67305166,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0301364,0307656,Garment Lower body,Garment Lower body,Shorts
+0301364029,0242354009,4,0.62884891,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0301364,0242354,Garment Lower body,Garment Lower body,Shorts
+0301364029,0366859034,5,0.62492591,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0301364,0366859,Garment Lower body,Garment Lower body,Shorts
+0309864013,0256151014,1,0.91748738,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0309864,0256151,Garment Lower body,Garment Lower body,Trousers
+0309864013,0262277009,2,0.90012783,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0309864,0262277,Garment Lower body,Garment Lower body,Trousers
+0309864013,0336881001,3,0.89612180,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0309864,0336881,Garment Lower body,Garment Lower body,Trousers
+0309864013,0254940026,4,0.88912052,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0309864,0254940,Garment Lower body,Garment Lower body,Trousers
+0309864013,0356174004,5,0.88794196,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0309864,0356174,Garment Lower body,Garment Lower body,Trousers
+0336881001,0356174004,1,0.95396739,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0336881,0356174,Garment Lower body,Garment Lower body,Trousers
+0336881001,0254940026,2,0.95329177,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0336881,0254940,Garment Lower body,Garment Lower body,Trousers
+0336881001,0262277009,3,0.93847996,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0336881,0262277,Garment Lower body,Garment Lower body,Trousers
+0336881001,0252298002,4,0.91189587,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0336881,0252298,Garment Lower body,Garment Lower body,Trousers
+0336881001,0256151014,5,0.91174138,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0336881,0256151,Garment Lower body,Garment Lower body,Trousers
+0365058001,0305304010,1,0.83735716,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0365058,0305304,Garment Lower body,Garment Lower body,Shorts
+0365058001,0301364029,2,0.74386549,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0365058,0301364,Garment Lower body,Garment Lower body,Shorts
+0365058001,0309864013,3,0.63926446,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0365058,0309864,Garment Lower body,Garment Lower body,Trousers
+0365058001,0249136023,4,0.62550509,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0365058,0249136,Garment Lower body,Garment Lower body,Trousers
+0365058001,0300024013,5,0.60941958,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0365058,0300024,Garment Lower body,Garment Lower body,Trousers
+0368300014,0297796002,1,0.92333841,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0368300,0297796,Garment Lower body,Garment Lower body,Shorts
+0368300014,0366859034,2,0.91310459,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0368300,0366859,Garment Lower body,Garment Lower body,Shorts
+0368300014,0242354009,3,0.88310230,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0368300,0242354,Garment Lower body,Garment Lower body,Shorts
+0368300014,0307656029,4,0.81154495,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0368300,0307656,Garment Lower body,Garment Lower body,Shorts
+0368300014,0275362021,5,0.78242266,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0368300,0275362,Garment Lower body,Garment Lower body,Shorts
+0108775051,0261606022,1,0.80500925,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0108775,0261606,Garment Upper body,Garment Upper body,Vest top
+0108775051,0272591026,2,0.80085504,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0108775,0272591,Garment Upper body,Garment Full body,Dress
+0108775051,0374762001,3,0.79243112,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0108775,0374762,Garment Upper body,Garment Full body,Dress
+0108775051,0218354045,4,0.73660117,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0108775,0218354,Garment Upper body,Garment Upper body,Vest top
+0108775051,0202017055,5,0.64499295,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0108775,0202017,Garment Upper body,Garment Full body,Dress
+0203027045,0240670060,1,0.91347110,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0203027,0240670,Garment Upper body,Garment Upper body,T-shirt
+0203027045,0264984001,2,0.87067038,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0203027,0264984,Garment Upper body,Garment Upper body,Top
+0203027045,0189955076,3,0.86415285,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0203027,0189955,Garment Upper body,Garment Upper body,T-shirt
+0203027045,0257667055,4,0.85362291,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0203027,0257667,Garment Upper body,Garment Upper body,T-shirt
+0203027045,0304576027,5,0.82146633,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0203027,0304576,Garment Upper body,Garment Upper body,T-shirt
+0215337003,0215248002,1,0.92541802,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0215337,0215248,Garment Upper body,Garment Upper body,T-shirt
+0215337003,0294008002,2,0.88890833,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0215337,0294008,Garment Upper body,Garment Full body,Costumes
+0215337003,0384654023,3,0.88201022,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0215337,0384654,Garment Upper body,Garment Full body,Dress
+0215337003,0264984001,4,0.83799553,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0215337,0264984,Garment Upper body,Garment Upper body,Top
+0215337003,0189955076,5,0.81911838,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0215337,0189955,Garment Upper body,Garment Upper body,T-shirt
+0216081011,0316441024,1,0.88109624,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0216081,0316441,Garment Upper body,Garment Upper body,Top
+0216081011,0300908010,2,0.79940128,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0216081,0300908,Garment Upper body,Garment Upper body,Jacket
+0216081011,0238197030,3,0.79134768,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0216081,0238197,Garment Upper body,Garment Upper body,Top
+0216081011,0312878001,4,0.78350115,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0216081,0312878,Garment Upper body,Garment Upper body,Coat
+0216081011,0355421003,5,0.77874112,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0216081,0355421,Garment Upper body,Garment Full body,Dress
+0241590001,0241602024,1,0.90031868,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0241590,0241602,Garment Upper body,Garment Upper body,Blazer
+0241590001,0300908010,2,0.62702268,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0241590,0300908,Garment Upper body,Garment Upper body,Jacket
+0241590001,0237222001,3,0.59450239,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0241590,0237222,Garment Upper body,Garment Upper body,Top
+0241590001,0312878001,4,0.58724111,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0241590,0312878,Garment Upper body,Garment Upper body,Coat
+0241590001,0145872001,5,0.54629654,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0241590,0145872,Garment Upper body,Garment Upper body,Sweater
+0257667055,0189955076,1,0.89765799,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0257667,0189955,Garment Upper body,Garment Upper body,T-shirt
+0257667055,0240670060,2,0.89059752,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0257667,0240670,Garment Upper body,Garment Upper body,T-shirt
+0257667055,0203027045,3,0.85362291,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0257667,0203027,Garment Upper body,Garment Upper body,T-shirt
+0257667055,0269342025,4,0.85119385,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0257667,0269342,Garment Upper body,Garment Upper body,Top
+0257667055,0264984001,5,0.80007797,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0257667,0264984,Garment Upper body,Garment Upper body,Top
+0269342025,0257667055,1,0.85119385,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0269342,0257667,Garment Upper body,Garment Upper body,T-shirt
+0269342025,0189955076,2,0.83715558,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0269342,0189955,Garment Upper body,Garment Upper body,T-shirt
+0269342025,0215337003,3,0.78945434,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0269342,0215337,Garment Upper body,Garment Upper body,T-shirt
+0269342025,0294008002,4,0.78674245,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0269342,0294008,Garment Upper body,Garment Full body,Costumes
+0269342025,0244267032,5,0.78178787,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0269342,0244267,Garment Upper body,Garment Upper body,Sweater
+0290675006,0374762001,1,0.61160183,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0290675,0374762,Garment Upper body,Garment Full body,Dress
+0290675006,0261606022,2,0.60886639,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0290675,0261606,Garment Upper body,Garment Upper body,Vest top
+0290675006,0225286014,3,0.58848530,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0290675,0225286,Garment Upper body,Garment Upper body,Sweater
+0290675006,0307952006,4,0.58371443,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0290675,0307952,Garment Upper body,Garment Upper body,Jacket
+0290675006,0218354045,5,0.54956454,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0290675,0218354,Garment Upper body,Garment Upper body,Vest top
+0316085002,0238197030,1,0.81132978,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0316085,0238197,Garment Upper body,Garment Upper body,Top
+0316085002,0302311022,2,0.78934890,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0316085,0302311,Garment Upper body,Garment Upper body,Sweater
+0316085002,0316441024,3,0.77954549,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0316085,0316441,Garment Upper body,Garment Upper body,Top
+0316085002,0244267032,4,0.77037668,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0316085,0244267,Garment Upper body,Garment Upper body,Sweater
+0316085002,0216081011,5,0.76620388,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0316085,0216081,Garment Upper body,Garment Upper body,Cardigan
+0316441024,0238197030,1,0.88549435,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0316441,0238197,Garment Upper body,Garment Upper body,Top
+0316441024,0216081011,2,0.88109624,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0316441,0216081,Garment Upper body,Garment Upper body,Cardigan
+0316441024,0145872001,3,0.79941571,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0316441,0145872,Garment Upper body,Garment Upper body,Sweater
+0316441024,0302311022,4,0.79505271,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0316441,0302311,Garment Upper body,Garment Upper body,Sweater
+0316441024,0237222001,5,0.78764993,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0316441,0237222,Garment Upper body,Garment Upper body,Top
+0258650001,0331072005,1,0.86989409,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0258650,0331072,Shoes,Shoes,Boots
+0258650001,0401729001,2,0.66875976,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0258650,0401729,Shoes,Shoes,Boots
+0258650001,0458032003,3,0.63981795,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0258650,0458032,Shoes,Shoes,Boots
+0258650001,0469039035,4,0.60205287,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0258650,0469039,Shoes,Shoes,Ballerinas
+0258650001,0453741002,5,0.56375968,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0258650,0453741,Shoes,Shoes,Sneakers
+0264713001,0331072005,1,0.52440995,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0264713,0331072,Shoes,Shoes,Boots
+0264713001,0319906001,2,0.50787657,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0264713,0319906,Shoes,Shoes,Slippers
+0264713001,0461414011,3,0.50635684,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0264713,0461414,Shoes,Shoes,Flat shoe
+0264713001,0278563001,4,0.48582989,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0264713,0278563,Shoes,Shoes,Sandals
+0264713001,0179950002,5,0.48458561,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0264713,0179950,Shoes,Accessories,Belt
+0349301022,0319906001,1,0.81037784,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0349301,0319906,Shoes,Shoes,Slippers
+0349301022,0469039035,2,0.68805659,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0349301,0469039,Shoes,Shoes,Ballerinas
+0349301022,0470985009,3,0.64413267,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0349301,0470985,Shoes,Shoes,Sneakers
+0349301022,0212042070,4,0.62626290,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0349301,0212042,Shoes,Shoes,Sneakers
+0349301022,0365592009,5,0.58073771,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0349301,0365592,Shoes,Shoes,Sneakers
+0365592009,0354307008,1,0.75198454,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0365592,0354307,Shoes,Shoes,Other shoe
+0365592009,0278563001,2,0.73111922,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0365592,0278563,Shoes,Shoes,Sandals
+0365592009,0437668015,3,0.71455783,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0365592,0437668,Shoes,Shoes,Other shoe
+0365592009,0471566003,4,0.65085733,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0365592,0471566,Shoes,Shoes,Sneakers
+0365592009,0438702007,5,0.64662373,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0365592,0438702,Shoes,Shoes,Sneakers
+0401729001,0453741002,1,0.74044168,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0401729,0453741,Shoes,Shoes,Sneakers
+0401729001,0331072005,2,0.72901952,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0401729,0331072,Shoes,Shoes,Boots
+0401729001,0258650001,3,0.66875976,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0401729,0258650,Shoes,Shoes,Boots
+0401729001,0458032003,4,0.65766418,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0401729,0458032,Shoes,Shoes,Boots
+0401729001,0447795001,5,0.60151064,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0401729,0447795,Shoes,Shoes,Sneakers
+0411499001,0460363017,1,0.68641502,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0411499,0460363,Shoes,Shoes,Sneakers
+0411499001,0453831003,2,0.67275739,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0411499,0453831,Shoes,Shoes,Sneakers
+0411499001,0437668015,3,0.65124124,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0411499,0437668,Shoes,Shoes,Other shoe
+0411499001,0459756003,4,0.62432969,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0411499,0459756,Shoes,Shoes,Sneakers
+0411499001,0354307008,5,0.59773904,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0411499,0354307,Shoes,Shoes,Other shoe
+0453831003,0460363017,1,0.81055045,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0453831,0460363,Shoes,Shoes,Sneakers
+0453831003,0459756003,2,0.67486960,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0453831,0459756,Shoes,Shoes,Sneakers
+0453831003,0411499001,3,0.67275739,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0453831,0411499,Shoes,Shoes,Other shoe
+0453831003,0437668015,4,0.63739145,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0453831,0437668,Shoes,Shoes,Other shoe
+0453831003,0447795001,5,0.58267087,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0453831,0447795,Shoes,Shoes,Sneakers
+0460363017,0453831003,1,0.81055045,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0460363,0453831,Shoes,Shoes,Sneakers
+0460363017,0411499001,2,0.68641502,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0460363,0411499,Shoes,Shoes,Other shoe
+0460363017,0459756003,3,0.67132592,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0460363,0459756,Shoes,Shoes,Sneakers
+0460363017,0437668015,4,0.66743809,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0460363,0437668,Shoes,Shoes,Other shoe
+0460363017,0471566003,5,0.60786867,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0460363,0471566,Shoes,Shoes,Sneakers
+0471566003,0461414011,1,0.71672958,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0471566,0461414,Shoes,Shoes,Flat shoe
+0471566003,0437668015,2,0.66729516,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0471566,0437668,Shoes,Shoes,Other shoe
+0471566003,0365592009,3,0.65085733,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0471566,0365592,Shoes,Shoes,Sneakers
+0471566003,0453828003,4,0.62660742,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0471566,0453828,Shoes,Shoes,Boots
+0471566003,0460363017,5,0.60786867,resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity,pp-fullpad-v1,0471566,0460363,Shoes,Shoes,Sneakers

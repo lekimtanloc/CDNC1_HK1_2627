@@ -1,0 +1,17 @@
+pair_no,article_a,article_b,product_code_a,product_code_b,group_a,group_b,type_a,type_b,byte_identical,dhash_hamming_of_256,mean_abs_diff_64px,involves_query,manual_review,manual_note
+0,0183815013,0319906001,0183815,0319906,Accessories,Shoes,Belt,Slippers,False,18,11.612,True,NOT_DUPLICATE,different product; similar layout/plain background only
+1,0212629051,0220094016,0212629,0220094,Garment Full body,Garment Full body,Dress,Dress,False,69,4.591,True,NOT_DUPLICATE,"different dress designs (striped), distinct products; legitimately similar, not duplicates"
+2,0212629051,0272591026,0212629,0272591,Garment Full body,Garment Full body,Dress,Dress,False,59,5.078,True,NOT_DUPLICATE,"different dress designs (striped), distinct products; legitimately similar, not duplicates"
+3,0220094016,0272591026,0220094,0272591,Garment Full body,Garment Full body,Dress,Dress,False,48,4.72,True,NOT_DUPLICATE,"different dress designs (striped), distinct products; legitimately similar, not duplicates"
+4,0224606031,0237347069,0224606,0237347,Accessories,Garment Upper body,Belt,Hoodie,False,81,5.939,True,NOT_DUPLICATE,different product; similar layout/plain background only
+5,0224606031,0470985009,0224606,0470985,Accessories,Shoes,Belt,Sneakers,False,53,5.752,True,NOT_DUPLICATE,different product; similar layout/plain background only
+6,0235596002,0237347069,0235596,0237347,Accessories,Garment Upper body,Earring,Hoodie,False,85,3.813,False,NOT_DUPLICATE,different product; similar layout/plain background only
+7,0235596002,0459756003,0235596,0459756,Accessories,Shoes,Earring,Sneakers,False,77,5.992,False,NOT_DUPLICATE,different product; similar layout/plain background only
+8,0235596002,0470985009,0235596,0470985,Accessories,Shoes,Earring,Sneakers,False,69,3.748,False,NOT_DUPLICATE,different product; similar layout/plain background only
+9,0237347069,0470985009,0237347,0470985,Garment Upper body,Shoes,Hoodie,Sneakers,False,82,2.553,False,NOT_DUPLICATE,different product; similar layout/plain background only
+10,0240670060,0257667055,0240670,0257667,Garment Upper body,Garment Upper body,T-shirt,T-shirt,False,65,4.685,True,NOT_DUPLICATE,different product; similar layout/plain background only
+11,0316085002,0366859034,0316085,0366859,Garment Upper body,Garment Lower body,Polo shirt,Shorts,False,80,5.695,True,NOT_DUPLICATE,different product; similar layout/plain background only
+12,0354307008,0437668015,0354307,0437668,Shoes,Shoes,Other shoe,Other shoe,False,7,8.511,False,NOT_DUPLICATE,different product; similar layout/plain background only
+13,0437668015,0475791004,0437668,0475791,Shoes,Shoes,Other shoe,Sandals,False,18,12.308,False,NOT_DUPLICATE,different product; similar layout/plain background only
+14,0822568001,0845906001,0822568,0845906,Bags,Bags,Cross-body bag,Cross-body bag,False,17,6.336,True,NOT_DUPLICATE,different product; similar layout/plain background only
+15,0845906001,0887912002,0845906,0887912,Bags,Bags,Cross-body bag,Cross-body bag,False,30,5.138,True,NOT_DUPLICATE,different product; similar layout/plain background only

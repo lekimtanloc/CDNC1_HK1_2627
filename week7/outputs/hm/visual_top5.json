@@ -1,0 +1,2108 @@
+{
+ "method": "V-R50-FULLPAD",
+ "model_version": "resnet50-IMAGENET1K_V2-11ad3fa6-fcIdentity",
+ "preprocessing_version": "pp-fullpad-v1",
+ "protocol": "W7-HM-SIMILAR-PRODUCTS-v1",
+ "candidate_pool_size_per_query": 144,
+ "candidate_ids_valid": [
+  "0108775051",
+  "0116379047",
+  "0145872001",
+  "0150959013",
+  "0156610010",
+  "0176209035",
+  "0179950002",
+  "0181160009",
+  "0183815013",
+  "0186372042",
+  "0189626001",
+  "0189654047",
+  "0189691075",
+  "0189955076",
+  "0192460006",
+  "0192960023",
+  "0202017055",
+  "0203027045",
+  "0203595040",
+  "0204892029",
+  "0212042070",
+  "0212629051",
+  "0212766041",
+  "0215248002",
+  "0215303001",
+  "0215337003",
+  "0216081011",
+  "0218354045",
+  "0218829002",
+  "0219075023",
+  "0220094016",
+  "0220365004",
+  "0224314016",
+  "0224337008",
+  "0224606031",
+  "0225286014",
+  "0233091020",
+  "0234187001",
+  "0235596002",
+  "0237222001",
+  "0237347069",
+  "0238197030",
+  "0240670060",
+  "0241436001",
+  "0241590001",
+  "0241602024",
+  "0242354009",
+  "0244267032",
+  "0245348002",
+  "0249136023",
+  "0252298002",
+  "0254940026",
+  "0255396033",
+  "0256151014",
+  "0257667055",
+  "0258650001",
+  "0261606022",
+  "0262277009",
+  "0264713001",
+  "0264984001",
+  "0269342025",
+  "0272591026",
+  "0275362021",
+  "0278563001",
+  "0282832012",
+  "0283236018",
+  "0290675006",
+  "0294008002",
+  "0294076018",
+  "0297796002",
+  "0299733001",
+  "0300024013",
+  "0300907006",
+  "0300908010",
+  "0301364029",
+  "0301656029",
+  "0301901001",
+  "0302311022",
+  "0304576027",
+  "0305304010",
+  "0306307020",
+  "0307656029",
+  "0307952006",
+  "0309509009",
+  "0309864013",
+  "0312878001",
+  "0316085002",
+  "0316441024",
+  "0316553030",
+  "0319906001",
+  "0320880001",
+  "0327310016",
+  "0331072005",
+  "0331093001",
+  "0336881001",
+  "0349301022",
+  "0352811027",
+  "0354307008",
+  "0355421003",
+  "0356174004",
+  "0356289077",
+  "0358254004",
+  "0365058001",
+  "0365592009",
+  "0366859034",
+  "0368300014",
+  "0374762001",
+  "0384654023",
+  "0401044037",
+  "0401729001",
+  "0406987003",
+  "0411499001",
+  "0420049003",
+  "0424254005",
+  "0426019008",
+  "0433252004",
+  "0437668015",
+  "0438702007",
+  "0447795001",
+  "0453741002",
+  "0453828003",
+  "0453831003",
+  "0458032003",
+  "0459756003",
+  "0460363017",
+  "0461414011",
+  "0469039035",
+  "0470985009",
+  "0471566003",
+  "0475791004",
+  "0633152012",
+  "0650534002",
+  "0682238013",
+  "0721805001",
+  "0736631005",
+  "0753475025",
+  "0765308002",
+  "0814520001",
+  "0822568001",
+  "0845714001",
+  "0845906001",
+  "0851124001",
+  "0887912002",
+  "0892519001",
+  "0915887001"
+ ],
+ "candidates_excluded_invalid_image": [],
+ "queries": [
+  {
+   "query_id": "0179950002",
+   "query_product_code": "0179950",
+   "product_group": "Accessories",
+   "excluded_from_pool": [
+    {
+     "article_id": "0179950002",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0224606031",
+     "visual_score": 0.7038067579269409
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0183815013",
+     "visual_score": 0.6271816492080688
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0319906001",
+     "visual_score": 0.5853538513183594
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0278563001",
+     "visual_score": 0.5349289774894714
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0349301022",
+     "visual_score": 0.5237432718276978
+    }
+   ]
+  },
+  {
+   "query_id": "0183815013",
+   "query_product_code": "0183815",
+   "product_group": "Accessories",
+   "excluded_from_pool": [
+    {
+     "article_id": "0183815013",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0224606031",
+     "visual_score": 0.7144272923469543
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0179950002",
+     "visual_score": 0.6271816492080688
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0887912002",
+     "visual_score": 0.4716385006904602
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0822568001",
+     "visual_score": 0.47039735317230225
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0233091020",
+     "visual_score": 0.4304025173187256
+    }
+   ]
+  },
+  {
+   "query_id": "0204892029",
+   "query_product_code": "0204892",
+   "product_group": "Accessories",
+   "excluded_from_pool": [
+    {
+     "article_id": "0204892029",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0192960023",
+     "visual_score": 0.6932694911956787
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0234187001",
+     "visual_score": 0.5336458683013916
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0851124001",
+     "visual_score": 0.5251986384391785
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0327310016",
+     "visual_score": 0.5148983001708984
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0189654047",
+     "visual_score": 0.5098568201065063
+    }
+   ]
+  },
+  {
+   "query_id": "0215303001",
+   "query_product_code": "0215303",
+   "product_group": "Accessories",
+   "excluded_from_pool": [
+    {
+     "article_id": "0215303001",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0220365004",
+     "visual_score": 0.8595101833343506
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0224606031",
+     "visual_score": 0.27628234028816223
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0915887001",
+     "visual_score": 0.23015627264976501
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0354307008",
+     "visual_score": 0.1897972673177719
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0179950002",
+     "visual_score": 0.18927177786827087
+    }
+   ]
+  },
+  {
+   "query_id": "0224606031",
+   "query_product_code": "0224606",
+   "product_group": "Accessories",
+   "excluded_from_pool": [
+    {
+     "article_id": "0224606031",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0183815013",
+     "visual_score": 0.7144272923469543
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0179950002",
+     "visual_score": 0.7038067579269409
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0319906001",
+     "visual_score": 0.5424908995628357
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0470985009",
+     "visual_score": 0.5403982400894165
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0349301022",
+     "visual_score": 0.531775951385498
+    }
+   ]
+  },
+  {
+   "query_id": "0233091020",
+   "query_product_code": "0233091",
+   "product_group": "Accessories",
+   "excluded_from_pool": [
+    {
+     "article_id": "0233091020",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0224337008",
+     "visual_score": 0.541480541229248
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0218829002",
+     "visual_score": 0.5413361191749573
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0356289077",
+     "visual_score": 0.5262039303779602
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0189654047",
+     "visual_score": 0.5154876708984375
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0301656029",
+     "visual_score": 0.5114684104919434
+    }
+   ]
+  },
+  {
+   "query_id": "0234187001",
+   "query_product_code": "0234187",
+   "product_group": "Accessories",
+   "excluded_from_pool": [
+    {
+     "article_id": "0234187001",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0192960023",
+     "visual_score": 0.6434657573699951
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0204892029",
+     "visual_score": 0.5336458683013916
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0915887001",
+     "visual_score": 0.4935314953327179
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0753475025",
+     "visual_score": 0.49293234944343567
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0721805001",
+     "visual_score": 0.4915250241756439
+    }
+   ]
+  },
+  {
+   "query_id": "0650534002",
+   "query_product_code": "0650534",
+   "product_group": "Bags",
+   "excluded_from_pool": [
+    {
+     "article_id": "0650534002",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0814520001",
+     "visual_score": 0.8461434841156006
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0845906001",
+     "visual_score": 0.8114503622055054
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0845714001",
+     "visual_score": 0.7596509456634521
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0241436001",
+     "visual_score": 0.7569835186004639
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0721805001",
+     "visual_score": 0.7450555562973022
+    }
+   ]
+  },
+  {
+   "query_id": "0682238013",
+   "query_product_code": "0682238",
+   "product_group": "Bags",
+   "excluded_from_pool": [
+    {
+     "article_id": "0682238013",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0822568001",
+     "visual_score": 0.6470263004302979
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0845906001",
+     "visual_score": 0.6006976962089539
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0892519001",
+     "visual_score": 0.5954898595809937
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0814520001",
+     "visual_score": 0.5818970203399658
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0721805001",
+     "visual_score": 0.5743891000747681
+    }
+   ]
+  },
+  {
+   "query_id": "0765308002",
+   "query_product_code": "0765308",
+   "product_group": "Bags",
+   "excluded_from_pool": [
+    {
+     "article_id": "0765308002",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0892519001",
+     "visual_score": 0.7300189733505249
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0845714001",
+     "visual_score": 0.7117390632629395
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0721805001",
+     "visual_score": 0.7103174924850464
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0753475025",
+     "visual_score": 0.6570543646812439
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0851124001",
+     "visual_score": 0.602067232131958
+    }
+   ]
+  },
+  {
+   "query_id": "0822568001",
+   "query_product_code": "0822568",
+   "product_group": "Bags",
+   "excluded_from_pool": [
+    {
+     "article_id": "0822568001",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0887912002",
+     "visual_score": 0.6514122486114502
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0682238013",
+     "visual_score": 0.6470263004302979
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0845906001",
+     "visual_score": 0.5689142346382141
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0650534002",
+     "visual_score": 0.5201174020767212
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0814520001",
+     "visual_score": 0.5182704925537109
+    }
+   ]
+  },
+  {
+   "query_id": "0845906001",
+   "query_product_code": "0845906",
+   "product_group": "Bags",
+   "excluded_from_pool": [
+    {
+     "article_id": "0845906001",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0650534002",
+     "visual_score": 0.8114503622055054
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0845714001",
+     "visual_score": 0.7554314732551575
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0736631005",
+     "visual_score": 0.7195067405700684
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0241436001",
+     "visual_score": 0.7101365327835083
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0814520001",
+     "visual_score": 0.6969068050384521
+    }
+   ]
+  },
+  {
+   "query_id": "0851124001",
+   "query_product_code": "0851124",
+   "product_group": "Bags",
+   "excluded_from_pool": [
+    {
+     "article_id": "0851124001",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0721805001",
+     "visual_score": 0.6682659387588501
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0633152012",
+     "visual_score": 0.6407138705253601
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0650534002",
+     "visual_score": 0.6364722847938538
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0814520001",
+     "visual_score": 0.6300756931304932
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0736631005",
+     "visual_score": 0.6214110851287842
+    }
+   ]
+  },
+  {
+   "query_id": "0887912002",
+   "query_product_code": "0887912",
+   "product_group": "Bags",
+   "excluded_from_pool": [
+    {
+     "article_id": "0887912002",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0822568001",
+     "visual_score": 0.6514122486114502
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0349301022",
+     "visual_score": 0.5363448262214661
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0682238013",
+     "visual_score": 0.5356919765472412
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0845906001",
+     "visual_score": 0.5286386609077454
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0633152012",
+     "visual_score": 0.5194195508956909
+    }
+   ]
+  },
+  {
+   "query_id": "0192460006",
+   "query_product_code": "0192460",
+   "product_group": "Garment Full body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0192460006",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0216081011",
+     "visual_score": 0.7265504598617554
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0301901001",
+     "visual_score": 0.719261646270752
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0312878001",
+     "visual_score": 0.7162876725196838
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0316441024",
+     "visual_score": 0.7083678245544434
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0300908010",
+     "visual_score": 0.7000581622123718
+    }
+   ]
+  },
+  {
+   "query_id": "0202017055",
+   "query_product_code": "0202017",
+   "product_group": "Garment Full body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0202017055",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0212629051",
+     "visual_score": 0.6820353269577026
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0306307020",
+     "visual_score": 0.6451206803321838
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0108775051",
+     "visual_score": 0.6449929475784302
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0374762001",
+     "visual_score": 0.6408222317695618
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0261606022",
+     "visual_score": 0.6393471956253052
+    }
+   ]
+  },
+  {
+   "query_id": "0212629051",
+   "query_product_code": "0212629",
+   "product_group": "Garment Full body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0212629051",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0220094016",
+     "visual_score": 0.8740890622138977
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0202017055",
+     "visual_score": 0.6820353269577026
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0272591026",
+     "visual_score": 0.6424838900566101
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0331093001",
+     "visual_score": 0.5831015706062317
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0108775051",
+     "visual_score": 0.5709251165390015
+    }
+   ]
+  },
+  {
+   "query_id": "0220094016",
+   "query_product_code": "0220094",
+   "product_group": "Garment Full body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0220094016",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0212629051",
+     "visual_score": 0.8740890622138977
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0202017055",
+     "visual_score": 0.6246836185455322
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0272591026",
+     "visual_score": 0.5317371487617493
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0331093001",
+     "visual_score": 0.5119396448135376
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0356289077",
+     "visual_score": 0.49345672130584717
+    }
+   ]
+  },
+  {
+   "query_id": "0316553030",
+   "query_product_code": "0316553",
+   "product_group": "Garment Full body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0316553030",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0272591026",
+     "visual_score": 0.6651516556739807
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0299733001",
+     "visual_score": 0.6527212262153625
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0331093001",
+     "visual_score": 0.6393347978591919
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0108775051",
+     "visual_score": 0.5942480564117432
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0255396033",
+     "visual_score": 0.5834102034568787
+    }
+   ]
+  },
+  {
+   "query_id": "0331093001",
+   "query_product_code": "0331093",
+   "product_group": "Garment Full body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0331093001",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0272591026",
+     "visual_score": 0.7182508111000061
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0374762001",
+     "visual_score": 0.6660571694374084
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0150959013",
+     "visual_score": 0.6660467386245728
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0299733001",
+     "visual_score": 0.6598941087722778
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0316553030",
+     "visual_score": 0.6393347978591919
+    }
+   ]
+  },
+  {
+   "query_id": "0406987003",
+   "query_product_code": "0406987",
+   "product_group": "Garment Full body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0406987003",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0299733001",
+     "visual_score": 0.6424182653427124
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0424254005",
+     "visual_score": 0.6036323308944702
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0269342025",
+     "visual_score": 0.587467610836029
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0316553030",
+     "visual_score": 0.5702658891677856
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0355421003",
+     "visual_score": 0.5699116587638855
+    }
+   ]
+  },
+  {
+   "query_id": "0426019008",
+   "query_product_code": "0426019",
+   "product_group": "Garment Full body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0426019008",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0249136023",
+     "visual_score": 0.8561175465583801
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0294076018",
+     "visual_score": 0.8395105600357056
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0300024013",
+     "visual_score": 0.8297322988510132
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0309864013",
+     "visual_score": 0.7713926434516907
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0256151014",
+     "visual_score": 0.736784815788269
+    }
+   ]
+  },
+  {
+   "query_id": "0219075023",
+   "query_product_code": "0219075",
+   "product_group": "Garment Lower body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0219075023",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0212766041",
+     "visual_score": 0.8676841855049133
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0356174004",
+     "visual_score": 0.8632795810699463
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0262277009",
+     "visual_score": 0.8543733358383179
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0336881001",
+     "visual_score": 0.849250316619873
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0254940026",
+     "visual_score": 0.842415988445282
+    }
+   ]
+  },
+  {
+   "query_id": "0242354009",
+   "query_product_code": "0242354",
+   "product_group": "Garment Lower body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0242354009",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0368300014",
+     "visual_score": 0.883102297782898
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0366859034",
+     "visual_score": 0.8753702640533447
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0297796002",
+     "visual_score": 0.8345822691917419
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0307656029",
+     "visual_score": 0.8301072716712952
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0275362021",
+     "visual_score": 0.7987913489341736
+    }
+   ]
+  },
+  {
+   "query_id": "0275362021",
+   "query_product_code": "0275362",
+   "product_group": "Garment Lower body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0275362021",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0366859034",
+     "visual_score": 0.8426157236099243
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0219075023",
+     "visual_score": 0.8347611427307129
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0212766041",
+     "visual_score": 0.8185532093048096
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0297796002",
+     "visual_score": 0.8011152744293213
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0242354009",
+     "visual_score": 0.7987913489341736
+    }
+   ]
+  },
+  {
+   "query_id": "0294076018",
+   "query_product_code": "0294076",
+   "product_group": "Garment Lower body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0294076018",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0300024013",
+     "visual_score": 0.962855339050293
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0249136023",
+     "visual_score": 0.9495211839675903
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0256151014",
+     "visual_score": 0.8663674592971802
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0426019008",
+     "visual_score": 0.8395105600357056
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0309864013",
+     "visual_score": 0.8207734823226929
+    }
+   ]
+  },
+  {
+   "query_id": "0301364029",
+   "query_product_code": "0301364",
+   "product_group": "Garment Lower body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0301364029",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0305304010",
+     "visual_score": 0.7777031660079956
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0365058001",
+     "visual_score": 0.7438654899597168
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0307656029",
+     "visual_score": 0.673051655292511
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0242354009",
+     "visual_score": 0.6288489103317261
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0366859034",
+     "visual_score": 0.6249259114265442
+    }
+   ]
+  },
+  {
+   "query_id": "0309864013",
+   "query_product_code": "0309864",
+   "product_group": "Garment Lower body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0309864013",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0256151014",
+     "visual_score": 0.917487382888794
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0262277009",
+     "visual_score": 0.9001278281211853
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0336881001",
+     "visual_score": 0.8961217999458313
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0254940026",
+     "visual_score": 0.8891205191612244
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0356174004",
+     "visual_score": 0.8879419565200806
+    }
+   ]
+  },
+  {
+   "query_id": "0336881001",
+   "query_product_code": "0336881",
+   "product_group": "Garment Lower body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0336881001",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0356174004",
+     "visual_score": 0.9539673924446106
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0254940026",
+     "visual_score": 0.9532917737960815
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0262277009",
+     "visual_score": 0.9384799599647522
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0252298002",
+     "visual_score": 0.9118958711624146
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0256151014",
+     "visual_score": 0.9117413759231567
+    }
+   ]
+  },
+  {
+   "query_id": "0365058001",
+   "query_product_code": "0365058",
+   "product_group": "Garment Lower body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0365058001",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0305304010",
+     "visual_score": 0.8373571634292603
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0301364029",
+     "visual_score": 0.7438654899597168
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0309864013",
+     "visual_score": 0.6392644643783569
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0249136023",
+     "visual_score": 0.6255050897598267
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0300024013",
+     "visual_score": 0.609419584274292
+    }
+   ]
+  },
+  {
+   "query_id": "0368300014",
+   "query_product_code": "0368300",
+   "product_group": "Garment Lower body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0368300014",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0297796002",
+     "visual_score": 0.9233384132385254
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0366859034",
+     "visual_score": 0.9131045937538147
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0242354009",
+     "visual_score": 0.883102297782898
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0307656029",
+     "visual_score": 0.8115449547767639
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0275362021",
+     "visual_score": 0.782422661781311
+    }
+   ]
+  },
+  {
+   "query_id": "0108775051",
+   "query_product_code": "0108775",
+   "product_group": "Garment Upper body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0108775051",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0261606022",
+     "visual_score": 0.8050092458724976
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0272591026",
+     "visual_score": 0.8008550405502319
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0374762001",
+     "visual_score": 0.792431116104126
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0218354045",
+     "visual_score": 0.7366011738777161
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0202017055",
+     "visual_score": 0.6449929475784302
+    }
+   ]
+  },
+  {
+   "query_id": "0203027045",
+   "query_product_code": "0203027",
+   "product_group": "Garment Upper body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0203027045",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0240670060",
+     "visual_score": 0.9134711027145386
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0264984001",
+     "visual_score": 0.8706703782081604
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0189955076",
+     "visual_score": 0.8641528487205505
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0257667055",
+     "visual_score": 0.8536229133605957
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0304576027",
+     "visual_score": 0.821466326713562
+    }
+   ]
+  },
+  {
+   "query_id": "0215337003",
+   "query_product_code": "0215337",
+   "product_group": "Garment Upper body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0215337003",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0215248002",
+     "visual_score": 0.9254180192947388
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0294008002",
+     "visual_score": 0.888908326625824
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0384654023",
+     "visual_score": 0.8820102214813232
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0264984001",
+     "visual_score": 0.8379955291748047
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0189955076",
+     "visual_score": 0.8191183805465698
+    }
+   ]
+  },
+  {
+   "query_id": "0216081011",
+   "query_product_code": "0216081",
+   "product_group": "Garment Upper body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0216081011",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0316441024",
+     "visual_score": 0.8810962438583374
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0300908010",
+     "visual_score": 0.7994012832641602
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0238197030",
+     "visual_score": 0.7913476824760437
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0312878001",
+     "visual_score": 0.783501148223877
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0355421003",
+     "visual_score": 0.7787411212921143
+    }
+   ]
+  },
+  {
+   "query_id": "0241590001",
+   "query_product_code": "0241590",
+   "product_group": "Garment Upper body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0241590001",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0241602024",
+     "visual_score": 0.9003186821937561
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0300908010",
+     "visual_score": 0.6270226836204529
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0237222001",
+     "visual_score": 0.5945023894309998
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0312878001",
+     "visual_score": 0.5872411131858826
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0145872001",
+     "visual_score": 0.5462965369224548
+    }
+   ]
+  },
+  {
+   "query_id": "0257667055",
+   "query_product_code": "0257667",
+   "product_group": "Garment Upper body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0257667055",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0189955076",
+     "visual_score": 0.8976579904556274
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0240670060",
+     "visual_score": 0.8905975222587585
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0203027045",
+     "visual_score": 0.8536229133605957
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0269342025",
+     "visual_score": 0.8511938452720642
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0264984001",
+     "visual_score": 0.8000779747962952
+    }
+   ]
+  },
+  {
+   "query_id": "0269342025",
+   "query_product_code": "0269342",
+   "product_group": "Garment Upper body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0269342025",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0257667055",
+     "visual_score": 0.8511938452720642
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0189955076",
+     "visual_score": 0.8371555805206299
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0215337003",
+     "visual_score": 0.7894543409347534
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0294008002",
+     "visual_score": 0.7867424488067627
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0244267032",
+     "visual_score": 0.7817878723144531
+    }
+   ]
+  },
+  {
+   "query_id": "0290675006",
+   "query_product_code": "0290675",
+   "product_group": "Garment Upper body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0290675006",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0374762001",
+     "visual_score": 0.6116018295288086
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0261606022",
+     "visual_score": 0.6088663935661316
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0225286014",
+     "visual_score": 0.5884853005409241
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0307952006",
+     "visual_score": 0.5837144255638123
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0218354045",
+     "visual_score": 0.5495645403862
+    }
+   ]
+  },
+  {
+   "query_id": "0316085002",
+   "query_product_code": "0316085",
+   "product_group": "Garment Upper body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0316085002",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0238197030",
+     "visual_score": 0.8113297820091248
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0302311022",
+     "visual_score": 0.7893489003181458
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0316441024",
+     "visual_score": 0.7795454859733582
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0244267032",
+     "visual_score": 0.7703766822814941
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0216081011",
+     "visual_score": 0.7662038803100586
+    }
+   ]
+  },
+  {
+   "query_id": "0316441024",
+   "query_product_code": "0316441",
+   "product_group": "Garment Upper body",
+   "excluded_from_pool": [
+    {
+     "article_id": "0316441024",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0238197030",
+     "visual_score": 0.8854943513870239
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0216081011",
+     "visual_score": 0.8810962438583374
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0145872001",
+     "visual_score": 0.7994157075881958
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0302311022",
+     "visual_score": 0.795052707195282
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0237222001",
+     "visual_score": 0.787649929523468
+    }
+   ]
+  },
+  {
+   "query_id": "0258650001",
+   "query_product_code": "0258650",
+   "product_group": "Shoes",
+   "excluded_from_pool": [
+    {
+     "article_id": "0258650001",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0331072005",
+     "visual_score": 0.8698940873146057
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0401729001",
+     "visual_score": 0.6687597632408142
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0458032003",
+     "visual_score": 0.6398179531097412
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0469039035",
+     "visual_score": 0.6020528674125671
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0453741002",
+     "visual_score": 0.5637596845626831
+    }
+   ]
+  },
+  {
+   "query_id": "0264713001",
+   "query_product_code": "0264713",
+   "product_group": "Shoes",
+   "excluded_from_pool": [
+    {
+     "article_id": "0264713001",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0331072005",
+     "visual_score": 0.5244099497795105
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0319906001",
+     "visual_score": 0.5078765749931335
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0461414011",
+     "visual_score": 0.5063568353652954
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0278563001",
+     "visual_score": 0.4858298897743225
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0179950002",
+     "visual_score": 0.48458561301231384
+    }
+   ]
+  },
+  {
+   "query_id": "0349301022",
+   "query_product_code": "0349301",
+   "product_group": "Shoes",
+   "excluded_from_pool": [
+    {
+     "article_id": "0349301022",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0319906001",
+     "visual_score": 0.810377836227417
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0469039035",
+     "visual_score": 0.6880565881729126
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0470985009",
+     "visual_score": 0.644132673740387
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0212042070",
+     "visual_score": 0.626262903213501
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0365592009",
+     "visual_score": 0.5807377099990845
+    }
+   ]
+  },
+  {
+   "query_id": "0365592009",
+   "query_product_code": "0365592",
+   "product_group": "Shoes",
+   "excluded_from_pool": [
+    {
+     "article_id": "0365592009",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0354307008",
+     "visual_score": 0.7519845366477966
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0278563001",
+     "visual_score": 0.7311192154884338
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0437668015",
+     "visual_score": 0.7145578265190125
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0471566003",
+     "visual_score": 0.6508573293685913
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0438702007",
+     "visual_score": 0.6466237306594849
+    }
+   ]
+  },
+  {
+   "query_id": "0401729001",
+   "query_product_code": "0401729",
+   "product_group": "Shoes",
+   "excluded_from_pool": [
+    {
+     "article_id": "0401729001",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0453741002",
+     "visual_score": 0.7404416799545288
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0331072005",
+     "visual_score": 0.7290195226669312
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0258650001",
+     "visual_score": 0.6687597632408142
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0458032003",
+     "visual_score": 0.6576641798019409
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0447795001",
+     "visual_score": 0.6015106439590454
+    }
+   ]
+  },
+  {
+   "query_id": "0411499001",
+   "query_product_code": "0411499",
+   "product_group": "Shoes",
+   "excluded_from_pool": [
+    {
+     "article_id": "0411499001",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0460363017",
+     "visual_score": 0.6864150166511536
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0453831003",
+     "visual_score": 0.6727573871612549
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0437668015",
+     "visual_score": 0.6512412428855896
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0459756003",
+     "visual_score": 0.624329686164856
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0354307008",
+     "visual_score": 0.597739040851593
+    }
+   ]
+  },
+  {
+   "query_id": "0453831003",
+   "query_product_code": "0453831",
+   "product_group": "Shoes",
+   "excluded_from_pool": [
+    {
+     "article_id": "0453831003",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0460363017",
+     "visual_score": 0.8105504512786865
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0459756003",
+     "visual_score": 0.6748695969581604
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0411499001",
+     "visual_score": 0.6727573871612549
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0437668015",
+     "visual_score": 0.6373914480209351
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0447795001",
+     "visual_score": 0.5826708674430847
+    }
+   ]
+  },
+  {
+   "query_id": "0460363017",
+   "query_product_code": "0460363",
+   "product_group": "Shoes",
+   "excluded_from_pool": [
+    {
+     "article_id": "0460363017",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0453831003",
+     "visual_score": 0.8105504512786865
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0411499001",
+     "visual_score": 0.6864150166511536
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0459756003",
+     "visual_score": 0.6713259220123291
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0437668015",
+     "visual_score": 0.6674380898475647
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0471566003",
+     "visual_score": 0.6078686714172363
+    }
+   ]
+  },
+  {
+   "query_id": "0471566003",
+   "query_product_code": "0471566",
+   "product_group": "Shoes",
+   "excluded_from_pool": [
+    {
+     "article_id": "0471566003",
+     "reason": "query itself"
+    }
+   ],
+   "pool_size": 144,
+   "top5": [
+    {
+     "rank": 1,
+     "candidate_id": "0461414011",
+     "visual_score": 0.7167295813560486
+    },
+    {
+     "rank": 2,
+     "candidate_id": "0437668015",
+     "visual_score": 0.6672951579093933
+    },
+    {
+     "rank": 3,
+     "candidate_id": "0365592009",
+     "visual_score": 0.6508573293685913
+    },
+    {
+     "rank": 4,
+     "candidate_id": "0453828003",
+     "visual_score": 0.6266074180603027
+    },
+    {
+     "rank": 5,
+     "candidate_id": "0460363017",
+     "visual_score": 0.6078686714172363
+    }
+   ]
+  }
+ ],
+ "queries_skipped": []
+}

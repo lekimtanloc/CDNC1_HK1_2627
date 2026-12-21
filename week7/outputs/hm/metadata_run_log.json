@@ -1,0 +1,59 @@
+{
+ "method": "M-ATTR-TFIDF",
+ "method_version": "M-ATTR-TFIDF-v1",
+ "protocol": "W7-HM-SIMILAR-PRODUCTS-v1",
+ "started_utc": "2026-11-17T09:51:30+00:00",
+ "protocol_manifest_frozen_utc": "2026-11-17T04:50:49+00:00",
+ "protocol_manifest_verified": true,
+ "weights": {
+  "product_type_no": 0.3,
+  "product_group_name": 0.1,
+  "garment_group_no": 0.1,
+  "colour_group_code": 0.15,
+  "perceived_colour_master_id": 0.05,
+  "perceived_colour_value_id": 0.05,
+  "graphical_appearance_no": 0.1,
+  "index_group_no": 0.05,
+  "detail_desc_tfidf": 0.1
+ },
+ "weights_source": "week7/config/experiment.json (fixed a priori; not tuned; no visual/label information used)",
+ "universe_products": 145,
+ "candidate_pool_per_query": 144,
+ "universe_with_missing_values": {
+  "product_type_no": 0,
+  "product_group_name": 0,
+  "garment_group_no": 0,
+  "colour_group_code": 0,
+  "perceived_colour_master_id": 0,
+  "perceived_colour_value_id": 0,
+  "graphical_appearance_no": 0,
+  "index_group_no": 0,
+  "detail_desc": 2
+ },
+ "counts": {
+  "queries": 50,
+  "queries_with_full_top5": 50,
+  "top5_rows": 250,
+  "duplicate_candidate_in_query": 0,
+  "queries_boundary_tie_rank5_6": 1,
+  "pools_identical_all_queries": true
+ },
+ "tie_break": "sha256('42:'+query_article_id+':'+candidate_article_id) ascending (same function as visual)",
+ "not_used": [
+  "CNN embeddings",
+  "visual scores",
+  "popularity",
+  "relevance labels",
+  "weight tuning"
+ ],
+ "versions": {
+  "python": "3.11.9",
+  "numpy": "2.2.1",
+  "platform": "macOS-26.7.2-arm64-arm-64bit"
+ },
+ "wall_s": 0.45,
+ "output_sha256": {
+  "metadata_top5.csv": "9a34a6e1022fcdc9b0c0218f44097449fb5b4ac2476adc5cf62508b72d878ac6",
+  "method_comparison.csv": "b6f6271f62cb6b02ca44a77ee5c7acb30d2230644fe8e7e2b76874b9cab7de5c"
+ }
+}

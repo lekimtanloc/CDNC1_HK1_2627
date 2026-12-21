@@ -1,0 +1,75 @@
+{
+ "evaluator_version": "evaluator-v1",
+ "experiment_id": "W7-HM-SIMILAR-PRODUCTS-v1",
+ "frozen_utc": "2026-11-17T06:41:17+00:00",
+ "state": "FROZEN_BEFORE_LABELS",
+ "labels_read_or_created": false,
+ "rule": "any change to a listed file requires a new evaluator version and a logged reason; evaluate refuses to run if a hash differs",
+ "files": {
+  "week7/src/evaluate_recommendations.py": {
+   "sha256": "7a99be55897a56c6c512de435f982484a7d579c023a7b6ea64dcc3cfce291313",
+   "bytes": 28232
+  },
+  "week7/tests/test_evaluation.py": {
+   "sha256": "2b94fcba2b5ebb704d3de29c5ad3daa7bb005de47b492d1c9ffe744e91bf795b",
+   "bytes": 30880
+  },
+  "week7/outputs/evaluation/evaluator_spec.md": {
+   "sha256": "55ed2a0af2da0114bf6b2609fdfdf779993687c420d0f873437f51a89c975e31",
+   "bytes": 9060
+  },
+  "week7/src/validate_annotations.py": {
+   "sha256": "b5bfbd32e9498beccbc1673e2efb0b2dc8ce8dd6d18918359b31b696974a8c6f",
+   "bytes": 6400
+  },
+  "week7/config/evaluation.json": {
+   "sha256": "3d123fc3b139fe243370b051198fabef18ac8298d7c2d0968dbc0225e724667c",
+   "bytes": 6209
+  },
+  "week7/config/experiment.json": {
+   "sha256": "76518e9d23871795cc136197d03022fddf5a2d1da67694939faaf0cb737d95f2",
+   "bytes": 6313
+  },
+  "week7/scripts/protocol_lib.py": {
+   "sha256": "9d1ea9b54d7e656a6c912c622e62cec68cae13fe52465caa99bddce4c68d84ad",
+   "bytes": 5337
+  },
+  "week7/scripts/mutation_check_evaluator.py": {
+   "sha256": "e3506bd4e99f49bd62fc156fa591079db00f41097e20e781ba04903949f3c911",
+   "bytes": 2572
+  }
+ },
+ "protocol_files_verified_unchanged": 10,
+ "tests": {
+  "file": "week7/tests/test_evaluation.py",
+  "passed": 70,
+  "failed": 0,
+  "independent_references": [
+   "scikit-learn ndcg_score",
+   "scikit-learn cohen_kappa_score",
+   "week7/scripts/protocol_lib.py paired_bootstrap"
+  ]
+ },
+ "mutation_check": {
+  "mutations": {
+   "missing_treated_as_zero_in_P5": "CAUGHT",
+   "min_rule_becomes_max": "CAUGHT",
+   "idcg_from_top5_only": "CAUGHT",
+   "drop_rule_off_by_one": "CAUGHT",
+   "kappa_linear_uses_quadratic_weights": "CAUGHT",
+   "bootstrap_seed_changed": "CAUGHT"
+  },
+  "all_caught": true,
+  "evaluator_restored_identical": true
+ },
+ "bootstrap": {
+  "B": 10000,
+  "seed": 42
+ },
+ "ambiguities": "A1-A13, see evaluator_spec.md section 7 (printed in every results.json); items A1, A2, A3, A6 flagged for researcher confirmation",
+ "environment": {
+  "python": "3.11.9",
+  "numpy": "2.2.1",
+  "scikit-learn": "1.8.0"
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "status": "COMPLETE",
+ "workbooks": [
+  {
+   "workbook": "Annotator_01_Diec.xlsx",
+   "sha256": "563f201f4e3abf1d78482cb5824a79b26ab8c50e31a233875143893503b19254",
+   "errors": [],
+   "warnings": [],
+   "sets": {
+    "pilot": {
+     "sheet": "Chấm thử",
+     "pairs_expected": 48,
+     "rows_read": 48,
+     "label_counts": {
+      "0": 16,
+      "1": 26,
+      "2": 6,
+      "U": 0,
+      "": 0
+     }
+    },
+    "main": {
+     "sheet": "Chấm chính thức",
+     "pairs_expected": 502,
+     "rows_read": 502,
+     "label_counts": {
+      "0": 163,
+      "1": 291,
+      "2": 48,
+      "U": 0,
+      "": 0
+     }
+    }
+   },
+   "annotator_id": "annotator_01",
+   "timestamp_utc": "2026-11-24T08:13:25Z",
+   "csv_files": [
+    {
+     "file": "week8/final_evaluation/labels/annotator_01_pilot.csv",
+     "sha256": "faf2da32f99817224f9989b8bb561be5fdb3f3f31597e6ab06d4392f15d2ea8a"
+    },
+    {
+     "file": "week8/final_evaluation/labels/annotator_01.csv",
+     "sha256": "fe2e331e535c6b1aae74d56ed91a7494b11d4b1e58759e03053caebadc52a662"
+    }
+   ],
+   "validation": {
+    "pilot": {
+     "status": "COMPLETE",
+     "errors": []
+    },
+    "main": {
+     "status": "COMPLETE",
+     "errors": []
+    }
+   }
+  },
+  {
+   "workbook": "Annotator_02_Hoa.xlsx",
+   "sha256": "e9d1ebbb67807f5947b4b70a9809bae8f9886c9d66b9bee87de50df324d42b4c",
+   "errors": [],
+   "warnings": [],
+   "sets": {
+    "pilot": {
+     "sheet": "Chấm thử",
+     "pairs_expected": 48,
+     "rows_read": 48,
+     "label_counts": {
+      "0": 15,
+      "1": 28,
+      "2": 5,
+      "U": 0,
+      "": 0
+     }
+    },
+    "main": {
+     "sheet": "Chấm chính thức",
+     "pairs_expected": 502,
+     "rows_read": 502,
+     "label_counts": {
+      "0": 69,
+      "1": 77,
+      "2": 356,
+      "U": 0,
+      "": 0
+     }
+    }
+   },
+   "annotator_id": "annotator_02",
+   "timestamp_utc": "2026-11-24T08:13:25Z",
+   "csv_files": [
+    {
+     "file": "week8/final_evaluation/labels/annotator_02_pilot.csv",
+     "sha256": "ddd8e728c5fee882307f52653b4f59d633c9f758439bc2fb91664957b2ab7096"
+    },
+    {
+     "file": "week8/final_evaluation/labels/annotator_02.csv",
+     "sha256": "016ae4ca2049787832e9f2a457df5b6cfc82f795c4288e076bb37842ae6c9b89"
+    }
+   ],
+   "validation": {
+    "pilot": {
+     "status": "COMPLETE",
+     "errors": []
+    },
+    "main": {
+     "status": "COMPLETE",
+     "errors": []
+    }
+   }
+  }
+ ],
+ "next_step": "Review this report. Only after you confirm the CSVs, run week7/src/evaluate_recommendations_v2.py yourself; this script never starts the evaluator and never compares the two annotators."
+}

@@ -1,0 +1,416 @@
+{
+ "generated_utc": "2026-11-17T04:48:03+00:00",
+ "inputs": {
+  "articles_csv": {
+   "path": "dataset_sources/hm-dataset/articles.csv",
+   "sha256": "25f21882053517f7684ea43f524225a9481a7bb9aab9cf0abfc7fe8c4576a72b"
+  },
+  "catalog_manifest": {
+   "path": "../fashion-store-main/data/hm_catalog.json",
+   "sha256": "9ea36aa08997b0982f46ab5ec84a3dc94fc7277a84ee9d8784fc89513a8ba4ce"
+  }
+ },
+ "articles_csv": {
+  "rows": 105542,
+  "unique_article_id": 105542,
+  "article_id_all_10_digit_str": true
+ },
+ "catalog": {
+  "entries": 500,
+  "unique_articleId": 500,
+  "articleId_in_articles_csv": 500,
+  "image_check": {
+   "ok": 500
+  },
+  "public_copy_identical": 500,
+  "valid_articles": 500,
+  "selection_mechanism": "fashion-store-main/scripts/prepare_hm_catalog.py: first rows of articles.csv (file order) per product_group that pass keyword/image-border filters, quota 178/110/70/80/22/40; CLIP not used (packshotScore null for 500/500). NOT a random sample.",
+  "missing_like_values": {
+   "product_type_no": 0,
+   "product_type_name": 0,
+   "product_group_name": 0,
+   "graphical_appearance_no": 0,
+   "graphical_appearance_name": 0,
+   "colour_group_code": 0,
+   "colour_group_name": 0,
+   "perceived_colour_value_id": 0,
+   "perceived_colour_value_name": 1,
+   "perceived_colour_master_id": 1,
+   "perceived_colour_master_name": 2,
+   "department_no": 0,
+   "index_code": 0,
+   "index_group_no": 0,
+   "index_group_name": 0,
+   "section_no": 0,
+   "garment_group_no": 0,
+   "garment_group_name": 0,
+   "detail_desc": 11,
+   "prod_name": 0
+  },
+  "distributions_articles": {
+   "product_group_name": {
+    "Garment Upper body": 178,
+    "Garment Lower body": 110,
+    "Shoes": 80,
+    "Garment Full body": 70,
+    "Accessories": 40,
+    "Bags": 22
+   },
+   "product_type_name": {
+    "Dress": 66,
+    "Trousers": 63,
+    "Hoodie": 32,
+    "T-shirt": 31,
+    "Top": 28,
+    "Ballerinas": 28,
+    "Shorts": 27,
+    "Sweater": 22,
+    "Sneakers": 22,
+    "Skirt": 20,
+    "Jacket": 18,
+    "Shirt": 14,
+    "Boots": 12,
+    "Gloves": 12,
+    "Cardigan": 11,
+    "Vest top": 10,
+    "Hat/beanie": 8,
+    "Weekend/Gym bag": 8,
+    "Belt": 7,
+    "Sunglasses": 7,
+    "Other shoe": 7,
+    "Slippers": 7,
+    "Blazer": 6,
+    "Backpack": 5,
+    "Cross-body bag": 5,
+    "Cap/peaked": 3,
+    "Coat": 3,
+    "Polo shirt": 3,
+    "Bag": 2,
+    "Sandals": 2,
+    "Costumes": 2,
+    "Dungarees": 2,
+    "Flat shoe": 2,
+    "Tote bag": 2,
+    "Shoulder bag": 2,
+    "Earring": 1
+   },
+   "colour_group_name": {
+    "Black": 138,
+    "Dark Blue": 44,
+    "White": 43,
+    "Greenish Khaki": 26,
+    "Grey": 23,
+    "Dark Grey": 21,
+    "Blue": 20,
+    "Beige": 19,
+    "Yellowish Brown": 15,
+    "Light Blue": 15,
+    "Dark Red": 12,
+    "Light Pink": 12,
+    "Red": 10,
+    "Dark Pink": 10,
+    "Light Orange": 10,
+    "Dark Green": 10,
+    "Light Beige": 9,
+    "Off White": 7,
+    "Pink": 7,
+    "Yellow": 6,
+    "Light Grey": 6,
+    "Dark Purple": 5,
+    "Dark Beige": 5,
+    "Dark Yellow": 4,
+    "Orange": 3,
+    "Dark Orange": 3,
+    "Light Turquoise": 3,
+    "Light Yellow": 3,
+    "Purple": 2,
+    "Greyish Beige": 2,
+    "Silver": 2,
+    "Other": 1,
+    "Gold": 1,
+    "Other Orange": 1,
+    "Turquoise": 1,
+    "Green": 1
+   },
+   "graphical_appearance_name": {
+    "Solid": 269,
+    "Melange": 66,
+    "Denim": 38,
+    "All over pattern": 36,
+    "Stripe": 33,
+    "Treatment": 14,
+    "Chambray": 9,
+    "Check": 7,
+    "Glittering/Metallic": 5,
+    "Other pattern": 4,
+    "Front print": 4,
+    "Other structure": 3,
+    "Application/3D": 3,
+    "Placement print": 2,
+    "Neps": 1,
+    "Embroidery": 1,
+    "Dot": 1,
+    "Transparent": 1,
+    "Contrast": 1,
+    "Jacquard": 1,
+    "Metallic": 1
+   },
+   "index_group_name": {
+    "Ladieswear": 195,
+    "Divided": 188,
+    "Menswear": 82,
+    "Sport": 28,
+    "Baby/Children": 7
+   },
+   "garment_group_name": {
+    "Jersey Basic": 130,
+    "Shoes": 80,
+    "Accessories": 62,
+    "Trousers": 47,
+    "Jersey Fancy": 44,
+    "Dresses Ladies": 30,
+    "Outdoor": 29,
+    "Shorts": 16,
+    "Trousers Denim": 15,
+    "Skirts": 15,
+    "Shirts": 14,
+    "Knitwear": 12,
+    "Dressed": 6
+   }
+  }
+ },
+ "duplicates": {
+  "byte_identical_images": [
+   [
+    "0237347045",
+    "0237347069"
+   ]
+  ],
+  "distinct_product_code": 145,
+  "product_codes_with_multiple_articles": 92,
+  "largest_product_code_groups": [
+   [
+    "0237347",
+    24
+   ],
+   [
+    "0349301",
+    19
+   ],
+   [
+    "0300024",
+    14
+   ],
+   [
+    "0316441",
+    14
+   ],
+   [
+    "0401044",
+    12
+   ],
+   [
+    "0212629",
+    10
+   ],
+   [
+    "0294008",
+    10
+   ],
+   [
+    "0356289",
+    10
+   ],
+   [
+    "0220094",
+    9
+   ],
+   [
+    "0249136",
+    9
+   ]
+  ],
+  "rows_duplicating_product_code_and_colour": 108,
+  "detail_desc_constant_within_product_code": 145,
+  "product_codes_spanning_two_product_groups": [
+   "0294008"
+  ],
+  "same_prod_name_across_different_product_code": [],
+  "decision": "unit = product_code; one representative per code (smallest sha256('42:rep:'+article_id)); other articles of the code are dropped from both query and candidate sets"
+ },
+ "universe": {
+  "products": 145,
+  "per_product_group": {
+   "Garment Upper body": 39,
+   "Garment Lower body": 30,
+   "Shoes": 28,
+   "Garment Full body": 18,
+   "Accessories": 15,
+   "Bags": 15
+  },
+  "per_product_type": {
+   "Trousers": 16,
+   "Dress": 16,
+   "Sneakers": 10,
+   "Shorts": 10,
+   "Boots": 8,
+   "T-shirt": 8,
+   "Top": 6,
+   "Jacket": 6,
+   "Sweater": 5,
+   "Cross-body bag": 5,
+   "Skirt": 4,
+   "Other shoe": 4,
+   "Weekend/Gym bag": 4,
+   "Vest top": 3,
+   "Belt": 3,
+   "Hat/beanie": 3,
+   "Cardigan": 3,
+   "Gloves": 3,
+   "Backpack": 3,
+   "Hoodie": 2,
+   "Shirt": 2,
+   "Cap/peaked": 2,
+   "Sunglasses": 2,
+   "Blazer": 2,
+   "Sandals": 2,
+   "Ballerinas": 2,
+   "Tote bag": 2,
+   "Earring": 1,
+   "Bag": 1,
+   "Costumes": 1,
+   "Coat": 1,
+   "Polo shirt": 1,
+   "Slippers": 1,
+   "Dungarees": 1,
+   "Flat shoe": 1,
+   "Shoulder bag": 1
+  },
+  "per_colour_group": {
+   "Black": 60,
+   "Dark Blue": 11,
+   "White": 10,
+   "Yellowish Brown": 8,
+   "Greenish Khaki": 6,
+   "Dark Grey": 5,
+   "Beige": 5,
+   "Grey": 4,
+   "Light Blue": 4,
+   "Dark Green": 4,
+   "Blue": 4,
+   "Off White": 3,
+   "Yellow": 2,
+   "Light Grey": 2,
+   "Light Orange": 2,
+   "Red": 2,
+   "Dark Red": 2,
+   "Light Yellow": 2,
+   "Light Pink": 2,
+   "Gold": 1,
+   "Pink": 1,
+   "Turquoise": 1,
+   "Greyish Beige": 1,
+   "Dark Pink": 1,
+   "Silver": 1,
+   "Dark Yellow": 1
+  },
+  "representative_rule_revision": "v0 'lowest article_id' rejected before freezing: it selected Black for 84/145 products (58%) vs 138/500 articles (28%) because first variants are usually black. Decided from metadata only; no ranking or label existed.",
+  "per_index_group": {
+   "Divided": 57,
+   "Ladieswear": 46,
+   "Menswear": 31,
+   "Sport": 10,
+   "Baby/Children": 1
+  },
+  "missing_like_values_in_metadata_fields": {
+   "product_type_no": 0,
+   "product_group_name": 0,
+   "garment_group_no": 0,
+   "colour_group_code": 0,
+   "perceived_colour_master_id": 0,
+   "perceived_colour_value_id": 0,
+   "graphical_appearance_no": 0,
+   "index_group_no": 0,
+   "detail_desc": 2
+  },
+  "candidate_pool_per_query": 144,
+  "byte_identical_images_within_universe": 0
+ },
+ "queries": {
+  "n": 50,
+  "allocation": {
+   "Garment Upper body": 10,
+   "Garment Lower body": 9,
+   "Accessories": 7,
+   "Shoes": 9,
+   "Garment Full body": 8,
+   "Bags": 7
+  },
+  "stratum_sizes": {
+   "Garment Upper body": 39,
+   "Garment Lower body": 30,
+   "Accessories": 15,
+   "Shoes": 28,
+   "Garment Full body": 18,
+   "Bags": 15
+  },
+  "per_product_type": {
+   "Dress": 7,
+   "Shorts": 5,
+   "Trousers": 4,
+   "Sneakers": 4,
+   "Belt": 3,
+   "Cross-body bag": 3,
+   "T-shirt": 3,
+   "Cap/peaked": 2,
+   "Backpack": 2,
+   "Top": 2,
+   "Boots": 2,
+   "Other shoe": 2,
+   "Sunglasses": 1,
+   "Gloves": 1,
+   "Weekend/Gym bag": 1,
+   "Tote bag": 1,
+   "Dungarees": 1,
+   "Vest top": 1,
+   "Cardigan": 1,
+   "Blazer": 1,
+   "Jacket": 1,
+   "Polo shirt": 1,
+   "Ballerinas": 1
+  },
+  "per_colour_group": {
+   "Black": 20,
+   "White": 4,
+   "Yellowish Brown": 3,
+   "Dark Grey": 3,
+   "Off White": 3,
+   "Light Blue": 2,
+   "Blue": 2,
+   "Greenish Khaki": 2,
+   "Dark Blue": 2,
+   "Grey": 2,
+   "Gold": 1,
+   "Light Yellow": 1,
+   "Beige": 1,
+   "Light Grey": 1,
+   "Dark Green": 1,
+   "Light Orange": 1,
+   "Red": 1
+  },
+  "pilot": [
+   "0156610010",
+   "0218354045",
+   "0301656029",
+   "0305304010",
+   "0447795001"
+  ],
+  "max_annotation_pairs": 600
+ },
+ "feasibility": {
+  "enough_products": true,
+  "enough_queries": true,
+  "smallest_stratum_candidates_same_group": 14,
+  "status": "FEASIBLE_WITH_LIMITATIONS"
+ }
+}

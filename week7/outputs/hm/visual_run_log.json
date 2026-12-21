@@ -1,0 +1,51 @@
+{
+ "started_utc": "2026-11-17T05:18:09+00:00",
+ "finished_utc": "2026-11-17T05:18:20+00:00",
+ "protocol_manifest_frozen_utc": "2026-11-17T04:50:49+00:00",
+ "protocol_manifest_verified": true,
+ "device": "cpu",
+ "torch_threads": 4,
+ "deterministic_algorithms": true,
+ "seed": 42,
+ "batch_size": 1,
+ "versions": {
+  "python": "3.11.9",
+  "torch": "2.14.1",
+  "numpy": "2.2.1",
+  "pillow": "12.2.0",
+  "torchvision": "0.29.1",
+  "platform": "macOS-26.7.2-arm64-arm-64bit"
+ },
+ "counts": {
+  "images_input": 145,
+  "images_valid": 145,
+  "images_excluded": 0,
+  "embeddings": 145,
+  "queries_in_manifest": 50,
+  "queries_run": 50,
+  "queries_with_full_top5": 50,
+  "queries_skipped": 0,
+  "top5_rows": 250,
+  "example_images": 12
+ },
+ "cache": {
+  "status": "recomputed",
+  "key": "9827845c81568f056c57ae3bd139cc69f5daf6e4161e7d36c5f9d672145f1e9d"
+ },
+ "timing_s": {
+  "embedding_extraction": 8.79,
+  "load_validate_total": 9.83,
+  "ranking": 0.0071,
+  "wall_total": 11.01
+ },
+ "not_used": [
+  "popularity",
+  "metadata",
+  "relevance labels",
+  "fine-tuning"
+ ],
+ "outputs_sha256": {
+  "visual_top5.csv": "f5ed930de191e199b37c0b51ce283c48aed407880e59d07433e0ae7966383b73",
+  "visual_top5.json": "8c75cae1bdf197cfadc6c28de03385caadda8528ae0ef96d1cbbdeecbee237be"
+ }
+}

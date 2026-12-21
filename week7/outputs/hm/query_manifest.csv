@@ -1,0 +1,51 @@
+query_no,article_id,product_code,product_group_name,product_type_name,colour_group_name,image_relpath,image_sha256,stratum_size,stratum_queries,inclusion_prob
+1,0179950002,0179950,Accessories,Belt,Yellowish Brown,dataset_sources/hm-dataset/images/017/0179950002.jpg,cc3b20cce702dfb3da8e5dc1197ef818c4f4099d05c4c6d6bc05cb8a2d7729d1,15,7,0.466667
+2,0183815013,0183815,Accessories,Belt,Black,dataset_sources/hm-dataset/images/018/0183815013.jpg,5654c7aa93f25ca8f3eabee4990be99916fb0830c2d70a8cfbfa3dafb64d80fe,15,7,0.466667
+3,0204892029,0204892,Accessories,Cap/peaked,Dark Grey,dataset_sources/hm-dataset/images/020/0204892029.jpg,c67632ce0dd407ae2b58a146c6b972768482fc1f14b6f681ec73397a98f04167,15,7,0.466667
+4,0215303001,0215303,Accessories,Sunglasses,Yellowish Brown,dataset_sources/hm-dataset/images/021/0215303001.jpg,7b6107d265ecfd50c1a8914485502666122d5153f7688dbaf8a8a88eb9bad5be,15,7,0.466667
+5,0224606031,0224606,Accessories,Belt,Gold,dataset_sources/hm-dataset/images/022/0224606031.jpg,0b22ef961e44904702d4f8cefe00756079c514ec62720d78b1c79bed26cd8a09,15,7,0.466667
+6,0233091020,0233091,Accessories,Gloves,Black,dataset_sources/hm-dataset/images/023/0233091020.jpg,7ff6db06cc2ea1b1eb9980745f12529a2ba41b8e6c2ed25e568a665cc493c2f3,15,7,0.466667
+7,0234187001,0234187,Accessories,Cap/peaked,Black,dataset_sources/hm-dataset/images/023/0234187001.jpg,cc2bba3ec9f8efeb9df80d3c40de423f49125ac9aecba8698187a66e88267fd9,15,7,0.466667
+8,0650534002,0650534,Bags,Weekend/Gym bag,Yellowish Brown,dataset_sources/hm-dataset/images/065/0650534002.jpg,90bc71cbddb9004ebf967574de4c7f898ce615f1affd759ab40147aaa229cb2a,15,7,0.466667
+9,0682238013,0682238,Bags,Backpack,Black,dataset_sources/hm-dataset/images/068/0682238013.jpg,96389f87ac8a2a271f490e59ff8c059d7719bbf9c3d487c1efebd0775333db51,15,7,0.466667
+10,0765308002,0765308,Bags,Tote bag,Black,dataset_sources/hm-dataset/images/076/0765308002.jpg,d52985ae139b5caded4ab1fe321395f519fb95274bf0c071205fd7ed3e5cd553,15,7,0.466667
+11,0822568001,0822568,Bags,Cross-body bag,Black,dataset_sources/hm-dataset/images/082/0822568001.jpg,ba425bfe3c379142a79424a030d53673ba35d8c1e35e46ff76fef702380516c8,15,7,0.466667
+12,0845906001,0845906,Bags,Cross-body bag,Black,dataset_sources/hm-dataset/images/084/0845906001.jpg,54600e814c1b341e5dcd5e66601a9fb94262715b92291602b19bd79b738ea220,15,7,0.466667
+13,0851124001,0851124,Bags,Backpack,Black,dataset_sources/hm-dataset/images/085/0851124001.jpg,70de5bec9cada000008ce18386809d67131114867bc50b3e32b64370884c7fdd,15,7,0.466667
+14,0887912002,0887912,Bags,Cross-body bag,Black,dataset_sources/hm-dataset/images/088/0887912002.jpg,8565a667e30faaa6bb6a491d99f219977fec780ff6cf2531192ef1c9036e700b,15,7,0.466667
+15,0192460006,0192460,Garment Full body,Dress,Dark Grey,dataset_sources/hm-dataset/images/019/0192460006.jpg,ebd3f7529864712369ed7baed1667596120499a5c8cb454efd4be417dd65bd53,18,8,0.444444
+16,0202017055,0202017,Garment Full body,Dress,White,dataset_sources/hm-dataset/images/020/0202017055.jpg,8733339a355e8d5b925d7a0212aee1f433bde2d4afef3647f506fdd85062ffd2,18,8,0.444444
+17,0212629051,0212629,Garment Full body,Dress,White,dataset_sources/hm-dataset/images/021/0212629051.jpg,64a8d58982ae64fa4184498d6eb216ed33dcc210912652eb1abbf32cb6a42024,18,8,0.444444
+18,0220094016,0220094,Garment Full body,Dress,Off White,dataset_sources/hm-dataset/images/022/0220094016.jpg,2379d0ab779bb289149ce3ac64bb9accba860ec1d839586155b7d171de96b8d3,18,8,0.444444
+19,0316553030,0316553,Garment Full body,Dress,Light Yellow,dataset_sources/hm-dataset/images/031/0316553030.jpg,ff97e5326531a744eba65d6106739dfbd7e25f1465ef837e58f674f9d2139fce,18,8,0.444444
+20,0331093001,0331093,Garment Full body,Dress,Black,dataset_sources/hm-dataset/images/033/0331093001.jpg,9e519c414e88d037fe4d396866cc6077562ecb06e4ebf0b77fe2a95d859241e7,18,8,0.444444
+21,0406987003,0406987,Garment Full body,Dress,Light Blue,dataset_sources/hm-dataset/images/040/0406987003.jpg,c729364f7df1040dd762449adfae2a04144660d99bfd526b65f06e22fa0e521c,18,8,0.444444
+22,0426019008,0426019,Garment Full body,Dungarees,Blue,dataset_sources/hm-dataset/images/042/0426019008.jpg,a1687e27ef388cc231891bbb6e74d5e7d603771c4044c23f39e9409db13a547b,18,8,0.444444
+23,0219075023,0219075,Garment Lower body,Trousers,Greenish Khaki,dataset_sources/hm-dataset/images/021/0219075023.jpg,daff712d554b613c8fa0ca83425806388ff9c60b4e0aa100220fa8905abea10b,30,9,0.3
+24,0242354009,0242354,Garment Lower body,Shorts,Dark Blue,dataset_sources/hm-dataset/images/024/0242354009.jpg,69bf0e25bea7d184be6bda92709ac99c55a5724c2b4caea7ab2c6d98280953a2,30,9,0.3
+25,0275362021,0275362,Garment Lower body,Shorts,Beige,dataset_sources/hm-dataset/images/027/0275362021.jpg,4fefd6ebea2c5e8daa94b7c40b92181a3d0bfcdd014ac83892107c7bc200bb05,30,9,0.3
+26,0294076018,0294076,Garment Lower body,Trousers,Blue,dataset_sources/hm-dataset/images/029/0294076018.jpg,4369ef93aa8476ce76585fc73e6393bb5f112b18bd7110b23950d287a6191d08,30,9,0.3
+27,0301364029,0301364,Garment Lower body,Shorts,Greenish Khaki,dataset_sources/hm-dataset/images/030/0301364029.jpg,3dfb47b89d229265832a6380b5bc962d3b41b55c679269c2fa8bc86d423b5681,30,9,0.3
+28,0309864013,0309864,Garment Lower body,Trousers,Light Grey,dataset_sources/hm-dataset/images/030/0309864013.jpg,5ca7603e658e6a1a1154c44173f41545deaa73539af8071470fe0de41a3c619c,30,9,0.3
+29,0336881001,0336881,Garment Lower body,Trousers,Black,dataset_sources/hm-dataset/images/033/0336881001.jpg,c8202515bd03793bed42636a8159070fcb416d3207156597c5bc09648a3d1cf0,30,9,0.3
+30,0365058001,0365058,Garment Lower body,Shorts,Light Blue,dataset_sources/hm-dataset/images/036/0365058001.jpg,03acf75ddebcf39ac8a9d0db6bd956ef0f42ac95ddc685fdfd7cd71f62bcab53,30,9,0.3
+31,0368300014,0368300,Garment Lower body,Shorts,Dark Green,dataset_sources/hm-dataset/images/036/0368300014.jpg,ebeee4135e1f910a4ea416275b9e201c33b486ec12b41a2ea70944edaa5edfca,30,9,0.3
+32,0108775051,0108775,Garment Upper body,Vest top,Off White,dataset_sources/hm-dataset/images/010/0108775051.jpg,1b50fb74c15fc680cb0d709ba840c1b089fe79352bc8b834076775238c3086c5,39,10,0.25641
+33,0203027045,0203027,Garment Upper body,T-shirt,Off White,dataset_sources/hm-dataset/images/020/0203027045.jpg,dd5d7a8f093f8017efa382f180c92f1e345cecd0753e6c8cccc7462a152d07fd,39,10,0.25641
+34,0215337003,0215337,Garment Upper body,T-shirt,Black,dataset_sources/hm-dataset/images/021/0215337003.jpg,55c1e24fefe17b543ea2447de3221c54c38f3d6d0f277f77886cd514f13a268f,39,10,0.25641
+35,0216081011,0216081,Garment Upper body,Cardigan,Dark Grey,dataset_sources/hm-dataset/images/021/0216081011.jpg,124c2bf42db2b1ba08e7613c3ada681143cd900c34d36773a9a1b74ffc9f2317,39,10,0.25641
+36,0241590001,0241590,Garment Upper body,Blazer,Black,dataset_sources/hm-dataset/images/024/0241590001.jpg,0529bc75e4d528617d686a433f1a33f1c74fd4e35da6a521633240e8a5d3b987,39,10,0.25641
+37,0257667055,0257667,Garment Upper body,T-shirt,Light Orange,dataset_sources/hm-dataset/images/025/0257667055.jpg,1a5dad76f24e2235e5426ce1d0955c5672ff26a082435b870fe41a255296570f,39,10,0.25641
+38,0269342025,0269342,Garment Upper body,Top,Grey,dataset_sources/hm-dataset/images/026/0269342025.jpg,bcdaba9c8f263248d52414ff1e7958f8b8a8c4ecc72b1750a32cf76f90999287,39,10,0.25641
+39,0290675006,0290675,Garment Upper body,Jacket,Black,dataset_sources/hm-dataset/images/029/0290675006.jpg,b034f33186f1d123ea572c8d403ffb4e126ffacc8993cd899eb3868732d8e438,39,10,0.25641
+40,0316085002,0316085,Garment Upper body,Polo shirt,Grey,dataset_sources/hm-dataset/images/031/0316085002.jpg,9f8292a2f2cd10fa2beaca43d0d0b1aedc93f15aaa4785fde0bcb159094483c2,39,10,0.25641
+41,0316441024,0316441,Garment Upper body,Top,Black,dataset_sources/hm-dataset/images/031/0316441024.jpg,4600c230bdf81d59b414c81dfefccaa2aba79346aa1fdacdb87675ad3b6914ca,39,10,0.25641
+42,0258650001,0258650,Shoes,Boots,Black,dataset_sources/hm-dataset/images/025/0258650001.jpg,7fdbf2b20fa0b1f925894810ebced43f3338e599dab0f6d89d9689bd8be21532,28,9,0.321429
+43,0264713001,0264713,Shoes,Other shoe,Dark Blue,dataset_sources/hm-dataset/images/026/0264713001.jpg,e6d88ce069b682c1a47d9b323260523f8dae507f312fdad3c4ce526c69dfc229,28,9,0.321429
+44,0349301022,0349301,Shoes,Ballerinas,Red,dataset_sources/hm-dataset/images/034/0349301022.jpg,5ba3bb55af82fc44f713fa000cda13f96abb25a986ee9a237c226dfbf2c1aff4,28,9,0.321429
+45,0365592009,0365592,Shoes,Sneakers,White,dataset_sources/hm-dataset/images/036/0365592009.jpg,11a0ca1f87d78813992d7cf27296862d8d9699030300185dc1fbd5676224e8f8,28,9,0.321429
+46,0401729001,0401729,Shoes,Boots,Black,dataset_sources/hm-dataset/images/040/0401729001.jpg,5917b39e67c92ed87fdb83b6e7b5b27e3c26b9498c508c8ab009dbd3984defb8,28,9,0.321429
+47,0411499001,0411499,Shoes,Other shoe,Black,dataset_sources/hm-dataset/images/041/0411499001.jpg,ad9f772e83fab08e22642509ef9db9bea79500ad6425e5aec3de66606dd9f48b,28,9,0.321429
+48,0453831003,0453831,Shoes,Sneakers,White,dataset_sources/hm-dataset/images/045/0453831003.jpg,f47975ccfe9cd22b44f68fe35c12423543b6b3714bdb6313ed60212789d76ff3,28,9,0.321429
+49,0460363017,0460363,Shoes,Sneakers,Black,dataset_sources/hm-dataset/images/046/0460363017.jpg,0ce0a1ccf3da4e963531c8ed51bab2b76b8584098df9a37c87a17ff155fd3066,28,9,0.321429
+50,0471566003,0471566,Shoes,Sneakers,Black,dataset_sources/hm-dataset/images/047/0471566003.jpg,4086a80ac3593182ea06d160f213767765d72cf68c46fcd46aa94d491bc13568,28,9,0.321429

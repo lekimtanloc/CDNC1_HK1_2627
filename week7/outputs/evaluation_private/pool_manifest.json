@@ -1,0 +1,13 @@
+{
+ "pool": "union(Top-5 visual, Top-5 metadata) deduplicated + 2 anchors (first 2 of pool-minus-union by sha256('42:anchor:q:c'))",
+ "protocol_manifest_frozen_utc": "2026-11-17T04:50:49+00:00",
+ "annotation_key_sha256": "b2c36425bc095ac988e3656d934a9d6f09555c474b066aa91c2ca905cbc11147",
+ "public_tasks_sha256": "c80b66c95ce014731d719515da7659acaf965eb758d24ffab3d96b9b1bd800fe",
+ "inputs_sha256": {
+  "query_manifest.csv": "b9b17d9e7e2390d990e41e63c1b8098603f8f2ce72c7ea0bbf2a1aac21c36add",
+  "pilot_manifest.csv": "431e3641f5874824af212b108350a92959dd72333c37c63949f0ef9453d5ac09",
+  "product_universe.csv": "838d2b211391a1551bb6912b2e515b896b43abb990309466d887f3ef948cd2fe",
+  "visual_top5.csv": "f5ed930de191e199b37c0b51ce283c48aed407880e59d07433e0ae7966383b73",
+  "metadata_top5.csv": "9a34a6e1022fcdc9b0c0218f44097449fb5b4ac2476adc5cf62508b72d878ac6"
+ }
+}

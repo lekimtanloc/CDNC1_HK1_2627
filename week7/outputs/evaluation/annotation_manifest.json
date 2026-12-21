@@ -1,0 +1,53 @@
+{
+ "experiment_id": "W7-HM-SIMILAR-PRODUCTS-v1",
+ "generated_utc": "2026-11-17T07:29:11+00:00",
+ "state": "AWAITING_HUMAN_LABELS",
+ "labels_present": false,
+ "sets": {
+  "main": {
+   "queries": 50,
+   "pairs": 502,
+   "max_pairs_per_query": 12,
+   "min_pairs_per_query": 8
+  },
+  "pilot": {
+   "queries": 5,
+   "pairs": 48,
+   "note": "training only; never merged into results"
+  }
+ },
+ "rules": {
+  "pair_unit": "(query article_id, candidate article_id); product identity = product_code",
+  "max_pairs_per_query": 12,
+  "max_pairs_total": 600,
+  "pair_id": "'P' + sha256('42:pair:<set>:<query>:<candidate>')[:10]",
+  "image_names": "img_ + sha256('42:img:<article_id>')[:12]; derived copies, longest side <= 900 px",
+  "order": "random.Random(42 + annotator_index).shuffle over sorted pair_ids, per set; annotator_01..03"
+ },
+ "label_values": [
+  "0",
+  "1",
+  "2",
+  "U (cannot identify -> missing, never 0)"
+ ],
+ "required_csv_columns": [
+  "pair_id",
+  "set",
+  "annotator_id",
+  "label",
+  "uncertain",
+  "note",
+  "timestamp_utc"
+ ],
+ "hashes": {
+  "annotation_tasks.csv": "c80b66c95ce014731d719515da7659acaf965eb758d24ffab3d96b9b1bd800fe",
+  "annotation_template.csv": "6961c7df4b3c90a9a6a2b5781615a1beb885aed47d7e0bbd320931a5ac246e22",
+  "annotation_template_pilot.csv": "6af5d1dbe88238b93fd768894aae33fc29dad4c61dc5452e0bd47df9e23015ff",
+  "annotation_interface.html": "010205b9cab49371fc9051ef9ea41d625a32b9707887437a80819dca90aa7c8d",
+  "annotation_guide.md": "08f19be714610e2cb39995502dbe9c3061694eb6334281ac60e232fa3272be59"
+ },
+ "images": {
+  "count": 140,
+  "dir": "images/"
+ }
+}

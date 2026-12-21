@@ -1,0 +1,84 @@
+{
+ "evaluator_version": "evaluator-v2",
+ "supersedes": "evaluator-v1",
+ "experiment_id": "W7-HM-SIMILAR-PRODUCTS-v1",
+ "frozen_utc": "2026-11-17T07:29:33+00:00",
+ "state": "FROZEN_BEFORE_LABELS",
+ "labels_read_or_created": false,
+ "rule": "evaluate refuses to run if any listed file differs; any change requires a new evaluator version and a logged reason",
+ "files": {
+  "week7/src/evaluate_recommendations_v2.py": {
+   "sha256": "bd17100acabc17d1ce679f1d2e125aa9d20fd853fc1324d446824b2a31efcbcc",
+   "bytes": 23566
+  },
+  "week7/src/evaluate_recommendations.py": {
+   "sha256": "7a99be55897a56c6c512de435f982484a7d579c023a7b6ea64dcc3cfce291313",
+   "bytes": 28232
+  },
+  "week7/outputs/evaluation/evaluator_manifest.json": {
+   "sha256": "9fa966566c12a151b90b3ac18975cfdde39618657d50b7391c23f2efc4cc2dc3",
+   "bytes": 2434
+  },
+  "week7/src/validate_annotations.py": {
+   "sha256": "b5bfbd32e9498beccbc1673e2efb0b2dc8ce8dd6d18918359b31b696974a8c6f",
+   "bytes": 6400
+  },
+  "week7/tests/test_evaluation_v2.py": {
+   "sha256": "791fdaa65ebebb84cc835fff8349834e76e1ce08a6630cfe1f2ba2392872a501",
+   "bytes": 30132
+  },
+  "week7/outputs/methodology/evaluator_spec_v2.md": {
+   "sha256": "ee15472aca3627ccab2f0bcefe53373d97450858f2ceb7f15b2296f1ace680be",
+   "bytes": 5608
+  },
+  "week7/outputs/methodology/methodology_amendment_v1.md": {
+   "sha256": "74bcc66caee1a40bed2c31dacc4e469c1c6e330aa58e3420e87d45739515f078",
+   "bytes": 14722
+  },
+  "week7/config/evaluation.json": {
+   "sha256": "3d123fc3b139fe243370b051198fabef18ac8298d7c2d0968dbc0225e724667c",
+   "bytes": 6209
+  },
+  "week7/config/experiment.json": {
+   "sha256": "76518e9d23871795cc136197d03022fddf5a2d1da67694939faaf0cb737d95f2",
+   "bytes": 6313
+  },
+  "week7/scripts/protocol_lib.py": {
+   "sha256": "9d1ea9b54d7e656a6c912c622e62cec68cae13fe52465caa99bddce4c68d84ad",
+   "bytes": 5337
+  },
+  "week7/scripts/mutation_check_evaluator_v2.py": {
+   "sha256": "f53b9dc6ae9c45db5e17cfd428728e4c346b1349b7b3c68a5502a40c14c05e30",
+   "bytes": 2770
+  }
+ },
+ "tests": {
+  "file": "week7/tests/test_evaluation_v2.py",
+  "title": "v2 evaluator (amendment A1/A2/A3/A6)",
+  "summary_line": "74 passed in 1.36s",
+  "passed": 74
+ },
+ "mutation_check": {
+  "mutations": {
+   "A1_single_numeric_used_as_ground_truth": "CAUGHT",
+   "A2_third_label_overrides_single_numeric": "CAUGHT",
+   "A2_adjudicator_may_pick_foreign_label": "CAUGHT",
+   "A3_RQ1_accepts_one_judged_anchor": "CAUGHT",
+   "A6_RQ2_tolerates_one_missing_position": "CAUGHT",
+   "A6_RQ1_also_requires_metadata_complete": "CAUGHT",
+   "numeric_tolerance_removed": "CAUGHT",
+   "mean_label_uses_single_numeric": "CAUGHT"
+  },
+  "all_caught": true,
+  "evaluator_restored_identical": true
+ },
+ "bootstrap": {
+  "B": 10000,
+  "seed": 42
+ },
+ "environment": {
+  "python": "3.11.9",
+  "numpy": "2.2.1",
+  "scikit-learn": "1.8.0"
+ }
+}
