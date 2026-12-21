@@ -1,0 +1,368 @@
+{
+ "candidate_level": {
+  "visual": {
+   "candidates": 250,
+   "same_type": 112,
+   "same_group_other_type": 87,
+   "other_group": 51,
+   "same_type_other_colour": 79,
+   "same_type_other_pattern": 58,
+   "same_type_same_colour": 33
+  },
+  "metadata": {
+   "candidates": 250,
+   "same_type": 178,
+   "same_group_other_type": 58,
+   "other_group": 14,
+   "same_type_other_colour": 116,
+   "same_type_other_pattern": 67,
+   "same_type_same_colour": 62
+  }
+ },
+ "visual_cross_group_flows": {
+  "Garment Full body -> Garment Upper body": 12,
+  "Garment Upper body -> Garment Full body": 8,
+  "Accessories -> Shoes": 7,
+  "Accessories -> Bags": 7,
+  "Garment Full body -> Garment Lower body": 7,
+  "Accessories -> Garment Lower body": 4,
+  "Bags -> Accessories": 2,
+  "Accessories -> Garment Full body": 1,
+  "Bags -> Shoes": 1,
+  "Garment Lower body -> Garment Full body": 1,
+  "Shoes -> Accessories": 1
+ },
+ "queries_visual_category_mismatch_ge_0_4": [
+  {
+   "query_id": "0179950002",
+   "group": "Accessories",
+   "type": "Belt",
+   "colour": "Yellowish Brown",
+   "visual_category_mismatch": 0.6,
+   "visual_candidate_groups": [
+    "Accessories",
+    "Accessories",
+    "Shoes",
+    "Shoes",
+    "Shoes"
+   ],
+   "visual_candidate_types": [
+    "Belt",
+    "Belt",
+    "Slippers",
+    "Sandals",
+    "Ballerinas"
+   ]
+  },
+  {
+   "query_id": "0183815013",
+   "group": "Accessories",
+   "type": "Belt",
+   "colour": "Black",
+   "visual_category_mismatch": 0.4,
+   "visual_candidate_groups": [
+    "Accessories",
+    "Accessories",
+    "Bags",
+    "Bags",
+    "Accessories"
+   ],
+   "visual_candidate_types": [
+    "Belt",
+    "Belt",
+    "Cross-body bag",
+    "Cross-body bag",
+    "Gloves"
+   ]
+  },
+  {
+   "query_id": "0204892029",
+   "group": "Accessories",
+   "type": "Cap/peaked",
+   "colour": "Dark Grey",
+   "visual_category_mismatch": 0.6,
+   "visual_candidate_groups": [
+    "Accessories",
+    "Accessories",
+    "Bags",
+    "Garment Lower body",
+    "Garment Lower body"
+   ],
+   "visual_candidate_types": [
+    "Hat/beanie",
+    "Cap/peaked",
+    "Backpack",
+    "Skirt",
+    "Skirt"
+   ]
+  },
+  {
+   "query_id": "0215303001",
+   "group": "Accessories",
+   "type": "Sunglasses",
+   "colour": "Yellowish Brown",
+   "visual_category_mismatch": 0.4,
+   "visual_candidate_groups": [
+    "Accessories",
+    "Accessories",
+    "Bags",
+    "Shoes",
+    "Accessories"
+   ],
+   "visual_candidate_types": [
+    "Sunglasses",
+    "Belt",
+    "Cross-body bag",
+    "Other shoe",
+    "Belt"
+   ]
+  },
+  {
+   "query_id": "0224606031",
+   "group": "Accessories",
+   "type": "Belt",
+   "colour": "Gold",
+   "visual_category_mismatch": 0.6,
+   "visual_candidate_groups": [
+    "Accessories",
+    "Accessories",
+    "Shoes",
+    "Shoes",
+    "Shoes"
+   ],
+   "visual_candidate_types": [
+    "Belt",
+    "Belt",
+    "Slippers",
+    "Sneakers",
+    "Ballerinas"
+   ]
+  },
+  {
+   "query_id": "0233091020",
+   "group": "Accessories",
+   "type": "Gloves",
+   "colour": "Black",
+   "visual_category_mismatch": 0.6,
+   "visual_candidate_groups": [
+    "Accessories",
+    "Accessories",
+    "Garment Lower body",
+    "Garment Lower body",
+    "Garment Full body"
+   ],
+   "visual_candidate_types": [
+    "Gloves",
+    "Gloves",
+    "Skirt",
+    "Skirt",
+    "Dress"
+   ]
+  },
+  {
+   "query_id": "0234187001",
+   "group": "Accessories",
+   "type": "Cap/peaked",
+   "colour": "Black",
+   "visual_category_mismatch": 0.6,
+   "visual_candidate_groups": [
+    "Accessories",
+    "Accessories",
+    "Bags",
+    "Bags",
+    "Bags"
+   ],
+   "visual_candidate_types": [
+    "Hat/beanie",
+    "Cap/peaked",
+    "Cross-body bag",
+    "Weekend/Gym bag",
+    "Shoulder bag"
+   ]
+  },
+  {
+   "query_id": "0192460006",
+   "group": "Garment Full body",
+   "type": "Dress",
+   "colour": "Dark Grey",
+   "visual_category_mismatch": 1.0,
+   "visual_candidate_groups": [
+    "Garment Upper body",
+    "Garment Upper body",
+    "Garment Upper body",
+    "Garment Upper body",
+    "Garment Upper body"
+   ],
+   "visual_candidate_types": [
+    "Cardigan",
+    "Cardigan",
+    "Coat",
+    "Top",
+    "Jacket"
+   ]
+  },
+  {
+   "query_id": "0202017055",
+   "group": "Garment Full body",
+   "type": "Dress",
+   "colour": "White",
+   "visual_category_mismatch": 0.6,
+   "visual_candidate_groups": [
+    "Garment Full body",
+    "Garment Upper body",
+    "Garment Upper body",
+    "Garment Full body",
+    "Garment Upper body"
+   ],
+   "visual_candidate_types": [
+    "Dress",
+    "T-shirt",
+    "Vest top",
+    "Dress",
+    "Vest top"
+   ]
+  },
+  {
+   "query_id": "0316553030",
+   "group": "Garment Full body",
+   "type": "Dress",
+   "colour": "Light Yellow",
+   "visual_category_mismatch": 0.4,
+   "visual_candidate_groups": [
+    "Garment Full body",
+    "Garment Full body",
+    "Garment Full body",
+    "Garment Upper body",
+    "Garment Upper body"
+   ],
+   "visual_candidate_types": [
+    "Dress",
+    "Dress",
+    "Dress",
+    "Vest top",
+    "Cardigan"
+   ]
+  },
+  {
+   "query_id": "0426019008",
+   "group": "Garment Full body",
+   "type": "Dungarees",
+   "colour": "Blue",
+   "visual_category_mismatch": 1.0,
+   "visual_candidate_groups": [
+    "Garment Lower body",
+    "Garment Lower body",
+    "Garment Lower body",
+    "Garment Lower body",
+    "Garment Lower body"
+   ],
+   "visual_candidate_types": [
+    "Trousers",
+    "Trousers",
+    "Trousers",
+    "Trousers",
+    "Trousers"
+   ]
+  },
+  {
+   "query_id": "0108775051",
+   "group": "Garment Upper body",
+   "type": "Vest top",
+   "colour": "Off White",
+   "visual_category_mismatch": 0.6,
+   "visual_candidate_groups": [
+    "Garment Upper body",
+    "Garment Full body",
+    "Garment Full body",
+    "Garment Upper body",
+    "Garment Full body"
+   ],
+   "visual_candidate_types": [
+    "Vest top",
+    "Dress",
+    "Dress",
+    "Vest top",
+    "Dress"
+   ]
+  },
+  {
+   "query_id": "0215337003",
+   "group": "Garment Upper body",
+   "type": "T-shirt",
+   "colour": "Black",
+   "visual_category_mismatch": 0.4,
+   "visual_candidate_groups": [
+    "Garment Upper body",
+    "Garment Full body",
+    "Garment Full body",
+    "Garment Upper body",
+    "Garment Upper body"
+   ],
+   "visual_candidate_types": [
+    "T-shirt",
+    "Costumes",
+    "Dress",
+    "Top",
+    "T-shirt"
+   ]
+  }
+ ],
+ "queries_with_disjoint_top5": [
+  {
+   "query_id": "0192460006",
+   "group": "Garment Full body",
+   "type": "Dress",
+   "overlap": 0,
+   "visual_type_match": 0.0,
+   "metadata_type_match": 1.0
+  },
+  {
+   "query_id": "0316553030",
+   "group": "Garment Full body",
+   "type": "Dress",
+   "overlap": 0,
+   "visual_type_match": 0.6,
+   "metadata_type_match": 1.0
+  },
+  {
+   "query_id": "0309864013",
+   "group": "Garment Lower body",
+   "type": "Trousers",
+   "overlap": 0,
+   "visual_type_match": 1.0,
+   "metadata_type_match": 1.0
+  },
+  {
+   "query_id": "0216081011",
+   "group": "Garment Upper body",
+   "type": "Cardigan",
+   "overlap": 0,
+   "visual_type_match": 0.0,
+   "metadata_type_match": 0.4
+  },
+  {
+   "query_id": "0269342025",
+   "group": "Garment Upper body",
+   "type": "Top",
+   "overlap": 0,
+   "visual_type_match": 0.0,
+   "metadata_type_match": 0.8
+  },
+  {
+   "query_id": "0316085002",
+   "group": "Garment Upper body",
+   "type": "Polo shirt",
+   "overlap": 0,
+   "visual_type_match": 0.0,
+   "metadata_type_match": 0.0
+  },
+  {
+   "query_id": "0365592009",
+   "group": "Shoes",
+   "type": "Sneakers",
+   "overlap": 0,
+   "visual_type_match": 0.4,
+   "metadata_type_match": 1.0
+  }
+ ]
+}

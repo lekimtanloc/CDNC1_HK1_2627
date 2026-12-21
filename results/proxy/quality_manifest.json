@@ -1,0 +1,82 @@
+{
+ "generated_utc": "2026-11-17T09:56:04+00:00",
+ "status": "AUTOMATED_PROXY_ONLY",
+ "not_ground_truth": true,
+ "human_labels_used": false,
+ "ai_judgments_used": false,
+ "resnet_rerun": false,
+ "rankings_modified": false,
+ "inputs": {
+  "protocol_files_verified": 10,
+  "visual_top5_sha256": "f5ed930de191e199b37c0b51ce283c48aed407880e59d07433e0ae7966383b73",
+  "metadata_top5_sha256": "9a34a6e1022fcdc9b0c0218f44097449fb5b4ac2476adc5cf62508b72d878ac6",
+  "product_universe.csv": "838d2b211391a1551bb6912b2e515b896b43abb990309466d887f3ef948cd2fe",
+  "query_manifest.csv": "b9b17d9e7e2390d990e41e63c1b8098603f8f2ce72c7ea0bbf2a1aac21c36add",
+  "articles.csv": "25f21882053517f7684ea43f524225a9481a7bb9aab9cf0abfc7fe8c4576a72b",
+  "method_comparison.csv": "b6f6271f62cb6b02ca44a77ee5c7acb30d2230644fe8e7e2b76874b9cab7de5c"
+ },
+ "script": {
+  "path": "week7/src/automated_quality.py",
+  "sha256": "6a198ad37de762129abf4156d39c5f1853217cc89711edbde362deef05a31f39"
+ },
+ "bootstrap": {
+  "B": 10000,
+  "seed": 42,
+  "stratified_by": "product_group_name",
+  "implementation": "evaluate_recommendations.stratified_bootstrap (frozen v1, unchanged)",
+  "evaluator_v1_sha256": "7a99be55897a56c6c512de435f982484a7d579c023a7b6ea64dcc3cfce291313"
+ },
+ "metrics": {
+  "ProductTypeMatch@5": {
+   "attribute": "product_type_no",
+   "metadata_baseline_weight": 0.3,
+   "note": "used by metadata ranking"
+  },
+  "ProductGroupMatch@5": {
+   "attribute": "product_group_name",
+   "metadata_baseline_weight": 0.1,
+   "note": "used by metadata ranking"
+  },
+  "GarmentGroupMatch@5": {
+   "attribute": "garment_group_no",
+   "metadata_baseline_weight": 0.1,
+   "note": "used by metadata ranking"
+  },
+  "ColourMatch@5": {
+   "attribute": "colour_group_code",
+   "metadata_baseline_weight": 0.15,
+   "note": "used by metadata ranking"
+  },
+  "PerceivedColourMasterMatch@5": {
+   "attribute": "perceived_colour_master_id",
+   "metadata_baseline_weight": 0.05,
+   "note": "used by metadata ranking (secondary colour proxy)"
+  },
+  "GraphicalAppearanceMatch@5": {
+   "attribute": "graphical_appearance_no",
+   "metadata_baseline_weight": 0.1,
+   "note": "used by metadata ranking"
+  },
+  "DepartmentMatch@5": {
+   "attribute": "department_no",
+   "metadata_baseline_weight": 0.0,
+   "note": "NOT used by metadata ranking (organisational field)"
+  },
+  "SectionMatch@5": {
+   "attribute": "section_no",
+   "metadata_baseline_weight": 0.0,
+   "note": "NOT used by metadata ranking (organisational field)"
+  }
+ },
+ "outputs_sha256": {
+  "quality_metrics_per_query.csv": "6fcb3da3ccfe29e320aaf95c001e3ff01121c584c98d0f4607f80ef1e33348c9",
+  "quality_comparison.csv": "c5e8f96a67c3f897709c1005691a861d8f5e3046741263fd08e8b05d6b225ad9",
+  "quality_by_category.csv": "277fc344c560af7c2e479a7692a990ccd90645c463ebbff0e96b488adb4b4274",
+  "quality_details.json": "f3a29064823a22effb5d85b72c542f512cdf17c6829e88b69a1103b8cf45dfb9",
+  "ai_judgment_status.json": "c59b8c0aa0acd853bf78147530f50246c815144accfe5294133bb9eecc314cb4"
+ },
+ "environment": {
+  "python": "3.11.9",
+  "numpy": "2.2.1"
+ }
+}

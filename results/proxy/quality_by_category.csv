@@ -1,0 +1,67 @@
+product_group,n_queries,metric,visual_mean,metadata_mean,random_expected_mean,ceiling_mean,diff_visual_minus_metadata
+Garment Upper body,10,ProductTypeMatch@5,0.300000,0.620000,0.028472,0.700000,-0.320000
+Garment Upper body,10,ProductGroupMatch@5,0.840000,0.940000,0.263889,1.000000,-0.100000
+Garment Upper body,10,GarmentGroupMatch@5,0.440000,0.720000,0.127778,0.880000,-0.280000
+Garment Upper body,10,ColourMatch@5,0.260000,0.420000,0.174306,0.700000,-0.160000
+Garment Upper body,10,PerceivedColourMasterMatch@5,0.320000,0.420000,0.202083,0.920000,-0.100000
+Garment Upper body,10,GraphicalAppearanceMatch@5,0.340000,0.520000,0.277778,0.900000,-0.180000
+Garment Upper body,10,DepartmentMatch@5,0.160000,0.360000,0.056250,0.660000,-0.200000
+Garment Upper body,10,SectionMatch@5,0.240000,0.420000,0.070833,0.900000,-0.180000
+Garment Upper body,10,CategoryMismatch@5,0.160000,0.060000,0.736111,0.000000,0.100000
+Garment Upper body,10,UniqueProducts@5,1.000000,1.000000,1.000000,,0.000000
+Garment Upper body,10,AttributeDiversity@5,0.550000,0.408333,0.669976,,0.141667
+Garment Lower body,9,ProductTypeMatch@5,0.866667,1.000000,0.081019,1.000000,-0.133333
+Garment Lower body,9,ProductGroupMatch@5,0.977778,1.000000,0.201389,1.000000,-0.022222
+Garment Lower body,9,GarmentGroupMatch@5,0.400000,0.577778,0.053241,0.866667,-0.177778
+Garment Lower body,9,ColourMatch@5,0.200000,0.133333,0.071759,0.755556,0.066667
+Garment Lower body,9,PerceivedColourMasterMatch@5,0.266667,0.222222,0.110340,0.866667,0.044444
+Garment Lower body,9,GraphicalAppearanceMatch@5,0.466667,0.755556,0.418210,1.000000,-0.288889
+Garment Lower body,9,DepartmentMatch@5,0.066667,0.088889,0.005401,0.155556,-0.022222
+Garment Lower body,9,SectionMatch@5,0.088889,0.088889,0.019290,0.444444,0.000000
+Garment Lower body,9,CategoryMismatch@5,0.022222,0.000000,0.798611,0.000000,0.022222
+Garment Lower body,9,UniqueProducts@5,1.000000,1.000000,1.000000,,0.000000
+Garment Lower body,9,AttributeDiversity@5,0.361111,0.361111,0.670473,,0.000000
+Shoes,9,ProductTypeMatch@5,0.422222,0.800000,0.043981,0.822222,-0.377778
+Shoes,9,ProductGroupMatch@5,0.977778,1.000000,0.187500,1.000000,-0.022222
+Shoes,9,GarmentGroupMatch@5,0.977778,1.000000,0.187500,1.000000,-0.022222
+Shoes,9,ColourMatch@5,0.400000,0.533333,0.250000,0.911111,-0.133333
+Shoes,9,PerceivedColourMasterMatch@5,0.400000,0.533333,0.262346,0.955556,-0.133333
+Shoes,9,GraphicalAppearanceMatch@5,0.800000,0.866667,0.543210,1.000000,-0.066667
+Shoes,9,DepartmentMatch@5,0.244444,0.511111,0.040123,0.711111,-0.266667
+Shoes,9,SectionMatch@5,0.355556,0.711111,0.087191,1.000000,-0.355556
+Shoes,9,CategoryMismatch@5,0.022222,0.000000,0.812500,0.000000,0.022222
+Shoes,9,UniqueProducts@5,1.000000,1.000000,1.000000,,0.000000
+Shoes,9,AttributeDiversity@5,0.333333,0.231481,0.671727,,0.101852
+Garment Full body,8,ProductTypeMatch@5,0.525000,0.875000,0.091146,0.875000,-0.350000
+Garment Full body,8,ProductGroupMatch@5,0.525000,0.900000,0.118056,1.000000,-0.375000
+Garment Full body,8,GarmentGroupMatch@5,0.525000,0.650000,0.111979,0.875000,-0.125000
+Garment Full body,8,ColourMatch@5,0.200000,0.350000,0.078125,0.700000,-0.150000
+Garment Full body,8,PerceivedColourMasterMatch@5,0.375000,0.500000,0.125000,0.950000,-0.125000
+Garment Full body,8,GraphicalAppearanceMatch@5,0.575000,0.650000,0.259549,1.000000,-0.075000
+Garment Full body,8,DepartmentMatch@5,0.225000,0.275000,0.049479,0.625000,-0.050000
+Garment Full body,8,SectionMatch@5,0.300000,0.275000,0.061632,0.825000,0.025000
+Garment Full body,8,CategoryMismatch@5,0.475000,0.100000,0.881944,0.000000,0.375000
+Garment Full body,8,UniqueProducts@5,1.000000,1.000000,1.000000,,0.000000
+Garment Full body,8,AttributeDiversity@5,0.479167,0.281250,0.669956,,0.197917
+Accessories,7,ProductTypeMatch@5,0.314286,0.314286,0.010913,0.314286,0.000000
+Accessories,7,ProductGroupMatch@5,0.457143,0.828571,0.097222,1.000000,-0.371429
+Accessories,7,GarmentGroupMatch@5,0.657143,0.971429,0.201389,1.000000,-0.314286
+Accessories,7,ColourMatch@5,0.314286,0.514286,0.193452,0.828571,-0.200000
+Accessories,7,PerceivedColourMasterMatch@5,0.314286,0.542857,0.200397,0.885714,-0.228571
+Accessories,7,GraphicalAppearanceMatch@5,0.314286,0.457143,0.274802,0.685714,-0.142857
+Accessories,7,DepartmentMatch@5,0.228571,0.228571,0.008929,0.257143,0.000000
+Accessories,7,SectionMatch@5,0.285714,0.371429,0.057540,0.914286,-0.085714
+Accessories,7,CategoryMismatch@5,0.542857,0.171429,0.902778,0.000000,0.371429
+Accessories,7,UniqueProducts@5,1.000000,1.000000,1.000000,,0.000000
+Accessories,7,AttributeDiversity@5,0.583333,0.511905,0.669808,,0.071429
+Bags,7,ProductTypeMatch@5,0.200000,0.571429,0.019841,0.571429,-0.371429
+Bags,7,ProductGroupMatch@5,0.914286,0.971429,0.097222,1.000000,-0.057143
+Bags,7,GarmentGroupMatch@5,0.971429,1.000000,0.201389,1.000000,-0.028571
+Bags,7,ColourMatch@5,0.657143,0.914286,0.358135,1.000000,-0.257143
+Bags,7,PerceivedColourMasterMatch@5,0.657143,0.914286,0.358135,1.000000,-0.257143
+Bags,7,GraphicalAppearanceMatch@5,0.800000,0.771429,0.518849,0.885714,0.028571
+Bags,7,DepartmentMatch@5,0.485714,0.571429,0.038690,0.885714,-0.085714
+Bags,7,SectionMatch@5,0.485714,0.571429,0.096230,1.000000,-0.085714
+Bags,7,CategoryMismatch@5,0.085714,0.028571,0.902778,0.000000,0.057143
+Bags,7,UniqueProducts@5,1.000000,1.000000,1.000000,,0.000000
+Bags,7,AttributeDiversity@5,0.309524,0.214286,0.671939,,0.095238

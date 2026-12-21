@@ -1,0 +1,13 @@
+label_setting,metric,n_queries,resnet50,metadata,diff,ci95_low,ci95_high,ci_excludes_0
+Gộp hai annotator (quy tắc v2),P5,36,0.9389,0.9889,-0.05,-0.0889,-0.0111,True
+Gộp hai annotator (quy tắc v2),MeanRel5,36,1.0722,1.1611,-0.0889,-0.15,-0.0278,True
+Gộp hai annotator (quy tắc v2),NDCG5,36,0.8724,0.9314,-0.059,-0.1177,-0.0038,True
+Gộp hai annotator (quy tắc v2),Hit5,36,0.4722,0.5278,-0.0556,-0.1667,0.0556,False
+Chỉ Annotator_01,P5,50,0.828,0.88,-0.052,-0.108,0.012,False
+Chỉ Annotator_01,MeanRel5,50,0.964,1.04,-0.076,-0.148,0.008,False
+Chỉ Annotator_01,NDCG5,50,0.8708,0.9068,-0.036,-0.0945,0.0282,False
+Chỉ Annotator_01,Hit5,50,0.5,0.52,-0.02,-0.14,0.1,False
+Chỉ Annotator_02,P5,50,0.96,0.98,-0.02,-0.06,0.016,False
+Chỉ Annotator_02,MeanRel5,50,1.812,1.844,-0.032,-0.12,0.044,False
+Chỉ Annotator_02,NDCG5,50,0.9305,0.9382,-0.0078,-0.0491,0.0269,False
+Chỉ Annotator_02,Hit5,50,1.0,1.0,0.0,0.0,0.0,False

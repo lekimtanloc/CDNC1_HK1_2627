@@ -1,0 +1,7 @@
+{
+  "source": "results/hybrid/hybrid_evaluation.json",
+  "sha256": "97207a27a4a86c6b0795d337738b9ca1ce1e6a0bab732ff1a2fa619d12e1f756",
+  "source_field": "pending19.pairs",
+  "operation": "Copy existing label fields only; no metric calculation. Original workbooks remain local because they embed source catalog images.",
+  "rows": 19
+}

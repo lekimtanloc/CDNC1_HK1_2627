@@ -1,0 +1,19 @@
+{
+ "images": 145,
+ "minCosineOnlineVsFrozen": 0.9999998807907104,
+ "maxAbsDiff": 5.960464477539063e-08,
+ "queries": 50,
+ "top5MismatchFrozenEmbeddings": [],
+ "maxTop5ScoreGap": 4.993133573272246e-09,
+ "top5MismatchOnlineEmbeddings": [],
+ "selfCheck": {
+  "status": "passed",
+  "probes": [
+   "0278563001",
+   "0183815013",
+   "0262277009"
+  ],
+  "minCosine": 1.0,
+  "threshold": 0.9999
+ }
+}

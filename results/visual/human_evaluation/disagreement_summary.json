@@ -1,0 +1,348 @@
+{
+ "group": {
+  "Accessories": {
+   "n": 69,
+   "agree": 15,
+   "one_step": 15,
+   "two_step": 39,
+   "a01_lower": 54,
+   "a01_higher": 0,
+   "a02_sum": 110,
+   "a01_sum": 17,
+   "agree_rate": 0.21739130434782608,
+   "a02_mean": 1.5942028985507246,
+   "a01_mean": 0.2463768115942029
+  },
+  "Bags": {
+   "n": 69,
+   "agree": 21,
+   "one_step": 42,
+   "two_step": 6,
+   "a01_lower": 48,
+   "a01_higher": 0,
+   "a02_sum": 120,
+   "a01_sum": 66,
+   "agree_rate": 0.30434782608695654,
+   "a02_mean": 1.7391304347826086,
+   "a01_mean": 0.9565217391304348
+  },
+  "Garment Full body": {
+   "n": 80,
+   "agree": 27,
+   "one_step": 50,
+   "two_step": 3,
+   "a01_lower": 52,
+   "a01_higher": 1,
+   "a02_sum": 112,
+   "a01_sum": 58,
+   "agree_rate": 0.3375,
+   "a02_mean": 1.4,
+   "a01_mean": 0.725
+  },
+  "Garment Lower body": {
+   "n": 86,
+   "agree": 22,
+   "one_step": 63,
+   "two_step": 1,
+   "a01_lower": 64,
+   "a01_higher": 0,
+   "a02_sum": 143,
+   "a01_sum": 78,
+   "agree_rate": 0.2558139534883721,
+   "a02_mean": 1.6627906976744187,
+   "a01_mean": 0.9069767441860465
+  },
+  "Garment Upper body": {
+   "n": 106,
+   "agree": 35,
+   "one_step": 67,
+   "two_step": 4,
+   "a01_lower": 69,
+   "a01_higher": 2,
+   "a02_sum": 155,
+   "a01_sum": 84,
+   "agree_rate": 0.330188679245283,
+   "a02_mean": 1.4622641509433962,
+   "a01_mean": 0.7924528301886793
+  },
+  "Shoes": {
+   "n": 92,
+   "agree": 28,
+   "one_step": 61,
+   "two_step": 3,
+   "a01_lower": 63,
+   "a01_higher": 1,
+   "a02_sum": 149,
+   "a01_sum": 84,
+   "agree_rate": 0.30434782608695654,
+   "a02_mean": 1.6195652173913044,
+   "a01_mean": 0.9130434782608695
+  }
+ },
+ "sources": {
+  "anchor": {
+   "n": 100,
+   "agree": 55,
+   "one_step": 31,
+   "two_step": 14,
+   "a01_lower": 45,
+   "a01_higher": 0,
+   "a02_sum": 67,
+   "a01_sum": 8,
+   "agree_rate": 0.55,
+   "a02_mean": 0.67,
+   "a01_mean": 0.08
+  },
+  "metadata": {
+   "n": 152,
+   "agree": 36,
+   "one_step": 95,
+   "two_step": 21,
+   "a01_lower": 113,
+   "a01_higher": 3,
+   "a02_sum": 269,
+   "a01_sum": 138,
+   "agree_rate": 0.23684210526315788,
+   "a02_mean": 1.769736842105263,
+   "a01_mean": 0.9078947368421053
+  },
+  "metadata+visual": {
+   "n": 98,
+   "agree": 30,
+   "one_step": 66,
+   "two_step": 2,
+   "a01_lower": 68,
+   "a01_higher": 0,
+   "a02_sum": 192,
+   "a01_sum": 122,
+   "agree_rate": 0.30612244897959184,
+   "a02_mean": 1.9591836734693877,
+   "a01_mean": 1.2448979591836735
+  },
+  "visual": {
+   "n": 152,
+   "agree": 27,
+   "one_step": 106,
+   "two_step": 19,
+   "a01_lower": 124,
+   "a01_higher": 1,
+   "a02_sum": 261,
+   "a01_sum": 119,
+   "agree_rate": 0.17763157894736842,
+   "a02_mean": 1.7171052631578947,
+   "a01_mean": 0.7828947368421053
+  }
+ },
+ "agreement_by_group": {
+  "Accessories": {
+   "n_pairs": 69,
+   "queries": 7,
+   "confusion_rows_a1_cols_a2": [
+    [
+     12,
+     4,
+     39
+    ],
+    [
+     0,
+     0,
+     11
+    ],
+    [
+     0,
+     0,
+     3
+    ]
+   ],
+   "raw_agreement": 0.21739130434782608,
+   "kappa_linear": {
+    "kappa": 0.06307490144546635,
+    "ci_low": 0.014036734594362858,
+    "ci_high": 0.15647921760391215,
+    "replicates_dropped": 0
+   },
+   "kappa_quadratic": {
+    "kappa": 0.07466081091679078,
+    "ci_low": 0.01905280348394156,
+    "ci_high": 0.18572257690075478,
+    "replicates_dropped": 0
+   },
+   "low_reliability": true
+  },
+  "Bags": {
+   "n_pairs": 69,
+   "queries": 7,
+   "confusion_rows_a1_cols_a2": [
+    [
+     8,
+     2,
+     6
+    ],
+    [
+     0,
+     0,
+     40
+    ],
+    [
+     0,
+     0,
+     13
+    ]
+   ],
+   "raw_agreement": 0.30434782608695654,
+   "kappa_linear": {
+    "kappa": 0.22920976417045913,
+    "ci_low": 0.1467436108821103,
+    "ci_high": 0.3221411123309124,
+    "replicates_dropped": 0
+   },
+   "kappa_quadratic": {
+    "kappa": 0.34285714285714286,
+    "ci_low": 0.23417897964873147,
+    "ci_high": 0.47425232213943,
+    "replicates_dropped": 0
+   },
+   "low_reliability": true
+  },
+  "Garment Full body": {
+   "n_pairs": 80,
+   "queries": 8,
+   "confusion_rows_a1_cols_a2": [
+    [
+     9,
+     16,
+     3
+    ],
+    [
+     1,
+     12,
+     33
+    ],
+    [
+     0,
+     0,
+     6
+    ]
+   ],
+   "raw_agreement": 0.3375,
+   "kappa_linear": {
+    "kappa": 0.22971114167812923,
+    "ci_low": 0.17528735632183912,
+    "ci_high": 0.2941437444543036,
+    "replicates_dropped": 0
+   },
+   "kappa_quadratic": {
+    "kappa": 0.4015444015444015,
+    "ci_low": 0.33606393442622945,
+    "ci_high": 0.4826989619377162,
+    "replicates_dropped": 0
+   },
+   "low_reliability": true
+  },
+  "Garment Lower body": {
+   "n_pairs": 86,
+   "queries": 9,
+   "confusion_rows_a1_cols_a2": [
+    [
+     8,
+     6,
+     1
+    ],
+    [
+     0,
+     7,
+     57
+    ],
+    [
+     0,
+     0,
+     7
+    ]
+   ],
+   "raw_agreement": 0.2558139534883721,
+   "kappa_linear": {
+    "kappa": 0.20370370370370372,
+    "ci_low": 0.10312224367364879,
+    "ci_high": 0.3044067388441969,
+    "replicates_dropped": 0
+   },
+   "kappa_quadratic": {
+    "kappa": 0.3655582470821407,
+    "ci_low": 0.27264364042027983,
+    "ci_high": 0.4667905248490478,
+    "replicates_dropped": 0
+   },
+   "low_reliability": true
+  },
+  "Garment Upper body": {
+   "n_pairs": 106,
+   "queries": 10,
+   "confusion_rows_a1_cols_a2": [
+    [
+     16,
+     10,
+     4
+    ],
+    [
+     2,
+     11,
+     55
+    ],
+    [
+     0,
+     0,
+     8
+    ]
+   ],
+   "raw_agreement": 0.330188679245283,
+   "kappa_linear": {
+    "kappa": 0.2697042072386552,
+    "ci_low": 0.16095732550089228,
+    "ci_high": 0.3726156261362844,
+    "replicates_dropped": 0
+   },
+   "kappa_quadratic": {
+    "kappa": 0.4209556403843623,
+    "ci_low": 0.31048995582200933,
+    "ci_high": 0.5223480680283065,
+    "replicates_dropped": 0
+   },
+   "low_reliability": true
+  },
+  "Shoes": {
+   "n_pairs": 92,
+   "queries": 9,
+   "confusion_rows_a1_cols_a2": [
+    [
+     13,
+     3,
+     3
+    ],
+    [
+     0,
+     5,
+     57
+    ],
+    [
+     0,
+     1,
+     10
+    ]
+   ],
+   "raw_agreement": 0.30434782608695654,
+   "kappa_linear": {
+    "kappa": 0.26285577613011246,
+    "ci_low": 0.18360877194927888,
+    "ci_high": 0.35078881810786217,
+    "replicates_dropped": 0
+   },
+   "kappa_quadratic": {
+    "kappa": 0.4060841881853555,
+    "ci_low": 0.3015873015873015,
+    "ci_high": 0.5100784613252421,
+    "replicates_dropped": 0
+   },
+   "low_reliability": true
+  }
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "locked_utc": "2026-11-24T07:22:36Z",
+ "file": "week8/evaluation_human_calibrated_complete/work/a01_main_AI_PREDICTED.csv",
+ "sha256": "b681abff8df1bebf41438a12e7386c83d1b89f113b43c80a5eeee9dd8f0de13f",
+ "note": "A01 main AI labels locked BEFORE any annotator_02 (Hoa) label was read for calibration"
+}

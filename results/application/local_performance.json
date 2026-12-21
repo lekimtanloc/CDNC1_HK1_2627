@@ -1,0 +1,71 @@
+{
+ "env": "local Apple M2, bundled backend + Model Service on localhost (no network)",
+ "rssStart": {
+  "backend": 146,
+  "model": 176
+ },
+ "methods": {
+  "metadata": {
+   "client": {
+    "n": 500,
+    "p50": 5.4,
+    "p95": 6.7,
+    "max": 50.2
+   },
+   "server": {
+    "n": 500,
+    "p50": 4,
+    "p95": 4,
+    "max": 22
+   }
+  },
+  "visual": {
+   "client": {
+    "n": 500,
+    "p50": 6.1,
+    "p95": 7.6,
+    "max": 42.6
+   },
+   "server": {
+    "n": 500,
+    "p50": 5,
+    "p95": 6,
+    "max": 34
+   }
+  },
+  "hybrid": {
+   "client": {
+    "n": 500,
+    "p50": 6.1,
+    "p95": 7.2,
+    "max": 17.9
+   },
+   "server": {
+    "n": 500,
+    "p50": 5,
+    "p95": 6,
+    "max": 15
+   }
+  }
+ },
+ "rssAfter1500": {
+  "backend": 391,
+  "model": 77
+ },
+ "rssAfterHybrid1000": {
+  "backend": 393,
+  "model": 79
+ },
+ "rssAfterHybrid2000": {
+  "backend": 393,
+  "model": 79
+ },
+ "rssAfterHybrid3000": {
+  "backend": 363,
+  "model": 72
+ },
+ "rssIdle15s": {
+  "backend": 106,
+  "model": 70
+ }
+}

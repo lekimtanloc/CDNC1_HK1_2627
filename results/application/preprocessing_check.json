@@ -1,0 +1,2619 @@
+{
+  "hash_checks": [
+    {
+      "path": "week7/outputs/hm/embeddings/emb_9827845c81568f05.npy",
+      "match": true
+    },
+    {
+      "path": "week7/outputs/hm/embeddings_manifest.json",
+      "match": true
+    },
+    {
+      "path": "week7/outputs/hm/product_universe.csv",
+      "match": true
+    },
+    {
+      "path": "week7/outputs/hm/visual_top5.csv",
+      "match": true
+    },
+    {
+      "path": "week7/outputs/hm/metadata_top5.csv",
+      "match": true
+    },
+    {
+      "path": "week7/outputs/hm/query_manifest.csv",
+      "match": true
+    },
+    {
+      "path": "week7/outputs/hm/protocol_manifest.json",
+      "match": true
+    },
+    {
+      "path": "/Volumes/LOC/CDNC1/CDNC1_HK1_2627/week9/research_alignment/evidence/hybrid_v1/hybrid_components_v1.json",
+      "match": true
+    },
+    {
+      "path": "/Volumes/LOC/CDNC1/CDNC1_HK1_2627/week9/research_alignment/evidence/hybrid_v1/hybrid_rankings_v1.json",
+      "match": true
+    },
+    {
+      "path": "/Volumes/LOC/CDNC1/CDNC1_HK1_2627/week9/research_alignment/evidence/hybrid_v1/hybrid_top5.csv",
+      "match": true
+    }
+  ],
+  "protocol_hashes": [
+    {
+      "path": "week7/config/experiment.json",
+      "match": true
+    },
+    {
+      "path": "week7/config/evaluation.json",
+      "match": true
+    },
+    {
+      "path": "week7/outputs/hm/evaluation_protocol.md",
+      "match": true
+    },
+    {
+      "path": "week7/outputs/hm/query_manifest.csv",
+      "match": true
+    },
+    {
+      "path": "week7/outputs/hm/pilot_manifest.csv",
+      "match": true
+    },
+    {
+      "path": "week7/outputs/hm/product_universe.csv",
+      "match": true
+    },
+    {
+      "path": "week7/outputs/hm/dataset_audit.json",
+      "match": true
+    },
+    {
+      "path": "week7/scripts/build_hm_protocol.py",
+      "match": true
+    },
+    {
+      "path": "week7/scripts/protocol_lib.py",
+      "match": true
+    }
+  ],
+  "embedding": {
+    "shape": [
+      145,
+      2048
+    ],
+    "max_norm_error": 1.1920928955078125e-07,
+    "sha256": "b287678392163e44a619aaf2f51a55a4478121e37099f37018f993aa02c20ebe"
+  },
+  "preprocessing": {
+    "checked": 145,
+    "mismatch": []
+  },
+  "rank_checks": {
+    "visual_w8": 145,
+    "metadata_w8": 145,
+    "hybrid_artifact": 145,
+    "alpha0": 145,
+    "alpha1": 145,
+    "metadata_full_score_mismatches": 0
+  },
+  "extreme_sensitivity": [
+    {
+      "query": "0108775051",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0204892029",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0116379047",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0278563001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0145872001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0224314016",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0150959013",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0241436001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0108775051",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0156610010",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0224314016",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0176209035",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0365592009",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0179950002",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0290675006",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0181160009",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0220365004",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0183815013",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0186372042",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0245348002",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0189626001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0224314016",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0189654047",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0204892029",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0189691075",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0354307008",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0420049003",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0189955076",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0845906001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0192460006",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0354307008",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0218354045",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0192960023",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0202017055",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0203027045",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0887912002",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0203595040",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0204892029",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0108775051",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0212042070",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0203595040",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0204892029",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0212629051",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0241436001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0420049003",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0212766041",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0224314016",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0215248002",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0426019008",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0215303001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0290675006",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0215337003",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0294076018",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0216081011",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0453831003",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0235596002",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0218354045",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0192460006",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0218829002",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0219075023",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0235596002",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0218354045",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0220094016",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0241436001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0220365004",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0301364029",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0224314016",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0238197030",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0224337008",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0437668015",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0224606031",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0290675006",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0225286014",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0365592009",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0233091020",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0108775051",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0234187001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0365058001",
+          "order_changed": true,
+          "set_changed": true
+        },
+        {
+          "component": "metadata",
+          "removed": "0108775051",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0235596002",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0290675006",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0176209035",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0237222001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": true,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0426019008",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0237347069",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0238197030",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0354307008",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0224314016",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0240670060",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0420049003",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0241436001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0294076018",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0241590001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0241602024",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0235596002",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0242354009",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0453831003",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0218354045",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0244267032",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0453831003",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0189654047",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0245348002",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0249136023",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0460363017",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0252298002",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0241436001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0254940026",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0241436001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0255396033",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0420049003",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0256151014",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0241436001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0257667055",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0258650001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0261606022",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": true,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0262277009",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0241436001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0264713001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0304576027",
+          "order_changed": true,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0224314016",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0264984001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0309864013",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0269342025",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0272591026",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0179950002",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0275362021",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0278563001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0301364029",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0218354045",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0282832012",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0420049003",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0283236018",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0235596002",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0290675006",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0294008002",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0309864013",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0294076018",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0241436001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0297796002",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0453831003",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0299733001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0356289077",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0300024013",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0460363017",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0300907006",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0235596002",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0300908010",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0365592009",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0224314016",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0301364029",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0301656029",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0420049003",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0301901001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0235596002",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0302311022",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0304576027",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0845906001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0179950002",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0305304010",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0460363017",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0306307020",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0354307008",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0307656029",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0460363017",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0307952006",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0365592009",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0356289077",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0309509009",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0365592009",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0224606031",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0309864013",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0241436001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0312878001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0224314016",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0316085002",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0420049003",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0316441024",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0212042070",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0316553030",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": true,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0204892029",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0319906001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0203595040",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0204892029",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0320880001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0301901001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0327310016",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0224606031",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0331072005",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0203595040",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0224314016",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0331093001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0241436001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0224606031",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0336881001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0241436001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0349301022",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0290675006",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0352811027",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0354307008",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0189691075",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0204892029",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0355421003",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0354307008",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0235596002",
+          "order_changed": true,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0356174004",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0241436001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0356289077",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0108775051",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0358254004",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": true,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0365058001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0365592009",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0189691075",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0366859034",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0460363017",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0368300014",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0453831003",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0108775051",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0374762001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0224314016",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0384654023",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0235596002",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0401044037",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0447795001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0401729001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0218354045",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0406987003",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0365592009",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0411499001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0224314016",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0420049003",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0282832012",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0176209035",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0424254005",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0426019008",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0460363017",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0433252004",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0224314016",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0437668015",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0189691075",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0218354045",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0438702007",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0203595040",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0204892029",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0447795001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0203595040",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0218354045",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0453741002",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0453828003",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0301901001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0204892029",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0453831003",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0368300014",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0204892029",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0458032003",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0459756003",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0203595040",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0204892029",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0460363017",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0249136023",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0461414011",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0215303001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0469039035",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0290675006",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0176209035",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0470985009",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0282832012",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0233091020",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0471566003",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0203595040",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0475791004",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0282832012",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0189654047",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0633152012",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0650534002",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0356289077",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0682238013",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0721805001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0365058001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0736631005",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0365058001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0753475025",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0365058001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0765308002",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0235596002",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0814520001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0301901001",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0822568001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0845714001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0235596002",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0845906001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0851124001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0438702007",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0887912002",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0892519001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0365058001",
+          "order_changed": false,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0304576027",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    },
+    {
+      "query": "0915887001",
+      "diagnostics": [
+        {
+          "component": "visual",
+          "removed": "0304576027",
+          "order_changed": true,
+          "set_changed": false
+        },
+        {
+          "component": "metadata",
+          "removed": "0272591026",
+          "order_changed": false,
+          "set_changed": false
+        }
+      ]
+    }
+  ],
+  "labels": {
+    "joint_queries": [
+      "0682238013",
+      "0765308002",
+      "0822568001",
+      "0845906001",
+      "0212629051",
+      "0220094016",
+      "0316553030",
+      "0331093001",
+      "0406987003",
+      "0426019008",
+      "0219075023",
+      "0242354009",
+      "0309864013",
+      "0336881001",
+      "0365058001",
+      "0368300014",
+      "0203027045",
+      "0241590001",
+      "0257667055",
+      "0269342025",
+      "0290675006",
+      "0316441024",
+      "0349301022",
+      "0365592009",
+      "0453831003",
+      "0460363017",
+      "0471566003"
+    ],
+    "n": 27,
+    "groups": {
+      "Bags": 4,
+      "Garment Full body": 6,
+      "Garment Lower body": 6,
+      "Garment Upper body": 6,
+      "Shoes": 5
+    },
+    "meanrel": {
+      "visual": 1.0296296296296295,
+      "metadata": 1.1407407407407408,
+      "hybrid": 1.1407407407407406
+    },
+    "unlabeled_hybrid": 19,
+    "merged_missing_hybrid": 17
+  },
+  "overlap_eval50": {
+    "visual": 3.06,
+    "metadata": 3.52
+  }
+}

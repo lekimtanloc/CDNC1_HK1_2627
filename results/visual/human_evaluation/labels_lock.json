@@ -1,0 +1,16 @@
+{
+ "mode": "COURSE_EVALUATION_W8_v1",
+ "locked_utc": "2026-11-24T08:13:25+00:00",
+ "files": {
+  "annotator_01": {
+   "path": "/Volumes/LOC/CDNC1/CDNC1_HK1_2627/week8/final_evaluation/labels/annotator_01.csv",
+   "sha256": "fe2e331e535c6b1aae74d56ed91a7494b11d4b1e58759e03053caebadc52a662",
+   "workbook": "Annotator_01_Diec.xlsx"
+  },
+  "annotator_02": {
+   "path": "/Volumes/LOC/CDNC1/CDNC1_HK1_2627/week8/final_evaluation/labels/annotator_02.csv",
+   "sha256": "016ae4ca2049787832e9f2a457df5b6cfc82f795c4288e076bb37842ae6c9b89",
+   "workbook": "Annotator_02_Hoa.xlsx"
+  }
+ }
+}

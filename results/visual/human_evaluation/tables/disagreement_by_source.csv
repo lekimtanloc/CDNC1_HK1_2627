@@ -1,0 +1,5 @@
+pair_source,n_pairs,exact_agreement,one_step,two_step,mean_A01,mean_A02
+anchor,100,0.55,31,14,0.08,0.67
+metadata,152,0.237,95,21,0.91,1.77
+metadata+visual,98,0.306,66,2,1.24,1.96
+visual,152,0.178,106,19,0.78,1.72
