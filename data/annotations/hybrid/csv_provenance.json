@@ -1,0 +1,27 @@
+{
+  "round_id": "hybrid_supplemental_reannotation",
+  "rows": 19,
+  "files_sha256": {
+    "supplemental_labels.csv": "888f285f770a4181c35e1d6158441eb73c9cb3672f1f7beb5caadf15cd45e731",
+    "tasks_blinded.csv": "e4c1756486366dcd037eeac27a507b418e77b300aa52293869b879425d511a88",
+    "key_private.csv": "ac27404d740bbc8e246ede4607cf42767667489ffa7871c06916366691e4910b"
+  },
+  "source_workbooks_sha256": {
+    "Annotator_01_Hybrid19 Hoa.xlsx": "9042dbc889aeef214e1bbb332eb69689f4f2777edaf53e6e54d71c45ce2f1d9b",
+    "Annotator_02_Hybrid19 Phuong.xlsx": "063736a5897555b0a994ba72102a678f494f1b57029558cfb577a8b452c184be"
+  },
+  "annotators": {
+    "annotator_01": {
+      "csv_column": "a01",
+      "round_role": "second rater of original study; supplemental round participant"
+    },
+    "annotator_02": {
+      "csv_column": "a02",
+      "round_role": "third rater of original study; supplemental round participant"
+    }
+  },
+  "ignored_derived_columns": [
+    "merged",
+    "status"
+  ]
+}
