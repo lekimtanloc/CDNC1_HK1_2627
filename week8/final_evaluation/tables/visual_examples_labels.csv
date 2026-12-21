@@ -1,0 +1,21 @@
+example,query_id,group,rank,pair_id,label_A01,label_A02
+tot,0336881001,Garment Lower body,1,Pd3c426442b,1,2
+tot,0336881001,Garment Lower body,2,P245284caa2,1,2
+tot,0336881001,Garment Lower body,3,Pe5273a6000,2,2
+tot,0336881001,Garment Lower body,4,Pce5e66b886,1,2
+tot,0336881001,Garment Lower body,5,P75adc57338,2,2
+tot,0258650001,Shoes,1,P75d3c63a65,2,2
+tot,0258650001,Shoes,2,P2659ee29cb,1,2
+tot,0258650001,Shoes,3,P10fb035bd2,2,2
+tot,0258650001,Shoes,4,P366424cae5,1,2
+tot,0258650001,Shoes,5,Pc5d0a19b84,1,2
+chua_tot,0290675006,Garment Upper body,1,P78b5b65008,0,0
+chua_tot,0290675006,Garment Upper body,2,Pe2ebe24758,0,0
+chua_tot,0290675006,Garment Upper body,3,Pe567195833,1,2
+chua_tot,0290675006,Garment Upper body,4,P3bf7182cd5,1,2
+chua_tot,0290675006,Garment Upper body,5,P926579a7fa,0,0
+chua_tot,0233091020,Accessories,1,P74332007d0,2,2
+chua_tot,0233091020,Accessories,2,P817796d83e,1,2
+chua_tot,0233091020,Accessories,3,Pdec35bcd40,0,0
+chua_tot,0233091020,Accessories,4,P64ebab6b3f,0,0
+chua_tot,0233091020,Accessories,5,P5eef21ed21,0,0

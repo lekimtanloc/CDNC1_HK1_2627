@@ -1,0 +1,5 @@
+subset,n_pairs,kappa_linear,ci95_low,ci95_high,kappa_quadratic,exact_agreement
+all_pool_pairs,502,0.216,0.167,0.268,0.32,0.295
+visual_top5_pairs,250,0.103,0.033,0.181,0.186,0.228
+metadata_top5_pairs,250,0.062,0.033,0.099,0.077,0.264
+anchor_pairs,100,0.128,0.054,0.213,0.181,0.55

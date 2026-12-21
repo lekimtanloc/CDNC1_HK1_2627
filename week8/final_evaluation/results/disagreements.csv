@@ -1,0 +1,355 @@
+pair_id,query_id,group,sources,a01,a02,diff_a02_minus_a01,aggregated_v2
+P0019f31d2f,0183815013,Accessories,anchor,0,2,2,
+P01d1357817,0219075023,Garment Lower body,metadata+visual,1,2,1,1
+P01db108f20,0411499001,Shoes,visual,1,2,1,1
+P02576aeef4,0215303001,Accessories,visual,0,2,2,
+P036269a7d8,0183815013,Accessories,visual,0,2,2,
+P04a5ba6cae,0316553030,Garment Full body,visual,0,1,1,0
+P0676fabb90,0453831003,Shoes,visual,1,2,1,1
+P0697e70e0d,0108775051,Garment Upper body,visual,0,1,1,0
+P06ae19b48b,0203027045,Garment Upper body,anchor,0,1,1,0
+P0783f3358b,0202017055,Garment Full body,visual,0,2,2,
+P09297605d3,0845906001,Bags,metadata,1,2,1,1
+P0966c2a520,0241590001,Garment Upper body,metadata+visual,1,2,1,1
+P0acc4bb490,0192460006,Garment Full body,visual,1,2,1,1
+P0d058aafc3,0301364029,Garment Lower body,metadata+visual,1,2,1,1
+P0df5f34793,0460363017,Shoes,metadata,1,2,1,1
+P0e1f2c4525,0471566003,Shoes,metadata,1,2,1,1
+P0f244cf914,0269342025,Garment Upper body,visual,1,2,1,1
+P0f5ff1c872,0294076018,Garment Lower body,metadata,1,2,1,1
+P10c54cc0a7,0349301022,Shoes,anchor,1,2,1,1
+P118878719a,0264713001,Shoes,visual,0,2,2,
+P11c8d49f46,0294076018,Garment Lower body,visual,1,2,1,1
+P13f07719a4,0219075023,Garment Lower body,visual,1,2,1,1
+P148e991610,0401729001,Shoes,visual,1,2,1,1
+P14a7c3311b,0845906001,Bags,metadata+visual,1,2,1,1
+P14b1138392,0406987003,Garment Full body,visual,1,2,1,1
+P1664f189e2,0264713001,Shoes,metadata,1,2,1,1
+P16800b44b7,0202017055,Garment Full body,visual,0,1,1,0
+P16a5eeb5ce,0215303001,Accessories,anchor,0,2,2,
+P1756d721d1,0192460006,Garment Full body,metadata,0,1,1,0
+P178b562f7a,0650534002,Bags,anchor,0,2,2,
+P18b0d2db14,0202017055,Garment Full body,visual,0,1,1,0
+P18d486a5f4,0460363017,Shoes,visual,1,2,1,1
+P198f7c86c2,0215337003,Garment Upper body,anchor,1,2,1,1
+P1a03db49ba,0183815013,Accessories,metadata+visual,1,2,1,1
+P1a5b5f8d10,0204892029,Accessories,metadata,0,2,2,
+P1b4db387d4,0224606031,Accessories,metadata,0,2,2,
+P1c6e3aebbd,0202017055,Garment Full body,metadata,1,2,1,1
+P1cbaa075e2,0257667055,Garment Upper body,anchor,0,1,1,0
+P1db56a3ca1,0220094016,Garment Full body,metadata,1,2,1,1
+P1e00180922,0108775051,Garment Upper body,visual,0,2,2,
+P1e1c3c55d7,0822568001,Bags,metadata,1,2,1,1
+P2149fe303c,0309864013,Garment Lower body,metadata,1,2,1,1
+P22740b547f,0203027045,Garment Upper body,metadata+visual,1,2,1,1
+P229405cdf4,0309864013,Garment Lower body,metadata,1,2,1,1
+P22ab61aa8f,0460363017,Shoes,visual,1,2,1,1
+P230d7004d7,0242354009,Garment Lower body,metadata+visual,1,2,1,1
+P233c4430ca,0349301022,Shoes,metadata+visual,1,2,1,1
+P239593e48a,0224606031,Accessories,metadata+visual,1,2,1,1
+P23fa4df871,0203027045,Garment Upper body,metadata+visual,1,2,1,1
+P245284caa2,0336881001,Garment Lower body,metadata+visual,1,2,1,1
+P24e6762dbe,0183815013,Accessories,visual,0,2,2,
+P2659ee29cb,0258650001,Shoes,metadata+visual,1,2,1,1
+P265b07ad93,0258650001,Shoes,anchor,0,1,1,0
+P2673ccbd03,0406987003,Garment Full body,metadata+visual,1,2,1,1
+P268655032d,0275362021,Garment Lower body,visual,1,2,1,1
+P26a5b523ff,0179950002,Accessories,metadata,0,2,2,
+P2719e0e4c0,0224606031,Accessories,visual,0,2,2,
+P277d79a83c,0460363017,Shoes,metadata,1,2,1,1
+P281555f267,0765308002,Bags,metadata+visual,1,2,1,1
+P28477162f7,0242354009,Garment Lower body,metadata+visual,1,2,1,1
+P28b6933688,0183815013,Accessories,visual,0,2,2,
+P28c194abd6,0275362021,Garment Lower body,visual,1,2,1,1
+P2960a482db,0316441024,Garment Upper body,visual,1,2,1,1
+P2a04f7205d,0822568001,Bags,metadata,1,2,1,1
+P2a2d43fe3a,0411499001,Shoes,metadata,1,2,1,1
+P2c2f66d00d,0365592009,Shoes,visual,1,2,1,1
+P2d18a1e639,0650534002,Bags,visual,1,2,1,1
+P2d9955f657,0309864013,Garment Lower body,visual,1,2,1,1
+P3165e50d83,0202017055,Garment Full body,anchor,0,1,1,0
+P31b6bf6dde,0258650001,Shoes,metadata,1,2,1,1
+P31d70c0012,0316553030,Garment Full body,metadata,1,2,1,1
+P32ca9486f8,0368300014,Garment Lower body,visual,1,2,1,1
+P345dd3ec55,0887912002,Bags,anchor,0,2,2,
+P347b66827b,0301364029,Garment Lower body,metadata+visual,1,2,1,1
+P34a1f30869,0258650001,Shoes,metadata,1,2,1,1
+P34dd88e008,0241590001,Garment Upper body,metadata+visual,1,2,1,1
+P34e5b76477,0316085002,Garment Upper body,metadata,1,2,1,1
+P350532dd03,0202017055,Garment Full body,visual,1,2,1,1
+P366424cae5,0258650001,Shoes,visual,1,2,1,1
+P374a95541a,0241590001,Garment Upper body,visual,1,2,1,1
+P37ac754fd2,0215303001,Accessories,metadata,0,2,2,
+P37efe7b725,0202017055,Garment Full body,metadata,1,2,1,1
+P3a479552ba,0365592009,Shoes,visual,1,2,1,1
+P3a75ff0e10,0264713001,Shoes,metadata,1,2,1,1
+P3a7999ce16,0411499001,Shoes,metadata+visual,1,2,1,1
+P3af9fd4734,0108775051,Garment Upper body,metadata+visual,1,2,1,1
+P3bf7182cd5,0290675006,Garment Upper body,metadata+visual,1,2,1,1
+P3d0f4e24ef,0349301022,Shoes,visual,1,2,1,1
+P3d33f848a8,0192460006,Garment Full body,anchor,1,2,1,1
+P3e93637060,0290675006,Garment Upper body,metadata,1,2,1,1
+P3f66afc828,0301364029,Garment Lower body,metadata,1,2,1,1
+P3f85348700,0202017055,Garment Full body,metadata,1,0,-1,0
+P3f990896ac,0765308002,Bags,metadata,1,2,1,1
+P40538f62ab,0401729001,Shoes,metadata+visual,1,2,1,1
+P407c9f75fe,0365592009,Shoes,metadata,1,2,1,1
+P42d72708d1,0887912002,Bags,visual,0,2,2,
+P431f4024fa,0682238013,Bags,metadata+visual,1,2,1,1
+P43558f7eb7,0234187001,Accessories,visual,0,2,2,
+P43ac524598,0453831003,Shoes,metadata+visual,1,2,1,1
+P45231faf5d,0216081011,Garment Upper body,metadata,1,0,-1,0
+P45a5f79bd4,0192460006,Garment Full body,metadata,0,1,1,0
+P4716b652f6,0401729001,Shoes,metadata+visual,1,2,1,1
+P4755456511,0294076018,Garment Lower body,visual,1,2,1,1
+P4769527e6c,0216081011,Garment Upper body,metadata,1,2,1,1
+P477ed0e1ab,0365592009,Shoes,visual,1,2,1,1
+P4808a12138,0349301022,Shoes,visual,1,2,1,1
+P4896a2aee0,0365058001,Garment Lower body,metadata,1,2,1,1
+P492e57fd4b,0309864013,Garment Lower body,metadata,1,2,1,1
+P4935d36772,0204892029,Accessories,metadata+visual,1,2,1,1
+P4958a0ebaf,0294076018,Garment Lower body,anchor,0,1,1,0
+P4978b93694,0203027045,Garment Upper body,metadata,1,2,1,1
+P4a67aa29bd,0203027045,Garment Upper body,metadata,1,2,1,1
+P4c72aa67cd,0316553030,Garment Full body,visual,1,2,1,1
+P4cfb92e4d5,0368300014,Garment Lower body,visual,1,2,1,1
+P4d9ed22015,0460363017,Shoes,visual,1,2,1,1
+P4eaaddc7a3,0401729001,Shoes,visual,1,2,1,1
+P4ec5361546,0183815013,Accessories,metadata,0,2,2,
+P50eb0e2f0d,0316085002,Garment Upper body,anchor,1,2,1,1
+P5117979663,0290675006,Garment Upper body,metadata,1,2,1,1
+P51227e69a6,0202017055,Garment Full body,metadata,1,2,1,1
+P512c13675c,0822568001,Bags,visual,1,2,1,1
+P525f8cc1c3,0212629051,Garment Full body,metadata+visual,1,2,1,1
+P52ab3e65cf,0822568001,Bags,metadata,1,2,1,1
+P52fa8ec12b,0406987003,Garment Full body,visual,0,1,1,0
+P52fb85b771,0349301022,Shoes,metadata,1,2,1,1
+P545f073b33,0316441024,Garment Upper body,metadata,1,2,1,1
+P5477a06699,0368300014,Garment Lower body,metadata,1,2,1,1
+P54cb0c3e9b,0682238013,Bags,anchor,0,2,2,
+P55053a8042,0309864013,Garment Lower body,visual,1,2,1,1
+P55276d7100,0212629051,Garment Full body,anchor,0,1,1,0
+P55bd592e93,0269342025,Garment Upper body,metadata,1,2,1,1
+P56dfb41b30,0301364029,Garment Lower body,visual,1,2,1,1
+P5776bd5988,0224606031,Accessories,metadata,0,2,2,
+P5920588c3d,0220094016,Garment Full body,anchor,0,1,1,0
+P59dc5ca05f,0257667055,Garment Upper body,metadata+visual,1,2,1,1
+P5bf3450f41,0242354009,Garment Lower body,metadata,1,2,1,1
+P5c1acbc9c5,0316553030,Garment Full body,metadata,1,2,1,1
+P5c7bf18ce9,0179950002,Accessories,metadata+visual,1,2,1,1
+P5c8dfc307d,0264713001,Shoes,metadata,1,2,1,1
+P5cf768fe93,0215337003,Garment Upper body,metadata,1,2,1,1
+P5d50b0dd0a,0406987003,Garment Full body,anchor,0,1,1,0
+P5dbae06429,0453831003,Shoes,visual,1,2,1,1
+P5f0ffeff57,0887912002,Bags,metadata,1,2,1,1
+P603ac5135d,0309864013,Garment Lower body,metadata,1,2,1,1
+P61a9a7a945,0203027045,Garment Upper body,metadata,1,2,1,1
+P61d22072d2,0887912002,Bags,metadata,1,2,1,1
+P6286de8d37,0460363017,Shoes,metadata+visual,1,2,1,1
+P64f9a0082e,0212629051,Garment Full body,metadata+visual,1,2,1,1
+P65216e8273,0212629051,Garment Full body,visual,0,1,1,0
+P6774e7b3d7,0460363017,Shoes,metadata,1,2,1,1
+P67ae60e319,0650534002,Bags,metadata+visual,1,2,1,1
+P6805d8d2db,0224606031,Accessories,anchor,0,2,2,
+P6982dfa312,0765308002,Bags,metadata+visual,1,2,1,1
+P6a1210c93b,0203027045,Garment Upper body,visual,1,2,1,1
+P6b842a8269,0108775051,Garment Upper body,visual,0,1,1,0
+P6ba0d8b51b,0233091020,Accessories,metadata,0,2,2,
+P6bdbc9f180,0316441024,Garment Upper body,metadata+visual,1,2,1,1
+P6bece33143,0851124001,Bags,visual,1,2,1,1
+P6c4014182d,0242354009,Garment Lower body,visual,1,2,1,1
+P6c83cc0b10,0301364029,Garment Lower body,anchor,0,1,1,0
+P6cc439031b,0269342025,Garment Upper body,metadata,1,2,1,1
+P6ce2ceae19,0234187001,Accessories,anchor,0,2,2,
+P6cf0c1d6b6,0406987003,Garment Full body,metadata,1,2,1,1
+P6d471e5911,0224606031,Accessories,metadata,0,2,2,
+P701ebfa19d,0316553030,Garment Full body,visual,0,1,1,0
+P71c14743bc,0682238013,Bags,visual,1,2,1,1
+P71c85e0419,0216081011,Garment Upper body,visual,1,2,1,1
+P752553c778,0309864013,Garment Lower body,metadata,1,2,1,1
+P76c8bcf8de,0845906001,Bags,metadata,1,2,1,1
+P77a7bfad7b,0851124001,Bags,metadata+visual,1,2,1,1
+P7844288cc1,0219075023,Garment Lower body,metadata+visual,1,2,1,1
+P78467f7284,0650534002,Bags,metadata+visual,1,2,1,1
+P78bad45c59,0290675006,Garment Upper body,metadata,1,2,1,1
+P7ae1fad7fd,0212629051,Garment Full body,visual,1,2,1,1
+P7b48613dd7,0765308002,Bags,visual,1,2,1,1
+P7bcda59b4c,0682238013,Bags,metadata,1,2,1,1
+P7d394778bc,0257667055,Garment Upper body,visual,1,2,1,1
+P7e885ab449,0316085002,Garment Upper body,metadata,1,2,1,1
+P7f1212e63c,0179950002,Accessories,visual,0,2,2,
+P7f961d8a27,0368300014,Garment Lower body,visual,1,2,1,1
+P7fdd95d802,0822568001,Bags,visual,1,2,1,1
+P80303ea863,0349301022,Shoes,metadata,1,2,1,1
+P80d0218fb6,0215303001,Accessories,visual,0,2,2,
+P817796d83e,0233091020,Accessories,metadata+visual,1,2,1,1
+P81e49383b8,0108775051,Garment Upper body,metadata,0,1,1,0
+P81e9aeebcc,0650534002,Bags,metadata,0,2,2,
+P838e716c3d,0765308002,Bags,visual,1,2,1,1
+P84e0abcd06,0203027045,Garment Upper body,visual,1,2,1,1
+P85dfc07ba4,0220094016,Garment Full body,visual,0,1,1,0
+P87c6bf3ce3,0216081011,Garment Upper body,visual,0,2,2,
+P88998edbbc,0406987003,Garment Full body,metadata+visual,1,2,1,1
+P88b27ee9f4,0401729001,Shoes,metadata,1,2,1,1
+P88e9e605d3,0215337003,Garment Upper body,metadata,1,2,1,1
+P8b3054ee9f,0411499001,Shoes,metadata,1,2,1,1
+P8bd2819045,0241590001,Garment Upper body,metadata,1,0,-1,0
+P8c9cc3ded8,0426019008,Garment Full body,metadata,1,2,1,1
+P8d1b06db71,0183815013,Accessories,metadata+visual,1,2,1,1
+P8dd72e1b35,0108775051,Garment Upper body,metadata+visual,1,2,1,1
+P8e1fe0c0f1,0401729001,Shoes,metadata,1,2,1,1
+P8e506a497f,0331093001,Garment Full body,metadata,1,2,1,1
+P8e5c2b7e93,0316441024,Garment Upper body,metadata,1,2,1,1
+P8ee429cfea,0316441024,Garment Upper body,visual,1,2,1,1
+P8f33dfa714,0269342025,Garment Upper body,visual,1,2,1,1
+P9100012886,0365058001,Garment Lower body,metadata,1,2,1,1
+P9115342cdc,0887912002,Bags,metadata,1,2,1,1
+P915ce8f998,0242354009,Garment Lower body,visual,1,2,1,1
+P9328995583,0275362021,Garment Lower body,visual,1,2,1,1
+P94eb2de69b,0411499001,Shoes,visual,1,2,1,1
+P9578531e2c,0183815013,Accessories,metadata,0,2,2,
+P95b8a2853e,0316085002,Garment Upper body,visual,1,2,1,1
+P9611c928ec,0309864013,Garment Lower body,anchor,0,1,1,0
+P96c1c2f5f7,0269342025,Garment Upper body,visual,1,2,1,1
+P977cd700b5,0216081011,Garment Upper body,visual,1,2,1,1
+P97d8e15fa9,0365592009,Shoes,visual,1,2,1,1
+P992f9a3794,0204892029,Accessories,visual,0,1,1,0
+P993ec970e7,0368300014,Garment Lower body,metadata,1,2,1,1
+P9a976f1b9e,0822568001,Bags,visual,1,2,1,1
+P9c75758401,0257667055,Garment Upper body,metadata,1,2,1,1
+P9d16468321,0471566003,Shoes,visual,1,2,1,1
+P9dbcdaddd8,0682238013,Bags,visual,1,2,1,1
+P9e940bd674,0316441024,Garment Upper body,anchor,0,2,2,
+P9f132cca0f,0242354009,Garment Lower body,anchor,1,2,1,1
+Pa013c42121,0257667055,Garment Upper body,metadata+visual,1,2,1,1
+Pa0d8b31f07,0215303001,Accessories,metadata,0,2,2,
+Pa2615e5b92,0233091020,Accessories,metadata,0,2,2,
+Pa29013dd88,0192460006,Garment Full body,metadata,0,2,2,
+Pa2bdaa7d63,0224606031,Accessories,metadata+visual,1,2,1,1
+Pa31f3c2aa1,0365058001,Garment Lower body,anchor,1,2,1,1
+Pa372913635,0234187001,Accessories,metadata+visual,1,2,1,1
+Pa479cf60c1,0471566003,Shoes,visual,1,2,1,1
+Pa4c421a861,0233091020,Accessories,metadata,0,2,2,
+Pa5480e5846,0365592009,Shoes,metadata,1,2,1,1
+Pa5894aeed5,0242354009,Garment Lower body,anchor,0,1,1,0
+Pa5dbef9eda,0179950002,Accessories,anchor,0,1,1,0
+Pa6a64f480d,0179950002,Accessories,visual,0,1,1,0
+Pa720f1d3f9,0471566003,Shoes,metadata,1,2,1,1
+Pa9b864b2be,0269342025,Garment Upper body,anchor,0,1,1,0
+Paa9383df61,0368300014,Garment Lower body,metadata+visual,1,2,1,1
+Pac13f65884,0316441024,Garment Upper body,metadata+visual,1,2,1,1
+Pac8d49e3f0,0294076018,Garment Lower body,metadata,1,2,1,1
+Pace082fc7c,0301364029,Garment Lower body,metadata+visual,1,2,1,1
+Pad0514730e,0234187001,Accessories,visual,0,2,2,
+Pad976c3336,0851124001,Bags,metadata,1,2,1,1
+Pae624ebc35,0192460006,Garment Full body,visual,1,2,1,1
+Paec12b7fa5,0234187001,Accessories,metadata+visual,0,2,2,
+Pafdcec94b9,0349301022,Shoes,metadata+visual,1,2,1,1
+Pb00cb84c60,0845906001,Bags,visual,1,2,1,1
+Pb0312a14e8,0316085002,Garment Upper body,visual,1,2,1,1
+Pb040ed7f22,0215303001,Accessories,metadata+visual,0,2,2,
+Pb0aa5f05ba,0331093001,Garment Full body,metadata+visual,1,2,1,1
+Pb0dc63706b,0269342025,Garment Upper body,visual,1,2,1,1
+Pb0fbfc769f,0215303001,Accessories,metadata,0,2,2,
+Pb11f77e372,0257667055,Garment Upper body,metadata,1,2,1,1
+Pb186e01d9f,0316553030,Garment Full body,metadata,1,2,1,1
+Pb2b1e9445d,0365058001,Garment Lower body,visual,1,2,1,1
+Pb3542c3cd1,0650534002,Bags,visual,1,2,1,1
+Pb3578709ef,0219075023,Garment Lower body,metadata+visual,1,2,1,1
+Pb37b4bd983,0234187001,Accessories,metadata+visual,1,2,1,1
+Pb39bfb082f,0682238013,Bags,visual,1,2,1,1
+Pb420440650,0275362021,Garment Lower body,metadata,1,2,1,1
+Pb4354bbdad,0851124001,Bags,metadata+visual,1,2,1,1
+Pb588a8d6d4,0257667055,Garment Upper body,anchor,0,2,2,
+Pb764f2affd,0316441024,Garment Upper body,visual,1,2,1,1
+Pb8be77a5d4,0331093001,Garment Full body,visual,1,2,1,1
+Pb9dc9e4466,0220094016,Garment Full body,metadata+visual,1,2,1,1
+Pba8fd7e637,0401729001,Shoes,anchor,0,1,1,0
+Pbad24a5106,0845906001,Bags,visual,1,2,1,1
+Pbb67bcbf07,0316085002,Garment Upper body,visual,1,2,1,1
+Pbc377dce6a,0212629051,Garment Full body,metadata,1,2,1,1
+Pbd6d4d657f,0401729001,Shoes,metadata+visual,1,2,1,1
+Pbd9ce1c994,0368300014,Garment Lower body,metadata,1,2,1,1
+Pbdf39c8fb6,0309864013,Garment Lower body,anchor,0,1,1,0
+Pc164a5fad7,0224606031,Accessories,visual,0,2,2,
+Pc1f6b2e85b,0275362021,Garment Lower body,metadata,1,2,1,1
+Pc28f9f6aa0,0887912002,Bags,visual,1,2,1,1
+Pc2ca5cdb30,0219075023,Garment Lower body,anchor,0,2,2,
+Pc38a8a70e9,0845906001,Bags,visual,1,2,1,1
+Pc43735e8e9,0650534002,Bags,metadata,1,2,1,1
+Pc599673877,0264713001,Shoes,visual,2,1,-1,1
+Pc5a1a357f6,0257667055,Garment Upper body,visual,1,2,1,1
+Pc5a8ee0e01,0241590001,Garment Upper body,anchor,0,1,1,0
+Pc5afe7aabc,0192460006,Garment Full body,metadata,0,2,2,
+Pc5d0a19b84,0258650001,Shoes,visual,1,2,1,1
+Pc5f411814c,0179950002,Accessories,metadata,0,2,2,
+Pc605ed99a0,0179950002,Accessories,metadata+visual,1,2,1,1
+Pc644fc56a2,0368300014,Garment Lower body,metadata+visual,1,2,1,1
+Pc65c535446,0309864013,Garment Lower body,visual,1,2,1,1
+Pc78caa9851,0212629051,Garment Full body,metadata,1,2,1,1
+Pc79bb7b1f9,0365058001,Garment Lower body,metadata+visual,1,2,1,1
+Pc7c9979489,0183815013,Accessories,anchor,0,2,2,
+Pc7e49c58c2,0316085002,Garment Upper body,visual,1,2,1,1
+Pc80c3ff120,0215303001,Accessories,visual,0,2,2,
+Pc8b6cc2242,0460363017,Shoes,metadata+visual,1,2,1,1
+Pc8d80ccb6a,0294076018,Garment Lower body,metadata,1,2,1,1
+Pcad854c6f6,0453831003,Shoes,visual,1,2,1,1
+Pcc8306e865,0215337003,Garment Upper body,visual,1,2,1,1
+Pccae7e274b,0406987003,Garment Full body,metadata+visual,1,2,1,1
+Pcde8da95a0,0349301022,Shoes,visual,1,2,1,1
+Pce5e66b886,0336881001,Garment Lower body,metadata+visual,1,2,1,1
+Pcf77784843,0682238013,Bags,metadata+visual,1,2,1,1
+Pd1acafadd2,0216081011,Garment Upper body,visual,1,2,1,1
+Pd2a0e0410b,0275362021,Garment Lower body,anchor,0,1,1,0
+Pd3380086b3,0264713001,Shoes,visual,0,2,2,
+Pd366eb090c,0275362021,Garment Lower body,metadata+visual,1,2,1,1
+Pd3c426442b,0336881001,Garment Lower body,metadata+visual,1,2,1,1
+Pd48a768785,0426019008,Garment Full body,metadata+visual,1,2,1,1
+Pd4bc845196,0301364029,Garment Lower body,anchor,1,2,1,1
+Pd4cb9dd130,0316553030,Garment Full body,visual,1,2,1,1
+Pd58671f213,0234187001,Accessories,metadata,0,2,2,
+Pd59a5772b4,0349301022,Shoes,metadata,1,2,1,1
+Pd63cdba462,0204892029,Accessories,anchor,0,2,2,
+Pd74d5623b4,0220094016,Garment Full body,metadata+visual,1,2,1,1
+Pd7deffefb7,0203027045,Garment Upper body,anchor,0,1,1,0
+Pd7f4cd9213,0765308002,Bags,anchor,0,2,2,
+Pdbcbfd5f78,0275362021,Garment Lower body,metadata,1,2,1,1
+Pde44f55ba5,0453831003,Shoes,anchor,0,1,1,0
+Pde86f02a33,0851124001,Bags,visual,1,2,1,1
+Pdf498d75c8,0365592009,Shoes,visual,1,2,1,1
+Pe1179608cc,0336881001,Garment Lower body,metadata,1,2,1,1
+Pe205b506e9,0460363017,Shoes,anchor,0,2,2,
+Pe2af7f5d61,0309864013,Garment Lower body,visual,1,2,1,1
+Pe409a940bb,0219075023,Garment Lower body,metadata,1,2,1,1
+Pe47a3a2cd3,0179950002,Accessories,visual,0,2,2,
+Pe4e489a9b3,0264713001,Shoes,metadata+visual,1,2,1,1
+Pe524b2d51a,0309864013,Garment Lower body,visual,1,2,1,1
+Pe567195833,0290675006,Garment Upper body,visual,1,2,1,1
+Pe650945526,0224606031,Accessories,visual,0,2,2,
+Pe7fa04eaae,0331093001,Garment Full body,visual,1,2,1,1
+Pea269387e6,0192460006,Garment Full body,metadata,0,1,1,0
+Peab5cf7988,0365058001,Garment Lower body,metadata,1,2,1,1
+Peabe5edb26,0453831003,Shoes,metadata,1,2,1,1
+Pec03d5914d,0471566003,Shoes,metadata+visual,1,2,1,1
+Pecbe0eafcd,0316085002,Garment Upper body,metadata,1,2,1,1
+Pee5cd83390,0471566003,Shoes,metadata,1,2,1,1
+Peff5efae73,0887912002,Bags,visual,1,2,1,1
+Pf03fbc9e16,0264713001,Shoes,visual,1,2,1,1
+Pf0584f31e6,0845906001,Bags,visual,1,2,1,1
+Pf0a65dcb07,0426019008,Garment Full body,metadata,0,1,1,0
+Pf0bc0b4f99,0215337003,Garment Upper body,visual,0,1,1,0
+Pf4c9ba31a4,0192460006,Garment Full body,visual,1,2,1,1
+Pf5793226e4,0316553030,Garment Full body,metadata,1,2,1,1
+Pf6b18082ca,0215303001,Accessories,anchor,0,1,1,0
+Pf6c76826c5,0234187001,Accessories,metadata,0,2,2,
+Pf6cda5128b,0765308002,Bags,metadata,1,2,1,1
+Pf747e86a86,0765308002,Bags,anchor,0,1,1,0
+Pf7ac8888c2,0822568001,Bags,anchor,0,1,1,0
+Pf826bef2c7,0316085002,Garment Upper body,visual,1,2,1,1
+Pf8f3a87b2e,0183815013,Accessories,metadata,0,2,2,
+Pf93741fea1,0108775051,Garment Upper body,anchor,0,1,1,0
+Pf98db901ec,0331093001,Garment Full body,anchor,0,1,1,0
+Pfa4fa98501,0269342025,Garment Upper body,visual,1,2,1,1
+Pfd5638a777,0179950002,Accessories,metadata,0,2,2,
+Pfd9e688f9b,0216081011,Garment Upper body,visual,1,2,1,1
+Pfe37024d97,0204892029,Accessories,metadata,1,2,1,1

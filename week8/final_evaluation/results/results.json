@@ -1,0 +1,2657 @@
+{
+ "MODE": "COURSE_EVALUATION_W8_v1",
+ "RQ1_single_rater_sensitivity": {
+  "annotator_01_only": {
+   "n_queries": 50,
+   "visual_P5_mean": 0.828,
+   "anchor_rate_mean": 0.08,
+   "delta": {
+    "mean": 0.748,
+    "ci_low": 0.694,
+    "ci_high": 0.802,
+    "n": 50
+   },
+   "delta_unstratified_sensitivity": {
+    "mean": 0.748,
+    "ci_low": 0.67,
+    "ci_high": 0.824,
+    "n": 50
+   },
+   "verdict_visual_above_chance": true
+  },
+  "annotator_02_only": {
+   "n_queries": 50,
+   "visual_P5_mean": 0.96,
+   "anchor_rate_mean": 0.46,
+   "delta": {
+    "mean": 0.5,
+    "ci_low": 0.42200000000000004,
+    "ci_high": 0.58,
+    "n": 50
+   },
+   "delta_unstratified_sensitivity": {
+    "mean": 0.5,
+    "ci_low": 0.414,
+    "ci_high": 0.588,
+    "n": 50
+   },
+   "verdict_visual_above_chance": true
+  }
+ },
+ "NOTE": "Course-practice evaluation (not the frozen week-7 official human-evaluation verdict). annotator_A_only = Annotator_01 only, annotator_B_only = Annotator_02 only.",
+ "rater_A": "Annotator_01",
+ "rater_B": "Annotator_02",
+ "evaluator_version": "evaluator-v2",
+ "supersedes": "evaluator-v1",
+ "bootstrap": {
+  "B": 10000,
+  "seed": 42
+ },
+ "ambiguity_register": {
+  "A1": {
+   "status": "RESOLVED_BY_AMENDMENT",
+   "rule": "U/blank = abstention. A single numeric label is not primary ground truth; the pair is missing unless an independent second numeric judgment exists."
+  },
+  "A2": {
+   "status": "RESOLVED_BY_AMENDMENT",
+   "rule": "Adjudicator only between >= 2 numeric labels. One numeric label + one additional numeric label = second judgment (two-label rules), not an overriding adjudication."
+  },
+  "A3": {
+   "status": "RESOLVED_BY_AMENDMENT",
+   "rule": "RQ1 query needs the 5 Visual Top-5 labels and both anchor labels."
+  },
+  "A4": {
+   "status": "MOOT_BY_AMENDMENT",
+   "rule": "A complete Top-5 puts >= 5 judged items in the pool, so a pool with < 5 judged items cannot reach IDCG."
+  },
+  "A5": {
+   "status": "OPEN",
+   "rule": "Stratum-balanced mean over the strata that still have retained queries."
+  },
+  "A6": {
+   "status": "RESOLVED_BY_AMENDMENT",
+   "rule": "Separate RQ1 / RQ2 exclusion; RQ2 needs both Top-5 lists fully labelled; both arms share one query set inside each comparison."
+  },
+  "A7": {
+   "status": "OPEN",
+   "rule": "kappa undefined (null) when expected disagreement is 0; such bootstrap replicates are dropped and counted."
+  },
+  "A8": {
+   "status": "OPEN",
+   "rule": "Bootstrap ordering/RNG/percentile conventions of evaluator v1 (queries sorted by id inside strata, default_rng(42), linear percentiles)."
+  },
+  "A9": {
+   "status": "REVISED_BY_AMENDMENT",
+   "rule": "Mean-label sensitivity needs >= 2 independent numeric judgments (a and b, or the single one of a/b plus the third file); an adjudication choice is not an independent rating."
+  },
+  "A10": {
+   "status": "OPEN",
+   "rule": "CI excludes 0 only if lower bound > 0 or upper bound < 0 (strict); bounds within 1e-12 of 0 count as 0 (floating-point hygiene, added in v2 after a fixture showed 5e-17 noise)."
+  },
+  "A11": {
+   "status": "MOOT_BY_AMENDMENT",
+   "rule": "Hit@5 is only computed on complete lists, so the 'a 2 is present but a position is missing' case cannot occur."
+  },
+  "A12": {
+   "status": "OPEN",
+   "rule": "Catalogue weights stratum_size/stratum_queries are fixed, not recomputed after exclusions."
+  },
+  "A13": {
+   "status": "OPEN",
+   "rule": "'uncertain' flags and notes are reported as counts only."
+  },
+  "N1": {
+   "status": "REVIEW_REQUIRED",
+   "rule": "Operational details of the supplementary-judgment procedure (who, how many raters, a single third file, no further adjudicator for second-judgment disagreements) are specified by the amendment but not yet approved."
+  },
+  "N2": {
+   "status": "REVIEW_REQUIRED",
+   "rule": "No interface exists that shows the two labels to an adjudicator (protocol section 6.2 step 3); the supplementary task list is produced by 'plan' but the annotation page labels the full set blind."
+  },
+  "N3": {
+   "status": "REVIEW_REQUIRED",
+   "rule": "No minimum number of retained queries is defined for confirmatory claims. Strict complete-list rules can shrink RQ2 / RQ1 samples (and may bias toward easily identified products)."
+  },
+  "N4": {
+   "status": "REVIEW_REQUIRED",
+   "rule": "RQ1 and RQ2 use different query populations; their results are not pooled or compared with each other."
+  },
+  "N5": {
+   "status": "OPEN",
+   "rule": "Metric-specific IDCG = 0 exclusion for pooled NDCG@5 is kept from the frozen protocol, so NDCG@5 may use fewer queries than the other RQ2 metrics (both arms always share the same set)."
+  }
+ },
+ "label_aggregation": {
+  "status_counts": {
+   "unresolved": 56,
+   "min_rule": 298,
+   "agree": 148
+  },
+  "pairs": 502,
+  "pairs_final_missing": 56,
+  "pairs_both_primary_numeric": 502,
+  "pairs_single_numeric_awaiting_second_judgment": 0,
+  "third_file_used": false,
+  "third_labels_ignored_because_primary_agree": 0
+ },
+ "primary": {
+  "retained": {
+   "P5": 36,
+   "MeanRel5": 36,
+   "Hit5": 36,
+   "NDCG5": 36,
+   "RQ1": 32
+  },
+  "retained_by_stratum": {
+   "P5": {
+    "Garment Upper body": 8,
+    "Garment Full body": 6,
+    "Garment Lower body": 9,
+    "Shoes": 8,
+    "Bags": 5
+   },
+   "MeanRel5": {
+    "Garment Upper body": 8,
+    "Garment Full body": 6,
+    "Garment Lower body": 9,
+    "Shoes": 8,
+    "Bags": 5
+   },
+   "Hit5": {
+    "Garment Upper body": 8,
+    "Garment Full body": 6,
+    "Garment Lower body": 9,
+    "Shoes": 8,
+    "Bags": 5
+   },
+   "NDCG5": {
+    "Garment Upper body": 8,
+    "Garment Full body": 6,
+    "Garment Lower body": 9,
+    "Shoes": 8,
+    "Bags": 5
+   },
+   "RQ1": {
+    "Garment Full body": 7,
+    "Garment Upper body": 6,
+    "Accessories": 1,
+    "Garment Lower body": 8,
+    "Shoes": 7,
+    "Bags": 3
+   }
+  },
+  "exclusions": {
+   "RQ2_excluded_incomplete_Top5": {
+    "0108775051": {
+     "visual_missing": 1,
+     "metadata_missing": 0
+    },
+    "0179950002": {
+     "visual_missing": 2,
+     "metadata_missing": 3
+    },
+    "0183815013": {
+     "visual_missing": 3,
+     "metadata_missing": 3
+    },
+    "0192460006": {
+     "visual_missing": 0,
+     "metadata_missing": 2
+    },
+    "0202017055": {
+     "visual_missing": 1,
+     "metadata_missing": 0
+    },
+    "0204892029": {
+     "visual_missing": 0,
+     "metadata_missing": 1
+    },
+    "0215303001": {
+     "visual_missing": 4,
+     "metadata_missing": 4
+    },
+    "0216081011": {
+     "visual_missing": 1,
+     "metadata_missing": 0
+    },
+    "0224606031": {
+     "visual_missing": 3,
+     "metadata_missing": 3
+    },
+    "0233091020": {
+     "visual_missing": 0,
+     "metadata_missing": 3
+    },
+    "0234187001": {
+     "visual_missing": 3,
+     "metadata_missing": 3
+    },
+    "0264713001": {
+     "visual_missing": 2,
+     "metadata_missing": 0
+    },
+    "0650534002": {
+     "visual_missing": 0,
+     "metadata_missing": 1
+    },
+    "0887912002": {
+     "visual_missing": 1,
+     "metadata_missing": 0
+    }
+   },
+   "RQ2_NDCG5_excluded_IDCG_zero": [],
+   "RQ1_excluded_visual_Top5_incomplete": [
+    "0108775051",
+    "0179950002",
+    "0183815013",
+    "0202017055",
+    "0215303001",
+    "0216081011",
+    "0224606031",
+    "0234187001",
+    "0264713001",
+    "0887912002"
+   ],
+   "RQ1_excluded_anchor_unlabelled": [
+    "0204892029",
+    "0219075023",
+    "0257667055",
+    "0316441024",
+    "0460363017",
+    "0650534002",
+    "0682238013",
+    "0765308002"
+   ]
+  },
+  "metrics": {
+   "P5": {
+    "n_queries": 36,
+    "visual": {
+     "mean": 0.9388888888888888,
+     "ci_low": 0.8999999999999999,
+     "ci_high": 0.9722222222222222,
+     "n": 36
+    },
+    "metadata": {
+     "mean": 0.9888888888888889,
+     "ci_low": 0.9722222222222222,
+     "ci_high": 1.0,
+     "n": 36
+    },
+    "diff_visual_minus_metadata": {
+     "mean": -0.049999999999999996,
+     "ci_low": -0.08888888888888889,
+     "ci_high": -0.011111111111111115,
+     "n": 36
+    },
+    "diff_unstratified_sensitivity": {
+     "mean": -0.049999999999999996,
+     "ci_low": -0.09458333333333321,
+     "ci_high": -0.011111111111111108,
+     "n": 36
+    },
+    "balanced_by_stratum": {
+     "visual": 0.9366666666666668,
+     "metadata": 0.9883333333333333,
+     "diff": -0.05166666666666666
+    },
+    "catalogue_weighted": {
+     "visual": 0.9371731591141299,
+     "metadata": 0.9888489156869235,
+     "diff": -0.0516757565727936
+    },
+    "per_stratum_descriptive": {
+     "Bags": {
+      "n": 5,
+      "visual": 1.0,
+      "metadata": 1.0
+     },
+     "Garment Full body": {
+      "n": 6,
+      "visual": 0.8333333333333334,
+      "metadata": 0.9666666666666667
+     },
+     "Garment Lower body": {
+      "n": 9,
+      "visual": 1.0,
+      "metadata": 1.0
+     },
+     "Garment Upper body": {
+      "n": 8,
+      "visual": 0.8500000000000001,
+      "metadata": 0.975
+     },
+     "Shoes": {
+      "n": 8,
+      "visual": 1.0,
+      "metadata": 1.0
+     }
+    },
+    "verdict_diff_excludes_zero": true
+   },
+   "MeanRel5": {
+    "n_queries": 36,
+    "visual": {
+     "mean": 1.072222222222222,
+     "ci_low": 1.0055555555555555,
+     "ci_high": 1.1388888888888886,
+     "n": 36
+    },
+    "metadata": {
+     "mean": 1.161111111111111,
+     "ci_low": 1.1055555555555554,
+     "ci_high": 1.2222222222222223,
+     "n": 36
+    },
+    "diff_visual_minus_metadata": {
+     "mean": -0.08888888888888889,
+     "ci_low": -0.15000000000000002,
+     "ci_high": -0.027777777777777783,
+     "n": 36
+    },
+    "diff_unstratified_sensitivity": {
+     "mean": -0.08888888888888889,
+     "ci_low": -0.1611111111111111,
+     "ci_high": -0.027777777777777776,
+     "n": 36
+    },
+    "balanced_by_stratum": {
+     "visual": 1.0697777777777777,
+     "metadata": 1.172,
+     "diff": -0.10222222222222221
+    },
+    "catalogue_weighted": {
+     "visual": 1.070823559885453,
+     "metadata": 1.151374998201206,
+     "diff": -0.08055143831575313
+    },
+    "per_stratum_descriptive": {
+     "Bags": {
+      "n": 5,
+      "visual": 1.16,
+      "metadata": 1.3599999999999999
+     },
+     "Garment Full body": {
+      "n": 6,
+      "visual": 0.9333333333333335,
+      "metadata": 1.0666666666666667
+     },
+     "Garment Lower body": {
+      "n": 9,
+      "visual": 1.1555555555555554,
+      "metadata": 1.1333333333333333
+     },
+     "Garment Upper body": {
+      "n": 8,
+      "visual": 0.9749999999999999,
+      "metadata": 1.0750000000000002
+     },
+     "Shoes": {
+      "n": 8,
+      "visual": 1.125,
+      "metadata": 1.225
+     }
+    },
+    "verdict_diff_excludes_zero": true
+   },
+   "NDCG5": {
+    "n_queries": 36,
+    "visual": {
+     "mean": 0.8723509842941097,
+     "ci_low": 0.8239185719424944,
+     "ci_high": 0.9158007462917289,
+     "n": 36
+    },
+    "metadata": {
+     "mean": 0.9313733887332335,
+     "ci_low": 0.8993940758120703,
+     "ci_high": 0.9606779628322628,
+     "n": 36
+    },
+    "diff_visual_minus_metadata": {
+     "mean": -0.05902240443912375,
+     "ci_low": -0.11770244114510368,
+     "ci_high": -0.003837901419654667,
+     "n": 36
+    },
+    "diff_unstratified_sensitivity": {
+     "mean": -0.05902240443912375,
+     "ci_low": -0.12227659000774084,
+     "ci_high": -0.0025133926424481703,
+     "n": 36
+    },
+    "balanced_by_stratum": {
+     "visual": 0.8634994578679196,
+     "metadata": 0.9297175282515251,
+     "diff": -0.06621807038360543
+    },
+    "catalogue_weighted": {
+     "visual": 0.8733198684335297,
+     "metadata": 0.9317575027614637,
+     "diff": -0.05843763432793437
+    },
+    "per_stratum_descriptive": {
+     "Bags": {
+      "n": 5,
+      "visual": 0.7699345433486426,
+      "metadata": 0.9227155986655656
+     },
+     "Garment Full body": {
+      "n": 6,
+      "visual": 0.8951156466621054,
+      "metadata": 0.9223680196121845
+     },
+     "Garment Lower body": {
+      "n": 9,
+      "visual": 0.9646920432412944,
+      "metadata": 0.9536236995564595
+     },
+     "Garment Upper body": {
+      "n": 8,
+      "visual": 0.8000944009397652,
+      "metadata": 0.9170218646142947
+     },
+     "Shoes": {
+      "n": 8,
+      "visual": 0.8876606551477909,
+      "metadata": 0.9328584588091213
+     }
+    },
+    "verdict_diff_excludes_zero": true
+   },
+   "Hit5": {
+    "n_queries": 36,
+    "visual": {
+     "mean": 0.4722222222222222,
+     "ci_low": 0.3055555555555556,
+     "ci_high": 0.6388888888888888,
+     "n": 36
+    },
+    "metadata": {
+     "mean": 0.5277777777777778,
+     "ci_low": 0.3888888888888889,
+     "ci_high": 0.6666666666666666,
+     "n": 36
+    },
+    "diff_visual_minus_metadata": {
+     "mean": -0.05555555555555555,
+     "ci_low": -0.16666666666666666,
+     "ci_high": 0.05555555555555555,
+     "n": 36
+    },
+    "diff_unstratified_sensitivity": {
+     "mean": -0.05555555555555555,
+     "ci_low": -0.19444444444444445,
+     "ci_high": 0.08333333333333333,
+     "n": 36
+    },
+    "balanced_by_stratum": {
+     "visual": 0.4727777777777778,
+     "metadata": 0.5527777777777778,
+     "diff": -0.08
+    },
+    "catalogue_weighted": {
+     "visual": 0.46906793685513254,
+     "metadata": 0.5079218891655037,
+     "diff": -0.03885395231037113
+    },
+    "per_stratum_descriptive": {
+     "Bags": {
+      "n": 5,
+      "visual": 0.6,
+      "metadata": 1.0
+     },
+     "Garment Full body": {
+      "n": 6,
+      "visual": 0.3333333333333333,
+      "metadata": 0.3333333333333333
+     },
+     "Garment Lower body": {
+      "n": 9,
+      "visual": 0.5555555555555556,
+      "metadata": 0.5555555555555556
+     },
+     "Garment Upper body": {
+      "n": 8,
+      "visual": 0.375,
+      "metadata": 0.375
+     },
+     "Shoes": {
+      "n": 8,
+      "visual": 0.5,
+      "metadata": 0.5
+     }
+    },
+    "verdict_diff_excludes_zero": false
+   },
+   "NDCG5_exp_gain_sensitivity": {
+    "n_queries": 36,
+    "visual": {
+     "mean": 0.8349108396134799,
+     "ci_low": 0.7765474596876336,
+     "ci_high": 0.888897735821608,
+     "n": 36
+    },
+    "metadata": {
+     "mean": 0.9020277104493731,
+     "ci_low": 0.8568948305517213,
+     "ci_high": 0.9439304793775427,
+     "n": 36
+    },
+    "diff_visual_minus_metadata": {
+     "mean": -0.0671168708358934,
+     "ci_low": -0.1383864054809221,
+     "ci_high": 0.001960364239204149,
+     "n": 36
+    },
+    "diff_unstratified_sensitivity": {
+     "mean": -0.06711687083589342,
+     "ci_low": -0.1466099738556782,
+     "ci_high": 0.004366209107032705,
+     "n": 36
+    },
+    "balanced_by_stratum": {
+     "visual": 0.8224324208716791,
+     "metadata": 0.9005284168783675,
+     "diff": -0.07809599600668818
+    },
+    "catalogue_weighted": {
+     "visual": 0.8374570808344987,
+     "metadata": 0.901700681155347,
+     "diff": -0.06424360032084844
+    },
+    "per_stratum_descriptive": {
+     "Bags": {
+      "n": 5,
+      "visual": 0.6607068797694359,
+      "metadata": 0.8860234558652215
+     },
+     "Garment Full body": {
+      "n": 6,
+      "visual": 0.9021130183896867,
+      "metadata": 0.9097927810723648
+     },
+     "Garment Lower body": {
+      "n": 9,
+      "visual": 0.9458400673057881,
+      "metadata": 0.9295168307831368
+     },
+     "Garment Upper body": {
+      "n": 8,
+      "visual": 0.7656429915726624,
+      "metadata": 0.8816807396506916
+     },
+     "Shoes": {
+      "n": 8,
+      "visual": 0.8378591473208229,
+      "metadata": 0.895628277020422
+     }
+    },
+    "verdict_diff_excludes_zero": false
+   }
+  },
+  "RQ1": {
+   "n_queries": 32,
+   "visual_P5_mean": 0.9125,
+   "anchor_rate_mean": 0.125,
+   "delta": {
+    "mean": 0.7875,
+    "ci_low": 0.715625,
+    "ci_high": 0.85625,
+    "n": 32
+   },
+   "delta_unstratified_sensitivity": {
+    "mean": 0.7875,
+    "ci_low": 0.699921875,
+    "ci_high": 0.871875,
+    "n": 32
+   },
+   "verdict_visual_above_chance": true
+  }
+ },
+ "verdicts": {
+  "RQ2_primary": "difference detected: visual lower than metadata on MeanRel@5",
+  "RQ1_primary": "visual above the random-anchor rate (CI entirely > 0)",
+  "reliability": "TENTATIVE: kappa_w < 0.40 (low reliability)",
+  "note": "mechanical verdicts under the frozen rules + amendment v1; secondary metrics are descriptive only"
+ },
+ "sensitivity": {
+  "annotator_A_only": {
+   "retained": {
+    "P5": 50,
+    "MeanRel5": 50,
+    "Hit5": 50,
+    "NDCG5": 50,
+    "RQ1": 50
+   },
+   "retained_by_stratum": {
+    "P5": {
+     "Garment Upper body": 10,
+     "Accessories": 7,
+     "Garment Full body": 8,
+     "Garment Lower body": 9,
+     "Shoes": 9,
+     "Bags": 7
+    },
+    "MeanRel5": {
+     "Garment Upper body": 10,
+     "Accessories": 7,
+     "Garment Full body": 8,
+     "Garment Lower body": 9,
+     "Shoes": 9,
+     "Bags": 7
+    },
+    "Hit5": {
+     "Garment Upper body": 10,
+     "Accessories": 7,
+     "Garment Full body": 8,
+     "Garment Lower body": 9,
+     "Shoes": 9,
+     "Bags": 7
+    },
+    "NDCG5": {
+     "Garment Upper body": 10,
+     "Accessories": 7,
+     "Garment Full body": 8,
+     "Garment Lower body": 9,
+     "Shoes": 9,
+     "Bags": 7
+    },
+    "RQ1": {
+     "Garment Upper body": 10,
+     "Accessories": 7,
+     "Garment Full body": 8,
+     "Garment Lower body": 9,
+     "Shoes": 9,
+     "Bags": 7
+    }
+   },
+   "exclusions": {
+    "RQ2_excluded_incomplete_Top5": {},
+    "RQ2_NDCG5_excluded_IDCG_zero": [],
+    "RQ1_excluded_visual_Top5_incomplete": [],
+    "RQ1_excluded_anchor_unlabelled": []
+   },
+   "metrics": {
+    "P5": {
+     "n_queries": 50,
+     "visual": {
+      "mean": 0.828,
+      "ci_low": 0.784,
+      "ci_high": 0.8679999999999999,
+      "n": 50
+     },
+     "metadata": {
+      "mean": 0.88,
+      "ci_low": 0.836,
+      "ci_high": 0.912,
+      "n": 50
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.052000000000000005,
+      "ci_low": -0.10800000000000001,
+      "ci_high": 0.011999999999999997,
+      "n": 50
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.05199999999999999,
+      "ci_low": -0.11199999999999999,
+      "ci_high": 0.016,
+      "n": 50
+     },
+     "balanced_by_stratum": {
+      "visual": 0.8164021164021165,
+      "metadata": 0.8635714285714285,
+      "diff": -0.047169312169312166
+     },
+     "catalogue_weighted": {
+      "visual": 0.8448166392993981,
+      "metadata": 0.9055960591133007,
+      "diff": -0.06077941981390257
+     },
+     "per_stratum_descriptive": {
+      "Accessories": {
+       "n": 7,
+       "visual": 0.37142857142857144,
+       "metadata": 0.39999999999999997
+      },
+      "Bags": {
+       "n": 7,
+       "visual": 0.9714285714285714,
+       "metadata": 0.9714285714285714
+      },
+      "Garment Full body": {
+       "n": 8,
+       "visual": 0.8,
+       "metadata": 0.85
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 1.0,
+       "metadata": 1.0
+      },
+      "Garment Upper body": {
+       "n": 10,
+       "visual": 0.8,
+       "metadata": 0.96
+      },
+      "Shoes": {
+       "n": 9,
+       "visual": 0.9555555555555555,
+       "metadata": 1.0
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    },
+    "MeanRel5": {
+     "n_queries": 50,
+     "visual": {
+      "mean": 0.9640000000000001,
+      "ci_low": 0.904,
+      "ci_high": 1.02,
+      "n": 50
+     },
+     "metadata": {
+      "mean": 1.04,
+      "ci_low": 0.976,
+      "ci_high": 1.1,
+      "n": 50
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.076,
+      "ci_low": -0.148,
+      "ci_high": 0.008,
+      "n": 50
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.076,
+      "ci_low": -0.152,
+      "ci_high": 0.011999999999999997,
+      "n": 50
+     },
+     "balanced_by_stratum": {
+      "visual": 0.9538359788359788,
+      "metadata": 1.0272222222222223,
+      "diff": -0.07338624338624339
+     },
+     "catalogue_weighted": {
+      "visual": 0.9778215654077728,
+      "metadata": 1.0608275862068968,
+      "diff": -0.08300602079912428
+     },
+     "per_stratum_descriptive": {
+      "Accessories": {
+       "n": 7,
+       "visual": 0.45714285714285713,
+       "metadata": 0.4857142857142857
+      },
+      "Bags": {
+       "n": 7,
+       "visual": 1.1714285714285715,
+       "metadata": 1.3142857142857145
+      },
+      "Garment Full body": {
+       "n": 8,
+       "visual": 0.9500000000000001,
+       "metadata": 0.95
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 1.1555555555555554,
+       "metadata": 1.1333333333333333
+      },
+      "Garment Upper body": {
+       "n": 10,
+       "visual": 0.9,
+       "metadata": 1.0799999999999998
+      },
+      "Shoes": {
+       "n": 9,
+       "visual": 1.088888888888889,
+       "metadata": 1.2000000000000002
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    },
+    "NDCG5": {
+     "n_queries": 50,
+     "visual": {
+      "mean": 0.8707830487567094,
+      "ci_low": 0.8305859830494002,
+      "ci_high": 0.9087422766213648,
+      "n": 50
+     },
+     "metadata": {
+      "mean": 0.9068181538077199,
+      "ci_low": 0.8597324818217839,
+      "ci_high": 0.9462474514852118,
+      "n": 50
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.036035105051010444,
+      "ci_low": -0.09448789303781278,
+      "ci_high": 0.028156162713471163,
+      "n": 50
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.036035105051010444,
+      "ci_low": -0.10085331280286002,
+      "ci_high": 0.03445157002459552,
+      "n": 50
+     },
+     "balanced_by_stratum": {
+      "visual": 0.8747115564179381,
+      "metadata": 0.9046434837670693,
+      "diff": -0.02993192734913126
+     },
+     "catalogue_weighted": {
+      "visual": 0.8633692691204558,
+      "metadata": 0.9131787998011354,
+      "diff": -0.04980953068067991
+     },
+     "per_stratum_descriptive": {
+      "Accessories": {
+       "n": 7,
+       "visual": 0.9771861469114429,
+       "metadata": 0.8898147121061665
+      },
+      "Bags": {
+       "n": 7,
+       "visual": 0.8097382149338397,
+       "metadata": 0.9229677376569602
+      },
+      "Garment Full body": {
+       "n": 8,
+       "visual": 0.8732868972273091,
+       "metadata": 0.8167760147091385
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 0.9646920432412944,
+       "metadata": 0.9536236995564595
+      },
+      "Garment Upper body": {
+       "n": 10,
+       "visual": 0.7518640121846929,
+       "metadata": 0.9325004811996449
+      },
+      "Shoes": {
+       "n": 9,
+       "visual": 0.8715020240090492,
+       "metadata": 0.9121782573740465
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    },
+    "Hit5": {
+     "n_queries": 50,
+     "visual": {
+      "mean": 0.5,
+      "ci_low": 0.36,
+      "ci_high": 0.64,
+      "n": 50
+     },
+     "metadata": {
+      "mean": 0.52,
+      "ci_low": 0.4,
+      "ci_high": 0.64,
+      "n": 50
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.02,
+      "ci_low": -0.14,
+      "ci_high": 0.1,
+      "n": 50
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.02,
+      "ci_low": -0.14,
+      "ci_high": 0.1,
+      "n": 50
+     },
+     "balanced_by_stratum": {
+      "visual": 0.508994708994709,
+      "metadata": 0.5339285714285714,
+      "diff": -0.02493386243386243
+     },
+     "catalogue_weighted": {
+      "visual": 0.4832074438970993,
+      "metadata": 0.5026874657909142,
+      "diff": -0.019480021893814998
+     },
+     "per_stratum_descriptive": {
+      "Accessories": {
+       "n": 7,
+       "visual": 0.42857142857142855,
+       "metadata": 0.42857142857142855
+      },
+      "Bags": {
+       "n": 7,
+       "visual": 0.7142857142857143,
+       "metadata": 1.0
+      },
+      "Garment Full body": {
+       "n": 8,
+       "visual": 0.5,
+       "metadata": 0.375
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 0.5555555555555556,
+       "metadata": 0.5555555555555556
+      },
+      "Garment Upper body": {
+       "n": 10,
+       "visual": 0.3,
+       "metadata": 0.4
+      },
+      "Shoes": {
+       "n": 9,
+       "visual": 0.5555555555555556,
+       "metadata": 0.4444444444444444
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    },
+    "NDCG5_exp_gain_sensitivity": {
+     "n_queries": 50,
+     "visual": {
+      "mean": 0.8445651275207726,
+      "ci_low": 0.7970673512365788,
+      "ci_high": 0.8903326753510341,
+      "n": 50
+     },
+     "metadata": {
+      "mean": 0.8802174309393442,
+      "ci_low": 0.827342734618701,
+      "ci_high": 0.9269469992098901,
+      "n": 50
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.03565230341857142,
+      "ci_low": -0.10402065310266516,
+      "ci_high": 0.03615793956030998,
+      "n": 50
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.03565230341857141,
+      "ci_low": -0.11046329224623166,
+      "ci_high": 0.0431931351056913,
+      "n": 50
+     },
+     "balanced_by_stratum": {
+      "visual": 0.8488916519293997,
+      "metadata": 0.878680755650855,
+      "diff": -0.029789103721455257
+     },
+     "catalogue_weighted": {
+      "visual": 0.8352591319198035,
+      "metadata": 0.8853676785698612,
+      "diff": -0.050108546650057616
+     },
+     "per_stratum_descriptive": {
+      "Accessories": {
+       "n": 7,
+       "visual": 0.9827088390048713,
+       "metadata": 0.8708746209473898
+      },
+      "Bags": {
+       "n": 7,
+       "visual": 0.7339214490692213,
+       "metadata": 0.8969420497064131
+      },
+      "Garment Full body": {
+       "n": 8,
+       "visual": 0.8882449865923447,
+       "metadata": 0.8073445858042737
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 0.9458400673057881,
+       "metadata": 0.9295168307831368
+      },
+      "Garment Upper body": {
+       "n": 10,
+       "visual": 0.7096127345915819,
+       "metadata": 0.9050886689329177
+      },
+      "Shoes": {
+       "n": 9,
+       "visual": 0.8330218350125908,
+       "metadata": 0.8623177777309986
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    }
+   }
+  },
+  "annotator_B_only": {
+   "retained": {
+    "P5": 50,
+    "MeanRel5": 50,
+    "Hit5": 50,
+    "NDCG5": 50,
+    "RQ1": 50
+   },
+   "retained_by_stratum": {
+    "P5": {
+     "Garment Upper body": 10,
+     "Accessories": 7,
+     "Garment Full body": 8,
+     "Garment Lower body": 9,
+     "Shoes": 9,
+     "Bags": 7
+    },
+    "MeanRel5": {
+     "Garment Upper body": 10,
+     "Accessories": 7,
+     "Garment Full body": 8,
+     "Garment Lower body": 9,
+     "Shoes": 9,
+     "Bags": 7
+    },
+    "Hit5": {
+     "Garment Upper body": 10,
+     "Accessories": 7,
+     "Garment Full body": 8,
+     "Garment Lower body": 9,
+     "Shoes": 9,
+     "Bags": 7
+    },
+    "NDCG5": {
+     "Garment Upper body": 10,
+     "Accessories": 7,
+     "Garment Full body": 8,
+     "Garment Lower body": 9,
+     "Shoes": 9,
+     "Bags": 7
+    },
+    "RQ1": {
+     "Garment Upper body": 10,
+     "Accessories": 7,
+     "Garment Full body": 8,
+     "Garment Lower body": 9,
+     "Shoes": 9,
+     "Bags": 7
+    }
+   },
+   "exclusions": {
+    "RQ2_excluded_incomplete_Top5": {},
+    "RQ2_NDCG5_excluded_IDCG_zero": [],
+    "RQ1_excluded_visual_Top5_incomplete": [],
+    "RQ1_excluded_anchor_unlabelled": []
+   },
+   "metrics": {
+    "P5": {
+     "n_queries": 50,
+     "visual": {
+      "mean": 0.96,
+      "ci_low": 0.924,
+      "ci_high": 0.992,
+      "n": 50
+     },
+     "metadata": {
+      "mean": 0.98,
+      "ci_low": 0.96,
+      "ci_high": 0.996,
+      "n": 50
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.02,
+      "ci_low": -0.06,
+      "ci_high": 0.015999999999999997,
+      "n": 50
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.02,
+      "ci_low": -0.064,
+      "ci_high": 0.016,
+      "n": 50
+     },
+     "balanced_by_stratum": {
+      "visual": 0.9595238095238096,
+      "metadata": 0.9810714285714286,
+      "diff": -0.02154761904761905
+     },
+     "catalogue_weighted": {
+      "visual": 0.9583251231527096,
+      "metadata": 0.9778029556650247,
+      "diff": -0.019477832512315277
+     },
+     "per_stratum_descriptive": {
+      "Accessories": {
+       "n": 7,
+       "visual": 0.8571428571428571,
+       "metadata": 0.9714285714285714
+      },
+      "Bags": {
+       "n": 7,
+       "visual": 1.0,
+       "metadata": 1.0
+      },
+      "Garment Full body": {
+       "n": 8,
+       "visual": 1.0,
+       "metadata": 0.975
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 1.0,
+       "metadata": 1.0
+      },
+      "Garment Upper body": {
+       "n": 10,
+       "visual": 0.9,
+       "metadata": 0.9400000000000001
+      },
+      "Shoes": {
+       "n": 9,
+       "visual": 1.0,
+       "metadata": 1.0
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    },
+    "MeanRel5": {
+     "n_queries": 50,
+     "visual": {
+      "mean": 1.8119999999999998,
+      "ci_low": 1.732,
+      "ci_high": 1.8840000000000003,
+      "n": 50
+     },
+     "metadata": {
+      "mean": 1.8439999999999999,
+      "ci_low": 1.7919999999999998,
+      "ci_high": 1.8960000000000001,
+      "n": 50
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.03199999999999999,
+      "ci_low": -0.11999999999999998,
+      "ci_high": 0.04400000000000002,
+      "n": 50
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.031999999999999994,
+      "ci_low": -0.12,
+      "ci_high": 0.05200000000000002,
+      "n": 50
+     },
+     "balanced_by_stratum": {
+      "visual": 1.8115608465608466,
+      "metadata": 1.8540873015873016,
+      "diff": -0.042526455026455016
+     },
+     "catalogue_weighted": {
+      "visual": 1.815290640394089,
+      "metadata": 1.830249589490969,
+      "diff": -0.014958949096880121
+     },
+     "per_stratum_descriptive": {
+      "Accessories": {
+       "n": 7,
+       "visual": 1.6571428571428573,
+       "metadata": 1.9428571428571428
+      },
+      "Bags": {
+       "n": 7,
+       "visual": 2.0,
+       "metadata": 2.0
+      },
+      "Garment Full body": {
+       "n": 8,
+       "visual": 1.65,
+       "metadata": 1.675
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 1.8888888888888888,
+       "metadata": 1.9333333333333331
+      },
+      "Garment Upper body": {
+       "n": 10,
+       "visual": 1.7399999999999998,
+       "metadata": 1.64
+      },
+      "Shoes": {
+       "n": 9,
+       "visual": 1.9333333333333331,
+       "metadata": 1.9333333333333331
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    },
+    "NDCG5": {
+     "n_queries": 50,
+     "visual": {
+      "mean": 0.9304583164844081,
+      "ci_low": 0.8938011138021174,
+      "ci_high": 0.9607621320253474,
+      "n": 50
+     },
+     "metadata": {
+      "mean": 0.9382276842635864,
+      "ci_low": 0.9170749339814761,
+      "ci_high": 0.9592231951279837,
+      "n": 50
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.007769367779178078,
+      "ci_low": -0.04905418477629299,
+      "ci_high": 0.026863276107736735,
+      "n": 50
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.0077693677791780755,
+      "ci_low": -0.049666711435155296,
+      "ci_high": 0.02966607887190623,
+      "n": 50
+     },
+     "balanced_by_stratum": {
+      "visual": 0.930662970093585,
+      "metadata": 0.9419951458342171,
+      "diff": -0.011332175740631978
+     },
+     "catalogue_weighted": {
+      "visual": 0.9308423303648599,
+      "metadata": 0.9333989663159379,
+      "diff": -0.0025566359510783543
+     },
+     "per_stratum_descriptive": {
+      "Accessories": {
+       "n": 7,
+       "visual": 0.8750686360826457,
+       "metadata": 0.9757742710518845
+      },
+      "Bags": {
+       "n": 7,
+       "visual": 1.0,
+       "metadata": 1.0
+      },
+      "Garment Full body": {
+       "n": 8,
+       "visual": 0.8830660307393653,
+       "metadata": 0.8785203922768312
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 0.9619026704320868,
+       "metadata": 0.9735335322355994
+      },
+      "Garment Upper body": {
+       "n": 10,
+       "visual": 0.9003187420714751,
+       "metadata": 0.8737152725121959
+      },
+      "Shoes": {
+       "n": 9,
+       "visual": 0.9636217412359372,
+       "metadata": 0.9504274069287911
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    },
+    "Hit5": {
+     "n_queries": 50,
+     "visual": {
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n": 50
+     },
+     "metadata": {
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n": 50
+     },
+     "diff_visual_minus_metadata": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 50
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 50
+     },
+     "balanced_by_stratum": {
+      "visual": 1.0,
+      "metadata": 1.0,
+      "diff": 0.0
+     },
+     "catalogue_weighted": {
+      "visual": 1.0,
+      "metadata": 1.0,
+      "diff": 0.0
+     },
+     "per_stratum_descriptive": {
+      "Accessories": {
+       "n": 7,
+       "visual": 1.0,
+       "metadata": 1.0
+      },
+      "Bags": {
+       "n": 7,
+       "visual": 1.0,
+       "metadata": 1.0
+      },
+      "Garment Full body": {
+       "n": 8,
+       "visual": 1.0,
+       "metadata": 1.0
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 1.0,
+       "metadata": 1.0
+      },
+      "Garment Upper body": {
+       "n": 10,
+       "visual": 1.0,
+       "metadata": 1.0
+      },
+      "Shoes": {
+       "n": 9,
+       "visual": 1.0,
+       "metadata": 1.0
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    },
+    "NDCG5_exp_gain_sensitivity": {
+     "n_queries": 50,
+     "visual": {
+      "mean": 0.9180217335888042,
+      "ci_low": 0.8797989934608561,
+      "ci_high": 0.9506367453462323,
+      "n": 50
+     },
+     "metadata": {
+      "mean": 0.921738365929931,
+      "ci_low": 0.8948851003996523,
+      "ci_high": 0.9483376909401594,
+      "n": 50
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.003716632341126527,
+      "ci_low": -0.04876715425445092,
+      "ci_high": 0.03593468591148948,
+      "n": 50
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.003716632341126527,
+      "ci_low": -0.04942935609697852,
+      "ci_high": 0.03943862193692313,
+      "n": 50
+     },
+     "balanced_by_stratum": {
+      "visual": 0.9180693777208909,
+      "metadata": 0.9265830587204275,
+      "diff": -0.00851368099953637
+     },
+     "catalogue_weighted": {
+      "visual": 0.9197468772505554,
+      "metadata": 0.9157529196735562,
+      "diff": 0.0039939575769991735
+     },
+     "per_stratum_descriptive": {
+      "Accessories": {
+       "n": 7,
+       "visual": 0.8679070841743327,
+       "metadata": 0.9757742710518845
+      },
+      "Bags": {
+       "n": 7,
+       "visual": 1.0,
+       "metadata": 1.0
+      },
+      "Garment Full body": {
+       "n": 8,
+       "visual": 0.8393277578664379,
+       "metadata": 0.8410639140104602
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 0.9492035605761155,
+       "metadata": 0.9647113763141325
+      },
+      "Garment Upper body": {
+       "n": 10,
+       "visual": 0.9004822087272097,
+       "metadata": 0.8440455817076984
+      },
+      "Shoes": {
+       "n": 9,
+       "visual": 0.9514956549812494,
+       "metadata": 0.9339032092383882
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    }
+   }
+  },
+  "mean_label": {
+   "retained": {
+    "P5": 50,
+    "MeanRel5": 50,
+    "Hit5": 50,
+    "NDCG5": 50,
+    "RQ1": 50
+   },
+   "retained_by_stratum": {
+    "P5": {
+     "Garment Upper body": 10,
+     "Accessories": 7,
+     "Garment Full body": 8,
+     "Garment Lower body": 9,
+     "Shoes": 9,
+     "Bags": 7
+    },
+    "MeanRel5": {
+     "Garment Upper body": 10,
+     "Accessories": 7,
+     "Garment Full body": 8,
+     "Garment Lower body": 9,
+     "Shoes": 9,
+     "Bags": 7
+    },
+    "Hit5": {
+     "Garment Upper body": 10,
+     "Accessories": 7,
+     "Garment Full body": 8,
+     "Garment Lower body": 9,
+     "Shoes": 9,
+     "Bags": 7
+    },
+    "NDCG5": {
+     "Garment Upper body": 10,
+     "Accessories": 7,
+     "Garment Full body": 8,
+     "Garment Lower body": 9,
+     "Shoes": 9,
+     "Bags": 7
+    },
+    "RQ1": {
+     "Garment Upper body": 10,
+     "Accessories": 7,
+     "Garment Full body": 8,
+     "Garment Lower body": 9,
+     "Shoes": 9,
+     "Bags": 7
+    }
+   },
+   "exclusions": {
+    "RQ2_excluded_incomplete_Top5": {},
+    "RQ2_NDCG5_excluded_IDCG_zero": [],
+    "RQ1_excluded_visual_Top5_incomplete": [],
+    "RQ1_excluded_anchor_unlabelled": []
+   },
+   "metrics": {
+    "MeanRel5": {
+     "n_queries": 50,
+     "visual": {
+      "mean": 1.388,
+      "ci_low": 1.33,
+      "ci_high": 1.44,
+      "n": 50
+     },
+     "metadata": {
+      "mean": 1.4420000000000002,
+      "ci_low": 1.396,
+      "ci_high": 1.4880000000000002,
+      "n": 50
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.053999999999999986,
+      "ci_low": -0.11999999999999998,
+      "ci_high": 0.014000000000000007,
+      "n": 50
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.053999999999999965,
+      "ci_low": -0.11999999999999997,
+      "ci_high": 0.016000000000000018,
+      "n": 50
+     },
+     "balanced_by_stratum": {
+      "visual": 1.3826984126984128,
+      "metadata": 1.4406547619047618,
+      "diff": -0.057956349206349185
+     },
+     "catalogue_weighted": {
+      "visual": 1.39655610290093,
+      "metadata": 1.4455385878489324,
+      "diff": -0.04898248494800218
+     },
+     "per_stratum_descriptive": {
+      "Accessories": {
+       "n": 7,
+       "visual": 1.0571428571428572,
+       "metadata": 1.2142857142857142
+      },
+      "Bags": {
+       "n": 7,
+       "visual": 1.5857142857142856,
+       "metadata": 1.657142857142857
+      },
+      "Garment Full body": {
+       "n": 8,
+       "visual": 1.2999999999999998,
+       "metadata": 1.3125
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 1.5222222222222221,
+       "metadata": 1.5333333333333334
+      },
+      "Garment Upper body": {
+       "n": 10,
+       "visual": 1.3199999999999998,
+       "metadata": 1.3599999999999999
+      },
+      "Shoes": {
+       "n": 9,
+       "visual": 1.511111111111111,
+       "metadata": 1.5666666666666667
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    },
+    "NDCG5": {
+     "n_queries": 50,
+     "visual": {
+      "mean": 0.9054550566235716,
+      "ci_low": 0.8720122347778252,
+      "ci_high": 0.9335556026213265,
+      "n": 50
+     },
+     "metadata": {
+      "mean": 0.9263576986204457,
+      "ci_low": 0.9001395118815771,
+      "ci_high": 0.9485255411855206,
+      "n": 50
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.020902641996874072,
+      "ci_low": -0.06274702129471518,
+      "ci_high": 0.01875543640271816,
+      "n": 50
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.020902641996874072,
+      "ci_low": -0.062013476451624285,
+      "ci_high": 0.02056206159853131,
+      "n": 50
+     },
+     "balanced_by_stratum": {
+      "visual": 0.9065937542035387,
+      "metadata": 0.9279927770880706,
+      "diff": -0.021399022884532007
+     },
+     "catalogue_weighted": {
+      "visual": 0.9034955827991997,
+      "metadata": 0.92569225407343,
+      "diff": -0.02219667127423048
+     },
+     "per_stratum_descriptive": {
+      "Accessories": {
+       "n": 7,
+       "visual": 0.9068192441591222,
+       "metadata": 0.9532209336137132
+      },
+      "Bags": {
+       "n": 7,
+       "visual": 0.9168330316953475,
+       "metadata": 0.9668898349066943
+      },
+      "Garment Full body": {
+       "n": 8,
+       "visual": 0.8792958182251358,
+       "metadata": 0.8471564616580631
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 0.9616756763558754,
+       "metadata": 0.9627061302893476
+      },
+      "Garment Upper body": {
+       "n": 10,
+       "visual": 0.8432904741215588,
+       "metadata": 0.8936529669653371
+      },
+      "Shoes": {
+       "n": 9,
+       "visual": 0.9316482806641928,
+       "metadata": 0.9443303350952691
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    }
+   }
+  },
+  "superseded_A1_single_label_fallback_only": {
+   "retained": {
+    "P5": 36,
+    "MeanRel5": 36,
+    "Hit5": 36,
+    "NDCG5": 36,
+    "RQ1": 32
+   },
+   "retained_by_stratum": {
+    "P5": {
+     "Garment Upper body": 8,
+     "Garment Full body": 6,
+     "Garment Lower body": 9,
+     "Shoes": 8,
+     "Bags": 5
+    },
+    "MeanRel5": {
+     "Garment Upper body": 8,
+     "Garment Full body": 6,
+     "Garment Lower body": 9,
+     "Shoes": 8,
+     "Bags": 5
+    },
+    "Hit5": {
+     "Garment Upper body": 8,
+     "Garment Full body": 6,
+     "Garment Lower body": 9,
+     "Shoes": 8,
+     "Bags": 5
+    },
+    "NDCG5": {
+     "Garment Upper body": 8,
+     "Garment Full body": 6,
+     "Garment Lower body": 9,
+     "Shoes": 8,
+     "Bags": 5
+    },
+    "RQ1": {
+     "Garment Full body": 7,
+     "Garment Upper body": 6,
+     "Accessories": 1,
+     "Garment Lower body": 8,
+     "Shoes": 7,
+     "Bags": 3
+    }
+   },
+   "exclusions": {
+    "RQ2_excluded_incomplete_Top5": {
+     "0108775051": {
+      "visual_missing": 1,
+      "metadata_missing": 0
+     },
+     "0179950002": {
+      "visual_missing": 2,
+      "metadata_missing": 3
+     },
+     "0183815013": {
+      "visual_missing": 3,
+      "metadata_missing": 3
+     },
+     "0192460006": {
+      "visual_missing": 0,
+      "metadata_missing": 2
+     },
+     "0202017055": {
+      "visual_missing": 1,
+      "metadata_missing": 0
+     },
+     "0204892029": {
+      "visual_missing": 0,
+      "metadata_missing": 1
+     },
+     "0215303001": {
+      "visual_missing": 4,
+      "metadata_missing": 4
+     },
+     "0216081011": {
+      "visual_missing": 1,
+      "metadata_missing": 0
+     },
+     "0224606031": {
+      "visual_missing": 3,
+      "metadata_missing": 3
+     },
+     "0233091020": {
+      "visual_missing": 0,
+      "metadata_missing": 3
+     },
+     "0234187001": {
+      "visual_missing": 3,
+      "metadata_missing": 3
+     },
+     "0264713001": {
+      "visual_missing": 2,
+      "metadata_missing": 0
+     },
+     "0650534002": {
+      "visual_missing": 0,
+      "metadata_missing": 1
+     },
+     "0887912002": {
+      "visual_missing": 1,
+      "metadata_missing": 0
+     }
+    },
+    "RQ2_NDCG5_excluded_IDCG_zero": [],
+    "RQ1_excluded_visual_Top5_incomplete": [
+     "0108775051",
+     "0179950002",
+     "0183815013",
+     "0202017055",
+     "0215303001",
+     "0216081011",
+     "0224606031",
+     "0234187001",
+     "0264713001",
+     "0887912002"
+    ],
+    "RQ1_excluded_anchor_unlabelled": [
+     "0204892029",
+     "0219075023",
+     "0257667055",
+     "0316441024",
+     "0460363017",
+     "0650534002",
+     "0682238013",
+     "0765308002"
+    ]
+   },
+   "metrics": {
+    "P5": {
+     "n_queries": 36,
+     "visual": {
+      "mean": 0.9388888888888888,
+      "ci_low": 0.8999999999999999,
+      "ci_high": 0.9722222222222222,
+      "n": 36
+     },
+     "metadata": {
+      "mean": 0.9888888888888889,
+      "ci_low": 0.9722222222222222,
+      "ci_high": 1.0,
+      "n": 36
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.049999999999999996,
+      "ci_low": -0.08888888888888889,
+      "ci_high": -0.011111111111111115,
+      "n": 36
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.049999999999999996,
+      "ci_low": -0.09458333333333321,
+      "ci_high": -0.011111111111111108,
+      "n": 36
+     },
+     "balanced_by_stratum": {
+      "visual": 0.9366666666666668,
+      "metadata": 0.9883333333333333,
+      "diff": -0.05166666666666666
+     },
+     "catalogue_weighted": {
+      "visual": 0.9371731591141299,
+      "metadata": 0.9888489156869235,
+      "diff": -0.0516757565727936
+     },
+     "per_stratum_descriptive": {
+      "Bags": {
+       "n": 5,
+       "visual": 1.0,
+       "metadata": 1.0
+      },
+      "Garment Full body": {
+       "n": 6,
+       "visual": 0.8333333333333334,
+       "metadata": 0.9666666666666667
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 1.0,
+       "metadata": 1.0
+      },
+      "Garment Upper body": {
+       "n": 8,
+       "visual": 0.8500000000000001,
+       "metadata": 0.975
+      },
+      "Shoes": {
+       "n": 8,
+       "visual": 1.0,
+       "metadata": 1.0
+      }
+     },
+     "verdict_diff_excludes_zero": true
+    },
+    "MeanRel5": {
+     "n_queries": 36,
+     "visual": {
+      "mean": 1.072222222222222,
+      "ci_low": 1.0055555555555555,
+      "ci_high": 1.1388888888888886,
+      "n": 36
+     },
+     "metadata": {
+      "mean": 1.161111111111111,
+      "ci_low": 1.1055555555555554,
+      "ci_high": 1.2222222222222223,
+      "n": 36
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.08888888888888889,
+      "ci_low": -0.15000000000000002,
+      "ci_high": -0.027777777777777783,
+      "n": 36
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.08888888888888889,
+      "ci_low": -0.1611111111111111,
+      "ci_high": -0.027777777777777776,
+      "n": 36
+     },
+     "balanced_by_stratum": {
+      "visual": 1.0697777777777777,
+      "metadata": 1.172,
+      "diff": -0.10222222222222221
+     },
+     "catalogue_weighted": {
+      "visual": 1.070823559885453,
+      "metadata": 1.151374998201206,
+      "diff": -0.08055143831575313
+     },
+     "per_stratum_descriptive": {
+      "Bags": {
+       "n": 5,
+       "visual": 1.16,
+       "metadata": 1.3599999999999999
+      },
+      "Garment Full body": {
+       "n": 6,
+       "visual": 0.9333333333333335,
+       "metadata": 1.0666666666666667
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 1.1555555555555554,
+       "metadata": 1.1333333333333333
+      },
+      "Garment Upper body": {
+       "n": 8,
+       "visual": 0.9749999999999999,
+       "metadata": 1.0750000000000002
+      },
+      "Shoes": {
+       "n": 8,
+       "visual": 1.125,
+       "metadata": 1.225
+      }
+     },
+     "verdict_diff_excludes_zero": true
+    },
+    "NDCG5": {
+     "n_queries": 36,
+     "visual": {
+      "mean": 0.8723509842941097,
+      "ci_low": 0.8239185719424944,
+      "ci_high": 0.9158007462917289,
+      "n": 36
+     },
+     "metadata": {
+      "mean": 0.9313733887332335,
+      "ci_low": 0.8993940758120703,
+      "ci_high": 0.9606779628322628,
+      "n": 36
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.05902240443912375,
+      "ci_low": -0.11770244114510368,
+      "ci_high": -0.003837901419654667,
+      "n": 36
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.05902240443912375,
+      "ci_low": -0.12227659000774084,
+      "ci_high": -0.0025133926424481703,
+      "n": 36
+     },
+     "balanced_by_stratum": {
+      "visual": 0.8634994578679196,
+      "metadata": 0.9297175282515251,
+      "diff": -0.06621807038360543
+     },
+     "catalogue_weighted": {
+      "visual": 0.8733198684335297,
+      "metadata": 0.9317575027614637,
+      "diff": -0.05843763432793437
+     },
+     "per_stratum_descriptive": {
+      "Bags": {
+       "n": 5,
+       "visual": 0.7699345433486426,
+       "metadata": 0.9227155986655656
+      },
+      "Garment Full body": {
+       "n": 6,
+       "visual": 0.8951156466621054,
+       "metadata": 0.9223680196121845
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 0.9646920432412944,
+       "metadata": 0.9536236995564595
+      },
+      "Garment Upper body": {
+       "n": 8,
+       "visual": 0.8000944009397652,
+       "metadata": 0.9170218646142947
+      },
+      "Shoes": {
+       "n": 8,
+       "visual": 0.8876606551477909,
+       "metadata": 0.9328584588091213
+      }
+     },
+     "verdict_diff_excludes_zero": true
+    },
+    "Hit5": {
+     "n_queries": 36,
+     "visual": {
+      "mean": 0.4722222222222222,
+      "ci_low": 0.3055555555555556,
+      "ci_high": 0.6388888888888888,
+      "n": 36
+     },
+     "metadata": {
+      "mean": 0.5277777777777778,
+      "ci_low": 0.3888888888888889,
+      "ci_high": 0.6666666666666666,
+      "n": 36
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.05555555555555555,
+      "ci_low": -0.16666666666666666,
+      "ci_high": 0.05555555555555555,
+      "n": 36
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.05555555555555555,
+      "ci_low": -0.19444444444444445,
+      "ci_high": 0.08333333333333333,
+      "n": 36
+     },
+     "balanced_by_stratum": {
+      "visual": 0.4727777777777778,
+      "metadata": 0.5527777777777778,
+      "diff": -0.08
+     },
+     "catalogue_weighted": {
+      "visual": 0.46906793685513254,
+      "metadata": 0.5079218891655037,
+      "diff": -0.03885395231037113
+     },
+     "per_stratum_descriptive": {
+      "Bags": {
+       "n": 5,
+       "visual": 0.6,
+       "metadata": 1.0
+      },
+      "Garment Full body": {
+       "n": 6,
+       "visual": 0.3333333333333333,
+       "metadata": 0.3333333333333333
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 0.5555555555555556,
+       "metadata": 0.5555555555555556
+      },
+      "Garment Upper body": {
+       "n": 8,
+       "visual": 0.375,
+       "metadata": 0.375
+      },
+      "Shoes": {
+       "n": 8,
+       "visual": 0.5,
+       "metadata": 0.5
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    },
+    "NDCG5_exp_gain_sensitivity": {
+     "n_queries": 36,
+     "visual": {
+      "mean": 0.8349108396134799,
+      "ci_low": 0.7765474596876336,
+      "ci_high": 0.888897735821608,
+      "n": 36
+     },
+     "metadata": {
+      "mean": 0.9020277104493731,
+      "ci_low": 0.8568948305517213,
+      "ci_high": 0.9439304793775427,
+      "n": 36
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.0671168708358934,
+      "ci_low": -0.1383864054809221,
+      "ci_high": 0.001960364239204149,
+      "n": 36
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.06711687083589342,
+      "ci_low": -0.1466099738556782,
+      "ci_high": 0.004366209107032705,
+      "n": 36
+     },
+     "balanced_by_stratum": {
+      "visual": 0.8224324208716791,
+      "metadata": 0.9005284168783675,
+      "diff": -0.07809599600668818
+     },
+     "catalogue_weighted": {
+      "visual": 0.8374570808344987,
+      "metadata": 0.901700681155347,
+      "diff": -0.06424360032084844
+     },
+     "per_stratum_descriptive": {
+      "Bags": {
+       "n": 5,
+       "visual": 0.6607068797694359,
+       "metadata": 0.8860234558652215
+      },
+      "Garment Full body": {
+       "n": 6,
+       "visual": 0.9021130183896867,
+       "metadata": 0.9097927810723648
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 0.9458400673057881,
+       "metadata": 0.9295168307831368
+      },
+      "Garment Upper body": {
+       "n": 8,
+       "visual": 0.7656429915726624,
+       "metadata": 0.8816807396506916
+      },
+      "Shoes": {
+       "n": 8,
+       "visual": 0.8378591473208229,
+       "metadata": 0.895628277020422
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    }
+   },
+   "RQ1": {
+    "n_queries": 32,
+    "visual_P5_mean": 0.9125,
+    "anchor_rate_mean": 0.125,
+    "delta": {
+     "mean": 0.7875,
+     "ci_low": 0.715625,
+     "ci_high": 0.85625,
+     "n": 32
+    },
+    "delta_unstratified_sensitivity": {
+     "mean": 0.7875,
+     "ci_low": 0.699921875,
+     "ci_high": 0.871875,
+     "n": 32
+    },
+    "verdict_visual_above_chance": true
+   }
+  },
+  "superseded_protocol_v1_all_rules": {
+   "retained": {
+    "P5": 42,
+    "MeanRel5": 42,
+    "Hit5": 36,
+    "NDCG5": 36,
+    "RQ1": 42
+   },
+   "exclusions": {
+    "dropped_more_than_1_missing_in_a_Top5": [
+     "0179950002",
+     "0183815013",
+     "0192460006",
+     "0215303001",
+     "0224606031",
+     "0233091020",
+     "0234187001",
+     "0264713001"
+    ],
+    "Hit5_NDCG5_excluded_missing_position": [
+     "0108775051",
+     "0202017055",
+     "0204892029",
+     "0216081011",
+     "0650534002",
+     "0887912002"
+    ],
+    "NDCG5_excluded_IDCG_zero": [],
+    "RQ1_excluded_no_judged_anchor": []
+   },
+   "metrics": {
+    "P5": {
+     "n_queries": 42,
+     "visual": {
+      "mean": 0.9095238095238096,
+      "ci_low": 0.8690476190476191,
+      "ci_high": 0.9476190476190476,
+      "n": 42
+     },
+     "metadata": {
+      "mean": 0.9654761904761904,
+      "ci_low": 0.9416666666666667,
+      "ci_high": 0.9845238095238096,
+      "n": 42
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.055952380952380955,
+      "ci_low": -0.09880952380952382,
+      "ci_high": -0.013095238095238094,
+      "n": 42
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.055952380952380955,
+      "ci_low": -0.10476190476190476,
+      "ci_high": -0.008333333333333335,
+      "n": 42
+     },
+     "balanced_by_stratum": {
+      "visual": 0.8359523809523809,
+      "metadata": 0.9354761904761905,
+      "diff": -0.09952380952380951
+     },
+     "catalogue_weighted": {
+      "visual": 0.9109436915083413,
+      "metadata": 0.9640664809540205,
+      "diff": -0.05312278944567905
+     },
+     "per_stratum_descriptive": {
+      "Accessories": {
+       "n": 1,
+       "visual": 0.4,
+       "metadata": 0.75
+      },
+      "Bags": {
+       "n": 7,
+       "visual": 1.0,
+       "metadata": 1.0
+      },
+      "Garment Full body": {
+       "n": 7,
+       "visual": 0.7857142857142857,
+       "metadata": 0.9428571428571428
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 1.0,
+       "metadata": 1.0
+      },
+      "Garment Upper body": {
+       "n": 10,
+       "visual": 0.8300000000000001,
+       "metadata": 0.9199999999999999
+      },
+      "Shoes": {
+       "n": 8,
+       "visual": 1.0,
+       "metadata": 1.0
+      }
+     },
+     "verdict_diff_excludes_zero": true
+    },
+    "MeanRel5": {
+     "n_queries": 42,
+     "visual": {
+      "mean": 1.0511904761904762,
+      "ci_low": 0.9880952380952381,
+      "ci_high": 1.1107440476190473,
+      "n": 42
+     },
+     "metadata": {
+      "mean": 1.1488095238095237,
+      "ci_low": 1.0976190476190477,
+      "ci_high": 1.2011904761904764,
+      "n": 42
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.0976190476190476,
+      "ci_low": -0.1535714285714286,
+      "ci_high": -0.044047619047619044,
+      "n": 42
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.0976190476190476,
+      "ci_low": -0.1607142857142857,
+      "ci_high": -0.039285714285714285,
+      "n": 42
+     },
+     "balanced_by_stratum": {
+      "visual": 0.9886640211640212,
+      "metadata": 1.134246031746032,
+      "diff": -0.1455820105820106
+     },
+     "catalogue_weighted": {
+      "visual": 1.046871263576325,
+      "metadata": 1.136533850824752,
+      "diff": -0.08966258724842721
+     },
+     "per_stratum_descriptive": {
+      "Accessories": {
+       "n": 1,
+       "visual": 0.6,
+       "metadata": 1.0
+      },
+      "Bags": {
+       "n": 7,
+       "visual": 1.2142857142857142,
+       "metadata": 1.35
+      },
+      "Garment Full body": {
+       "n": 7,
+       "visual": 0.9071428571428573,
+       "metadata": 1.0571428571428572
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 1.1555555555555554,
+       "metadata": 1.1333333333333333
+      },
+      "Garment Upper body": {
+       "n": 10,
+       "visual": 0.9299999999999999,
+       "metadata": 1.0399999999999998
+      },
+      "Shoes": {
+       "n": 8,
+       "visual": 1.125,
+       "metadata": 1.225
+      }
+     },
+     "verdict_diff_excludes_zero": true
+    },
+    "NDCG5": {
+     "n_queries": 36,
+     "visual": {
+      "mean": 0.8723509842941097,
+      "ci_low": 0.8239185719424944,
+      "ci_high": 0.9158007462917289,
+      "n": 36
+     },
+     "metadata": {
+      "mean": 0.9313733887332335,
+      "ci_low": 0.8993940758120703,
+      "ci_high": 0.9606779628322628,
+      "n": 36
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.05902240443912375,
+      "ci_low": -0.11770244114510368,
+      "ci_high": -0.003837901419654667,
+      "n": 36
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.05902240443912375,
+      "ci_low": -0.12227659000774084,
+      "ci_high": -0.0025133926424481703,
+      "n": 36
+     },
+     "balanced_by_stratum": {
+      "visual": 0.8634994578679196,
+      "metadata": 0.9297175282515251,
+      "diff": -0.06621807038360543
+     },
+     "catalogue_weighted": {
+      "visual": 0.8733198684335297,
+      "metadata": 0.9317575027614637,
+      "diff": -0.05843763432793437
+     },
+     "per_stratum_descriptive": {
+      "Bags": {
+       "n": 5,
+       "visual": 0.7699345433486426,
+       "metadata": 0.9227155986655656
+      },
+      "Garment Full body": {
+       "n": 6,
+       "visual": 0.8951156466621054,
+       "metadata": 0.9223680196121845
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 0.9646920432412944,
+       "metadata": 0.9536236995564595
+      },
+      "Garment Upper body": {
+       "n": 8,
+       "visual": 0.8000944009397652,
+       "metadata": 0.9170218646142947
+      },
+      "Shoes": {
+       "n": 8,
+       "visual": 0.8876606551477909,
+       "metadata": 0.9328584588091213
+      }
+     },
+     "verdict_diff_excludes_zero": true
+    },
+    "Hit5": {
+     "n_queries": 36,
+     "visual": {
+      "mean": 0.4722222222222222,
+      "ci_low": 0.3055555555555556,
+      "ci_high": 0.6388888888888888,
+      "n": 36
+     },
+     "metadata": {
+      "mean": 0.5277777777777778,
+      "ci_low": 0.3888888888888889,
+      "ci_high": 0.6666666666666666,
+      "n": 36
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.05555555555555555,
+      "ci_low": -0.16666666666666666,
+      "ci_high": 0.05555555555555555,
+      "n": 36
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.05555555555555555,
+      "ci_low": -0.19444444444444445,
+      "ci_high": 0.08333333333333333,
+      "n": 36
+     },
+     "balanced_by_stratum": {
+      "visual": 0.4727777777777778,
+      "metadata": 0.5527777777777778,
+      "diff": -0.08
+     },
+     "catalogue_weighted": {
+      "visual": 0.46906793685513254,
+      "metadata": 0.5079218891655037,
+      "diff": -0.03885395231037113
+     },
+     "per_stratum_descriptive": {
+      "Bags": {
+       "n": 5,
+       "visual": 0.6,
+       "metadata": 1.0
+      },
+      "Garment Full body": {
+       "n": 6,
+       "visual": 0.3333333333333333,
+       "metadata": 0.3333333333333333
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 0.5555555555555556,
+       "metadata": 0.5555555555555556
+      },
+      "Garment Upper body": {
+       "n": 8,
+       "visual": 0.375,
+       "metadata": 0.375
+      },
+      "Shoes": {
+       "n": 8,
+       "visual": 0.5,
+       "metadata": 0.5
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    },
+    "NDCG5_exp_gain_sensitivity": {
+     "n_queries": 36,
+     "visual": {
+      "mean": 0.8349108396134799,
+      "ci_low": 0.7765474596876336,
+      "ci_high": 0.888897735821608,
+      "n": 36
+     },
+     "metadata": {
+      "mean": 0.9020277104493731,
+      "ci_low": 0.8568948305517213,
+      "ci_high": 0.9439304793775427,
+      "n": 36
+     },
+     "diff_visual_minus_metadata": {
+      "mean": -0.0671168708358934,
+      "ci_low": -0.1383864054809221,
+      "ci_high": 0.001960364239204149,
+      "n": 36
+     },
+     "diff_unstratified_sensitivity": {
+      "mean": -0.06711687083589342,
+      "ci_low": -0.1466099738556782,
+      "ci_high": 0.004366209107032705,
+      "n": 36
+     },
+     "balanced_by_stratum": {
+      "visual": 0.8224324208716791,
+      "metadata": 0.9005284168783675,
+      "diff": -0.07809599600668818
+     },
+     "catalogue_weighted": {
+      "visual": 0.8374570808344987,
+      "metadata": 0.901700681155347,
+      "diff": -0.06424360032084844
+     },
+     "per_stratum_descriptive": {
+      "Bags": {
+       "n": 5,
+       "visual": 0.6607068797694359,
+       "metadata": 0.8860234558652215
+      },
+      "Garment Full body": {
+       "n": 6,
+       "visual": 0.9021130183896867,
+       "metadata": 0.9097927810723648
+      },
+      "Garment Lower body": {
+       "n": 9,
+       "visual": 0.9458400673057881,
+       "metadata": 0.9295168307831368
+      },
+      "Garment Upper body": {
+       "n": 8,
+       "visual": 0.7656429915726624,
+       "metadata": 0.8816807396506916
+      },
+      "Shoes": {
+       "n": 8,
+       "visual": 0.8378591473208229,
+       "metadata": 0.895628277020422
+      }
+     },
+     "verdict_diff_excludes_zero": false
+    }
+   },
+   "RQ1": {
+    "n_queries": 42,
+    "visual_P5_mean": 0.9095238095238094,
+    "anchor_rate_mean": 0.08333333333333333,
+    "delta": {
+     "mean": 0.8261904761904763,
+     "ci_low": 0.7642857142857143,
+     "ci_high": 0.8857142857142858,
+     "n": 42
+    },
+    "delta_unstratified_sensitivity": {
+     "mean": 0.8261904761904763,
+     "ci_low": 0.7523809523809524,
+     "ci_high": 0.8952380952380953,
+     "n": 42
+    },
+    "verdict_visual_above_chance": true
+   }
+  }
+ },
+ "agreement": {
+  "all_pool_pairs": {
+   "n_pairs": 502,
+   "queries": 50,
+   "confusion_rows_a1_cols_a2": [
+    [
+     66,
+     41,
+     56
+    ],
+    [
+     3,
+     35,
+     253
+    ],
+    [
+     0,
+     1,
+     47
+    ]
+   ],
+   "raw_agreement": 0.2948207171314741,
+   "kappa_linear": {
+    "kappa": 0.21622836078933128,
+    "ci_low": 0.1670315247017109,
+    "ci_high": 0.2675543835347429,
+    "replicates_dropped": 0
+   },
+   "kappa_quadratic": {
+    "kappa": 0.3198644110028499,
+    "ci_low": 0.24637845604949535,
+    "ci_high": 0.3939915272600294,
+    "replicates_dropped": 0
+   },
+   "low_reliability": true
+  },
+  "visual_top5_pairs": {
+   "n_pairs": 250,
+   "queries": 50,
+   "confusion_rows_a1_cols_a2": [
+    [
+     10,
+     12,
+     21
+    ],
+    [
+     0,
+     14,
+     159
+    ],
+    [
+     0,
+     1,
+     33
+    ]
+   ],
+   "raw_agreement": 0.228,
+   "kappa_linear": {
+    "kappa": 0.10319163202360193,
+    "ci_low": 0.03280658960698196,
+    "ci_high": 0.1813737935122405,
+    "replicates_dropped": 0
+   },
+   "kappa_quadratic": {
+    "kappa": 0.18630966003000482,
+    "ci_low": 0.07782200282279836,
+    "ci_high": 0.29647817179735436,
+    "replicates_dropped": 0
+   },
+   "low_reliability": true
+  },
+  "metadata_top5_pairs": {
+   "n_pairs": 250,
+   "queries": 50,
+   "confusion_rows_a1_cols_a2": [
+    [
+     2,
+     5,
+     23
+    ],
+    [
+     3,
+     24,
+     153
+    ],
+    [
+     0,
+     0,
+     40
+    ]
+   ],
+   "raw_agreement": 0.264,
+   "kappa_linear": {
+    "kappa": 0.06199021207177813,
+    "ci_low": 0.03262834256249791,
+    "ci_high": 0.09937408542885211,
+    "replicates_dropped": 0
+   },
+   "kappa_quadratic": {
+    "kappa": 0.07704654895666141,
+    "ci_low": 0.02450891079065724,
+    "ci_high": 0.14189581882243701,
+    "replicates_dropped": 0
+   },
+   "low_reliability": true
+  },
+  "anchor_pairs": {
+   "n_pairs": 100,
+   "queries": 50,
+   "confusion_rows_a1_cols_a2": [
+    [
+     54,
+     24,
+     14
+    ],
+    [
+     0,
+     1,
+     7
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "raw_agreement": 0.55,
+   "kappa_linear": {
+    "kappa": 0.12773506800709644,
+    "ci_low": 0.05421810804214303,
+    "ci_high": 0.21281327353551083,
+    "replicates_dropped": 0
+   },
+   "kappa_quadratic": {
+    "kappa": 0.18140760255927746,
+    "ci_low": 0.07510757042764737,
+    "ci_high": 0.3055555555555556,
+    "replicates_dropped": 0
+   },
+   "low_reliability": true
+  }
+ },
+ "marker_counts": {},
+ "lock": {
+  "mode": "COURSE_EVALUATION_W8_v1",
+  "locked_utc": "2026-11-24T08:13:25+00:00",
+  "files": {
+   "annotator_01": {
+    "path": "/Volumes/LOC/CDNC1/CDNC1_HK1_2627/week8/final_evaluation/labels/annotator_01.csv",
+    "sha256": "fe2e331e535c6b1aae74d56ed91a7494b11d4b1e58759e03053caebadc52a662",
+    "workbook": "Annotator_01_Diec.xlsx"
+   },
+   "annotator_02": {
+    "path": "/Volumes/LOC/CDNC1/CDNC1_HK1_2627/week8/final_evaluation/labels/annotator_02.csv",
+    "sha256": "016ae4ca2049787832e9f2a457df5b6cfc82f795c4288e076bb37842ae6c9b89",
+    "workbook": "Annotator_02_Hoa.xlsx"
+   }
+  }
+ }
+}

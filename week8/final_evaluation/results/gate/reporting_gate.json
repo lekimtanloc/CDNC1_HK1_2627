@@ -1,0 +1,71 @@
+{
+ "decision_status": "APPROVED_BY_RESEARCH_OWNER",
+ "thresholds": {
+  "min_valid_queries_per_RQ": 40,
+  "min_queries_per_product_group": 4
+ },
+ "note_thresholds": "pragmatic acceptance threshold; not evidence of statistical power",
+ "queries_total": 50,
+ "metric_values_read": false,
+ "RQ": {
+  "RQ1": {
+   "valid_queries": 32,
+   "of": 50,
+   "per_group": {
+    "Accessories": 1,
+    "Bags": 3,
+    "Garment Full body": 7,
+    "Garment Lower body": 8,
+    "Garment Upper body": 6,
+    "Shoes": 7
+   },
+   "meets_threshold": false,
+   "reasons": [
+    "valid queries 32 < 40",
+    "groups below 4 queries: {'Accessories': 1, 'Bags': 3}"
+   ],
+   "status": "BELOW_THRESHOLD_DESCRIPTIVE_ONLY"
+  },
+  "RQ2": {
+   "valid_queries": 36,
+   "of": 50,
+   "per_group": {
+    "Accessories": 0,
+    "Bags": 5,
+    "Garment Full body": 6,
+    "Garment Lower body": 9,
+    "Garment Upper body": 8,
+    "Shoes": 8
+   },
+   "meets_threshold": false,
+   "reasons": [
+    "valid queries 36 < 40",
+    "groups below 4 queries: {'Accessories': 0}"
+   ],
+   "status": "BELOW_THRESHOLD_DESCRIPTIVE_ONLY",
+   "pooled_NDCG5_valid_queries_informational": 36
+  }
+ },
+ "composition_N4": {
+  "group_sizes": {
+   "Accessories": 7,
+   "Bags": 7,
+   "Garment Full body": 8,
+   "Garment Lower body": 9,
+   "Garment Upper body": 10,
+   "Shoes": 9
+  },
+  "RQ1_only": 2,
+  "RQ2_only": 6,
+  "both": 30,
+  "neither": 12,
+  "exclusion_reasons": {
+   "RQ2_incomplete_Top5_queries": 14,
+   "RQ2_NDCG5_IDCG_zero": 0,
+   "RQ1_visual_Top5_incomplete": 10,
+   "RQ1_anchor_unlabelled": 8
+  },
+  "statement": "RQ1 and RQ2 use separate valid-query sets; their metrics must not be compared as if they came from the same sample."
+ },
+ "overall": "AT_LEAST_ONE_RQ_BELOW_THRESHOLD: report that RQ as descriptive/exploratory with its query count and distribution"
+}
